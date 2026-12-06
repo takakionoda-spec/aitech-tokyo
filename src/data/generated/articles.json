@@ -1,5 +1,311 @@
 [
   {
+    "slug": "openai-and-anthropic-downplay-cryptography-vulnerabilities-in-frontier-models",
+    "category": "dev-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-05T20:22:40.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
+    },
+    "title": {
+      "en": "OpenAI and Anthropic Downplay Cryptography Vulnerabilities in Frontier Models",
+      "ja": "OpenAIとAnthropic、フロンティアモデルにおける暗号学的脆弱性を「当面の脅威ではない」と評価"
+    },
+    "dek": {
+      "en": "As labs race to scale frontier architectures, security researchers flag emerging cryptography risks—prompting quiet dismissals from major developers.",
+      "ja": "大規模モデルの拡張競争が進む中、研究者が新たな暗号学的リスクを指摘。主要開発元は冷静な姿勢を示す。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Cybersecurity",
+        "ja": "サイバーセキュリティ"
+      },
+      {
+        "en": "OpenAI",
+        "ja": "OpenAI"
+      },
+      {
+        "en": "Anthropic",
+        "ja": "Anthropic"
+      },
+      {
+        "en": "Dev Tools",
+        "ja": "開発ツール"
+      }
+    ],
+    "body": {
+      "en": [
+        "OpenAI and Anthropic have publicly downplayed recently identified vulnerabilities related to cryptographic implementations within large language models, describing the risks as theoretical rather than operational threats to current deployments.",
+        "The findings emerged from independent security evaluations examining how advanced models handle cryptographic key generation and protocol verification during automated coding tasks. Researchers demonstrated that frontier systems could occasionally generate flawed cipher routines or misinterpret encryption standards when prompted with specific edge cases.",
+        "Despite these demonstrations, both companies issued technical notes maintaining that the observed flaws do not compromise existing production environments or enterprise-grade APIs. The models, according to their respective safety teams, still require tight human oversight and standard compilation checks before any generated code reaches production.",
+        "> \"OpenAI and Anthropic say newfound cryptography vulnerabilities aren’t an immediate threat.\"",
+        "The debate highlights a persistent friction between academic security audits and commercial AI deployment timelines. As developer tooling increasingly integrates autonomous code generation, the margin for error in cryptographic libraries narrows considerably.",
+        "For engineering teams building on top of proprietary models, the incident reinforces existing best practices rather than altering daily workflows. Automated code completion tools from GitHub or Cursor already require rigorous CI/CD pipeline validation, meaning raw model outputs are never trusted blindly.",
+        "Ultimately, the episode serves as a reminder that probabilistic text generators remain fundamentally unsuited for deterministic security architecture design without strict guardrails."
+      ],
+      "ja": [
+        "OpenAIとAnthropicは、大規模言語モデルにおける暗号実装関連の脆弱性に関する指摘に対し、現行の運用環境に対する即座の脅威には当たらないとの見解を示した。",
+        "この問題は、高度なモデルが自動コーディング作業中に暗号鍵の生成やプロトコル検証をどのように処理するかを検証した独立系のセキュリティ評価から浮上した。研究者らは、特定の例外的なプロンプトを与えた際、フロンティアシステムが不完全な暗号ルーチンを生成したり、暗号化基準を誤解釈したりする事例を示した。",
+        "こうした実証実験にもかかわらず、両社は技術的な見解を発表し、観測された不具合が既存の本番環境や企業向けAPIを危険にさらすものではないと主張している。各社の安全管理チームによれば、生成されたコードが実際に本番稼働する前には、依然として厳格な人間の監視と標準的なコンパイルチェックが必要とされる。",
+        "> 「OpenAIとAnthropicは、発見されたばかりの暗号学的脆弱性は当面の脅威ではないと主張している。」",
+        "この議論は、学術的なセキュリティ監査と商用AIの導入スケジュールとの間に存在する根強い摩擦を浮き彫りにしている。開発者向けツールが自律的なコード生成を統合するにつれ、暗号ライブラリにおける許容誤差は大幅に縮小している。",
+        "プロプライエタリモデルを活用してシステムを構築するエンジニアチームにとって、今回の出来事は日々のワークフローを変更するというよりも、既存のベストプラクティスを再確認させるものとなっている。GitHubやCursorによる自動コード補完ツールはすでに厳格なCI/CDパイプラインの検証を求めており、モデルが生成した生出力をそのまま信頼することはあり得ない。",
+        "結局のところ、今回のエピソードは、確率的なテキスト生成エンジンが、厳格なガードレールなしには決定論的なセキュリティアーキテクチャの設計に根本的に不向きであることを改めて示すものとなっている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Security researchers recently identified potential flaws in how advanced AI models handle cryptographic code, prompting both OpenAI and Anthropic to reassure users that these issues pose no immediate danger to current systems.",
+        "For Tokyo readers working across financial services, enterprise software, or secure communications, this news touches on the delicate balance between adopting automated software tools and maintaining rigorous cybersecurity standards in a risk-averse corporate culture.",
+        "Within the next 12 to 24 months, as domestic corporations increasingly integrate AI assistants into legacy software development, organizations will need clear internal guidelines on which coding tasks can be delegated to automated models and which require human cryptographic review.",
+        "Japanese domestic firms like LAC Co., Digital Arts, or major system integrators such as NTT Data already provide robust security frameworks and vulnerability assessment services that can help bridge the gap between rapid AI adoption and enterprise-grade safety."
+      ],
+      "ja": [
+        "セキュリティ研究者が高度なAIモデルの暗号コード処理における潜在的な不具合を特定し、これに対しOpenAIとAnthropicの両社が現在のシステムに対する差し迫った危険はないとの見解を示した。",
+        "金融サービス、エンタープライズソフトウェア、セキュアな通信分野に携わる東京の読者にとって、このニュースは、自動化されたソフトウェアツールの導入と、慎重な企業文化における厳格なサイバーセキュリティ基準の維持との間の微妙なバランスに触れるものである。",
+        "今後12か月から24か月の間に、国内企業がレガシーなソフトウェア開発にAIアシスタントを導入していく中で、組織はどのコーディング作業を自動モデルに委任でき、どの作業に人間の暗号学的レビューが必要であるかを明確な内部ガイドラインとして定める必要がある。",
+        "ラックやデジタルアーツ、あるいはNTTデータなどの主要なシステムインテグレーターといった国内企業は、迅速なAI導入と企業レベルの安全性のギャップを埋めるための堅牢なセキュリティフレームワークや脆弱性評価サービスをすでに提供している。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "AI labs downplay cryptographic risks in model-generated code",
+        "ja": "AI各社、モデル生成コードの暗号リスクを軽視"
+      },
+      "useCase": {
+        "en": "For a Tokyo-based software engineer reviewing automated code generation who needs to understand the security limits of frontier AI models.",
+        "ja": "フロンティアAIモデルのセキュリティ上の限界を把握する必要がある、自動コード生成をレビューするソフトウェアエンジニア向け。"
+      },
+      "vsCompetitor": {
+        "en": "Compares with traditional static code analysis tools and manual security audits, highlighting the probabilistic nature of LLM code generation.",
+        "ja": "従来の静的コード解析ツールや手動のセキュリティ監査と比較し、LLMコード生成の確率的な性質を浮き彫りにする。"
+      },
+      "tokyoTake": {
+        "en": "While major labs dismiss the immediate threat, Tokyo development teams must maintain strict CI/CD validation before trusting AI-generated cryptographic routines.",
+        "ja": "主要研究所は差し迫った脅威を否定しているが、東京の開発チームはAI生成の暗号ルーチンを信用する前に厳格なCI/CD検証を維持する必要がある。"
+      }
+    },
+    "source": {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    "sourceGuid": "https://techcrunch.com/?p=3195735",
+    "status": "published"
+  },
+  {
+    "slug": "youtube-blocks-ai-generated-music-from-subscription-payouts",
+    "category": "workflow",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-05T18:51:03.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
+    },
+    "title": {
+      "en": "YouTube Blocks AI-Generated Music from Subscription Payouts",
+      "ja": "YouTube、全編AI生成楽曲の収益化対象外へ"
+    },
+    "dek": {
+      "en": "The streaming platform draws a sharp financial line against fully synthetic tracks to protect creator revenue shares.",
+      "ja": "プラットフォームがクリエイターの収益を守るため、全編合成楽曲に明確な経済的線引き。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "YouTube",
+        "ja": "YouTube"
+      },
+      {
+        "en": "Generative AI",
+        "ja": "生成AI"
+      },
+      {
+        "en": "Music Industry",
+        "ja": "音楽業界"
+      }
+    ],
+    "body": {
+      "en": [
+        "YouTube has announced a policy shift regarding artificial intelligence audio content on its platform. The company will exclude tracks created entirely by synthetic media generators from its revenue-sharing and subscription payout pools.",
+        "The platform aims to protect human creators and copyright holders from automated saturation. Unrestricted generation tools have lowered the friction of producing audio files, leading to automated upload channels flooding discovery feeds with low-effort material.",
+        "Under the new enforcement guidelines, content identified as lacking human authorship will not earn royalties from YouTube Premium subscriptions or ad revenue splits. Detection relies on internal audio fingerprinting systems and metadata disclosures provided during upload.",
+        "This enforcement mechanism parallels similar moderation updates across major media distributors attempting to manage the influx of generative outputs. Similar restrictions are rolling out on streaming services and audio marketplaces dealing with synthetic track spam.",
+        "> YouTube will exclude tracks created entirely by synthetic media generators from its payout pools.",
+        "For professionals working in audio production, licensing, and digital media management, this creates a distinct operational boundary. Purely automated audio assets can no longer be monetized as commercial music properties within the ecosystem.",
+        "The policy forces a clear separation between utility-based generative sound effects and commercial compositions meant for monetization. Creators must now verify human creative contribution to participate in the platform's revenue distribution."
+      ],
+      "ja": [
+        "YouTubeは、プラットフォーム上の音声コンテンツに関する新たな方針を発表した。AI生成ツールのみで制作された楽曲を、定額プランの収益分配および収益化の対象外とする措置に踏み切る。",
+        "この施策は、自動生成された大量のコンテンツによる収益の希薄化から、人間のクリエイターや著作権者を守ることを目的としている。生成ツールの普及により、低品質な音声ファイルが検索やおすすめフィードを埋め尽くす事態が続いていた。",
+        "新たなガイドラインのもとでは、人間の創作関与が認められないコンテンツは、YouTube Premiumの収益分配や広告収入の対象外となる。判定には、プラットフォーム内の音声認識システムや、アップロード時のメタデータ申告が活用される。",
+        "こうした規制の動きは、生成AIによる大量のアップロードに直面している他の主要なメディア配信サービスや音源マーケットプレイスでも進められている。",
+        "> YouTube will exclude tracks created entirely by synthetic media generators from its payout pools.",
+        "音声制作やライセンス管理、デジタルメディアの運用に携わるビジネスパーソンにとって、これは明確な境界線となる。完全に自動化された音声アセットを、商用音楽としてプラットフォーム上で収益化することはできなくなる。",
+        "この方針により、実用的な生成効果音と、収益化を目的とした商業的楽曲との線引きがより厳格になる。プラットフォームの収益分配を受けるためには、人間の創作プロセスの証明が不可欠となる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "YouTube has decided to stop paying subscription revenue to songs made entirely by artificial intelligence, drawing a hard line to protect human musicians from automated spam.",
+        "For Tokyo readers, this kind of platform policy shift directly impacts how streaming services handle local pop culture and indie labels. As Japanese labels and independent artists navigate a flood of automated vocaloid-style or synthesized tracks, clear financial boundaries help maintain the value of genuine studio recordings.",
+        "This shift will likely take full effect within the next 6 to 12 months as platforms refine their automated detection tools for the Japanese market, where indie music distribution is exceptionally dense.",
+        "Major domestic entities like Recochoku, Avex, and independent digital distributors are already grappling with how to catalog and price synthetic tracks without alienating creators who use AI merely as an assistive tool rather than a full replacement."
+      ],
+      "ja": [
+        "YouTubeは、全編AIで作られた楽曲に対する収益化を停止すると発表しました。自動生成された楽曲の氾濫から、人間の音楽家の収入を守るための厳しい線引きです。",
+        "東京で暮らす読者にとって、こうしたプラットフォームの規約変更は、ストリーミングサービスが国内のポップカルチャーやインディーズレーベルをどう扱うかに直接影響します。日本の音楽シーンには数多くの合成音声を使った楽曲があふれており、こうした明確な経済的ルールは本物のスタジオ録音の価値を守るために役立ちます。",
+        "この変化は、日本市場向けにプラットフォーム側の検出ツールが最適化される今後6ヶ月から12ヶ月の間に、国内のクリエイターやレーベルへ本格的に波及していくでしょう。",
+        "エイベックスやレコチョク、あるいは国内のデジタルディストリビューターなどの組織はすでに、AIを補助ツールとして使うクリエイターを排除することなく、全編自動生成された楽曲をどう管理し価格設定すべきかという課題に向き合っています。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "YouTube blocks fully synthetic tracks from revenue pools",
+        "ja": "全編AI楽曲の収益化を除外"
+      },
+      "useCase": {
+        "en": "For a Tokyo digital media manager auditing platform royalty distributions who needs to verify human authorship compliance.",
+        "ja": "プラットフォームの収益配分を監査し、人間の著作権を検証する東京のメディア運用担当者向け。"
+      },
+      "vsCompetitor": {
+        "en": "Compares with Spotify and Apple Music content moderation rules regarding automated synthetic media spam.",
+        "ja": "自動生成スパムに関するSpotifyやApple Musicのコンテンツ管理規則と競合。"
+      },
+      "tokyoTake": {
+        "en": "A necessary regulatory correction for streaming economics, though its enforcement accuracy across non-English catalogues remains to be proven.",
+        "ja": "ストリーミング経済における必要な規制ですが、非英語圏のカタログでの検出精度は今後の検証が必要です。"
+      }
+    },
+    "source": {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    "sourceGuid": "https://techcrunch.com/?p=3195729",
+    "status": "published"
+  },
+  {
+    "slug": "jensen-huang-does-not-recall",
+    "category": "dev-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-05T16:45:11.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
+    },
+    "title": {
+      "en": "Jensen Huang does not recall",
+      "ja": "ジェンセン・フアンの記憶喪失"
+    },
+    "dek": {
+      "en": "When semiconductor executives answer congressional scrutiny with memory lapses, the technology cycle collides with political reality.",
+      "ja": "半導体大手の最高経営責任者が議会からの追及に記憶の曖昧さで応じるとき、技術のサイクルは政治的現実と衝突する。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Semiconductors",
+        "ja": "半導体"
+      },
+      {
+        "en": "Nvidia",
+        "ja": "Nvidia"
+      },
+      {
+        "en": "Supply Chain",
+        "ja": "サプライチェーン"
+      },
+      {
+        "en": "Regulation",
+        "ja": "規制"
+      }
+    ],
+    "body": {
+      "en": [
+        "Semiconductor leadership occupies a strange space in contemporary industry. When executives who control the supply of accelerated computing face public scrutiny over their market influence, corporate messaging meets legislative interrogation.",
+        "The phrase 'Jensen Huang does not recall' captures a familiar defensive posture in high-stakes technology hearings. As regulatory bodies in the United States and Europe examine the consolidation of AI infrastructure, chipmakers find themselves defending supply chain bottlenecks and allocation priorities.",
+        "Nvidia commands the hardware layer that powers nearly every enterprise deployment of large language models. This market position turns routine architectural disclosures into contentious political debates over who gets access to scarce silicon.",
+        "For businesses attempting to plan infrastructure budgets, the friction between regulators and hardware manufacturers introduces unpredictable costs. Lead times for specialized chips remain measured in quarters rather than weeks.",
+        "Technology professionals navigating these supply constraints must account for geopolitical risk alongside model capability. Hardware scarcity is no longer just an engineering challenge; it is a regulatory variable.",
+        "The intersection of silicon manufacturing and state oversight will shape enterprise software deployment for the remainder of the decade. Supply chains are political infrastructure."
+      ],
+      "ja": [
+        "半導体業界の指導者たちは、現在の産業において独特な立場にある。AI計算基盤の供給を握る経営者が市場支配力についての公的追及を受けるとき、企業の広報戦略は立法の尋問と正面から衝突する。",
+        "「ジェンセン・フアンは思い出せない」というフレーズは、ハイテク業界の重要な公聴会におけるおなじみの防衛姿勢を浮き彫りにする。米国や欧州の規制当局がAIインフラの寡占状態を精査する中、半導体メーカーはサプライチェーンのボトルネックや出荷割り当ての正当化を迫られている。",
+        "Nvidiaは、ほぼすべての企業向け大規模言語モデルの展開を支えるハードウェア層を支配している。この市場地位により、日常的なアーキテクチャの開示は、希少なシリコンの配分を巡る政治的論争へと変貌する。",
+        "インフラ予算の計画を試みる企業にとって、規制当局とハードウェアメーカー間の摩擦は予測不可能なコストをもたらす。専門チップの調達期間は数週間ではなく四半期単位で計測され続けている。",
+        "こうした供給制約の中を生きる技術者たちは、モデルの性能だけでなく地政学的リスクも計算に入れざるを得ない。ハードウェアの希少性は単なるエンジニアリングの課題ではなく、規制上の変数となっている。",
+        "シリコン製造と国家による監督の交差点は、今後1十年にわたるエンタープライズソフトウェアの展開を規定し続ける。サプライチェーンの本質は、いまや政治的インフラそのものである。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "When a chief executive at the center of the global semiconductor supply chain tells regulators he does not recall specific business details, it highlights the immense political pressure surrounding AI hardware. This is not merely corporate theater; it reflects the reality that a handful of companies now control the physical foundations of the digital economy.",
+        "For readers in Tokyo, this dynamic feels distant yet intensely practical. Japanese enterprises trying to secure graphics processing units for domestic research initiatives face the downstream effects of these global supply bottlenecks and regulatory skirmishes.",
+        "This hardware tension will likely persist over the next 12 to 24 months, constrained by manufacturing capacity at foundries like TSMC and tightening export controls. The primary bottleneck is no longer software cleverness, but physical access to advanced silicon.",
+        "Domestic players such as Preferred Networks and SoftBank, alongside government-backed initiatives like METI's GENIAC programme, are attempting to build alternative pathways and secure domestic compute sovereignty, though catching up to global hardware titans remains a generational challenge."
+      ],
+      "ja": [
+        "世界的な半導体サプライチェーンの中心にいる最高経営責任者が、規制当局の追及に対して具体的な商談の記憶がないと答えるとき、それはAIハードウェアを巡る巨大な政治的プレッシャーを浮き彫りにする。これは単なる企業の劇場ではなく、少数の企業がデジタル経済の物理的基盤を握っているという現実の表れである。",
+        "東京で暮らす読者にとって、この力学は遠くの出来事でありながら非常に切実な問題でもある。国内の研究開発のために画像処理用半導体を確保しようとする企業は、こうした世界的な供給のボトルネックと規制を巡る小競り合いの波及効果を直接受けることになる。",
+        "このハードウェアの緊張関係は、台湾積体電路製造などの製造能力の限界や輸出管理の厳格化を背景に、今後12から24か月にわたって続くだろう。主要なボトルネックはもはやソフトウェアの巧みさではなく、先端シリコンへの物理的なアクセスそのものである。",
+        "国内では、Preferred Networksやソフトバンクに加え、経済産業省のGENIACプログラムなどの政府支援策が独自の計算基盤の確保や代替経路の構築を模索しているが、世界の巨大ハードウェア企業に追いつくことは世代を超えた課題であり続けている。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Semiconductor politics meets hardware scarcity at the top.",
+        "ja": "半導体の政治学とハードウェアの希少性"
+      },
+      "useCase": {
+        "en": "for a Tokyo-based infrastructure strategist evaluating long-term cloud commitments who needs to understand the geopolitical risks behind silicon supply chains",
+        "ja": "シリコンのサプライチェーンに潜む地政学リスクを把握したい、長期的なクラウド調達を評価する東京のインフラ戦略担当者向け"
+      },
+      "vsCompetitor": {
+        "en": "raw hardware allocation reports and traditional supply chain audits that assume predictable manufacturing capacity",
+        "ja": "製造能力の安定を前提とした従来のサプライチェーン監査やハードウェア配分レポート"
+      },
+      "tokyoTake": {
+        "en": "Global semiconductor politics directly dictates hardware costs in Tokyo, making local compute sovereignty a pressing strategic concern.",
+        "ja": "世界的な半導体の政治学が東京でのハードウェア調達コストを直接左右し、国内の計算基盤の確保が喫緊の戦略的課題となっている。"
+      }
+    },
+    "source": {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    "sourceGuid": "https://techcrunch.com/?p=3195721",
+    "status": "published"
+  },
+  {
     "slug": "an-offline-first-media-toolkit-built-on-merchant-ships",
     "category": "llm-tools",
     "issue": "Vol. 08",
@@ -1125,8 +1431,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Aikido Reaches a $4B Valuation on Automated Vulnerability Triage",
@@ -1227,8 +1533,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "GameMaker Clarifies AI Policy, Banning Unattributed Models",
@@ -1539,8 +1845,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
     },
     "title": {
       "en": "AWS Brings Anthropic Claude On-Premises to Keep Regulated Data In-House",
@@ -1643,8 +1949,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
     },
     "title": {
       "en": "When the Bitter Lesson Eats the Factory",
@@ -1845,8 +2151,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "OpenAI Affirms Human Control Over AI's Future",
@@ -1949,8 +2255,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Soket's Foundational AI Ambition Secures Funding from India",
@@ -2049,8 +2355,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0c"
     },
     "title": {
       "en": "DoorDash's LLM Cost Reduction Strategy",
@@ -2155,8 +2461,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Aries Global's AI Rollup Eyes Off-World Applications",
@@ -2259,8 +2565,8 @@
     "readingMinutes": 6,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "A Visual Guide to Agent Harnesses: Building Reliable AI Systems",
@@ -2679,8 +2985,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1717501218385-55bc3a95be94?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Indian AI Code Editor Rocket Shuts Down Amidst Stiff Competition",
@@ -2779,8 +3085,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0c"
     },
     "title": {
       "en": "Venndetta: A Daily Data Intuition Puzzle Game Powered by AI Agents",
@@ -2885,8 +3191,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Anthropic Denies Claude Is 'Trained to Sabotage Work'",
@@ -2983,8 +3289,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Comma.ai Demonstrates Advanced Perception with 'Balltoss'",
@@ -3083,8 +3389,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "OpenAI's Apple Countersuit: A Battle for AI Platform Control",
@@ -3187,7 +3493,7 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0c0c0e"
     },
     "title": {
@@ -3284,8 +3590,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Sakana AI's Approach to Models Extends Beyond National Security",
@@ -3494,8 +3800,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "Google Research Enhances Transformer Residual Connections for More Efficient AI",
@@ -3596,8 +3902,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Sessiongraph.ai Offers Visual Debugging for LLM Applications",
@@ -3702,8 +4008,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Simulated Market Game Demonstrates Rule-Based AI Traders",
@@ -3808,8 +4114,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "DeepMind's AI Agents Manage Compute for Gemini",
@@ -3910,8 +4216,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Nvidia Halts AI Chip Shipments to Southeast Asia",
@@ -4014,8 +4320,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "The Shifting Calculus of AI Self-Hosting",
@@ -4120,8 +4426,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Grand Theft Auto VI and the Scrutiny of AI Efficiency in Creative Work",
@@ -4224,8 +4530,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "US Tech Giants Embed AI as Core Strategy",
@@ -4330,8 +4636,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "llama.cpp Expands AMD GPU Support for Local LLMs",
@@ -4434,8 +4740,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "llm.asm: Running LLMs on Bare Metal",
@@ -4540,8 +4846,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "S&P Questions Nvidia's Governance, Citing 'Key Man' Risk",
@@ -4642,8 +4948,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "OpenAI Explores Superpolynomial Graph Diameter in New Research",
@@ -4744,8 +5050,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "OpenAI Unifies ChatGPT: Chat and Work Features Merge",
@@ -4948,8 +5254,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0c"
     },
     "title": {
       "en": "Anthropic's Amodei Addresses AI Control Concerns",
@@ -5052,8 +5358,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "Nvidia's AI Chip Dominance: A Strategic Industrial Debate",
@@ -5264,8 +5570,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "NVIDIA Expands Enterprise AI Development Platform",
@@ -5364,8 +5670,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "AI Agents Still Falter with Everyday Complexity",
@@ -5464,8 +5770,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "Meta's Muse Agent Integrates Walmart, Points to Off-World Commerce",
@@ -5664,8 +5970,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "OpenAI Introduces Shirudo, an AI for Autonomous Space Operations",
@@ -5770,8 +6076,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Anthropic's Claude Ship Automates Code Review and Approval",
@@ -5874,8 +6180,8 @@
     "readingMinutes": 7,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Supertake Automates Stock Portfolios from Market Predictions",
@@ -5978,8 +6284,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
     },
     "title": {
       "en": "Jensen Huang Reinstated at Nvidia, Stabilizing AI Hardware Future",
@@ -6078,8 +6384,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Geopolitics Tightens AI Hardware Supply, Casting Shadow on Off-World Ambitions",
@@ -6184,8 +6490,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Nvidia Charts a Course for Off-World AI Autonomy",
@@ -6288,8 +6594,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "Claude Artifacts: Persistent, Interactive AI Workspaces",
@@ -6502,8 +6808,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Donotaccept.ai Offers AI Content Protection",
@@ -6608,8 +6914,8 @@
     "readingMinutes": 6,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "The Unseen Costs of AI: Data Centers Face Global Backlash",
@@ -6708,8 +7014,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "Running Local LLMs: A Practical Guide",
@@ -6816,8 +7122,8 @@
     "readingMinutes": 6,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "OpenAI Explores Perplexity and the Nuance of LLM Intelligence",
@@ -6918,8 +7224,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Tasklet.ai: An AI Automation Concept Emerges on Hacker News",
@@ -7016,8 +7322,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
     },
     "title": {
       "en": "Signal restricts screenshots, citing AI surveillance threat",
@@ -7120,8 +7426,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "pwn.ai/upload2shell: AI-Assisted File Upload Exploitation",
@@ -7226,8 +7532,8 @@
     "readingMinutes": 6,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "Nvidia's Dual Trajectory: AI on Earth, Simulation in Orbit",
@@ -7328,8 +7634,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "AI Agents in Text Messages: A New Interface for Daily Tasks",
@@ -7430,8 +7736,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Digital Likeness Licensing Emerges for Micro-Content",
@@ -7638,8 +7944,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "AI Claims Riemann Hypothesis Solution, Signaling New Era in Abstract Reasoning",
@@ -7838,8 +8144,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Nvidia Incident Exposes Flaws in Off-World AI Simulation",
@@ -7932,318 +8238,6 @@
       "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/"
     },
     "sourceGuid": "https://techcrunch.com/?post_type=tc_podcast&#038;p=3190825",
-    "status": "published"
-  },
-  {
-    "slug": "ai-enhanced-cameras-and-microphones-for-the-home-office",
-    "category": "ai-gadgets",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-11-20T14:00:00.000Z",
-    "readingMinutes": 6,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e0e"
-    },
-    "title": {
-      "en": "AI-Enhanced Cameras and Microphones for the Home Office",
-      "ja": "AI搭載カメラとマイクが変えるホームオフィス"
-    },
-    "dek": {
-      "en": "New smart devices integrate on-device AI to optimize video calls, offering intelligent framing, noise cancellation, and automated meeting summaries for remote professionals.",
-      "ja": "オンデバイスAIを搭載した新しいスマートデバイスが登場。ビデオ通話を最適化し、インテリジェントなフレーミング、ノイズ除去、会議の自動要約をリモートワーカーに提供する。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "Hardware",
-        "ja": "ハードウェア"
-      },
-      {
-        "en": "Productivity",
-        "ja": "生産性"
-      },
-      {
-        "en": "Remote Work",
-        "ja": "リモートワーク"
-      },
-      {
-        "en": "Meeting AI",
-        "ja": "会議AI"
-      }
-    ],
-    "body": {
-      "en": [
-        "A new category of smart devices is emerging, designed to enhance the home office experience by integrating advanced AI directly into cameras and microphones. These gadgets aim to streamline virtual communication, addressing common pain points for professionals working remotely.",
-        "One such device, developed by a US-based startup specializing in meeting intelligence, combines a high-resolution camera with a sophisticated microphone array. Its core functionality relies on proprietary on-device AI algorithms that process audio and video in real-time.",
-        "The device automatically frames the speaker, ensuring they remain centered and visible even if they move around their workspace. Simultaneously, its noise cancellation technology isolates human speech, filtering out ambient sounds like keyboard clicks or household distractions, improving audio clarity for all participants.",
-        "Beyond real-time enhancements, the integrated AI can transcribe conversations and generate concise meeting summaries. This post-meeting automation reduces the administrative burden, allowing professionals to focus on discussion rather than note-taking during calls.",
-        "Pricing for these devices typically involves an upfront hardware cost, followed by a monthly subscription fee for advanced features like cloud-based summarization and transcription storage. For example, a model might cost around $200, with a $15 per month subscription for its full suite of AI capabilities.",
-        "This approach directly competes with a combination of dedicated webcams, standalone smart microphones, and cloud-based transcription services like Otter.ai or Notta. The appeal lies in integrating these functions into a single, seamless hardware-software solution.",
-        "> \"These gadgets promise to transform the mundane into the optimized, making every virtual interaction feel more professional and less fragmented.\"",
-        "The underlying technology often leverages smaller, efficient AI models for on-device processing to handle real-time tasks, while more powerful cloud LLMs like GPT-4o or Claude 3.5 are employed for complex tasks such as nuanced summarization and action item extraction. This hybrid architecture balances privacy, latency, and computational power."
-      ],
-      "ja": [
-        "高度なAIをカメラとマイクに直接統合することで、ホームオフィス体験を向上させる新しいスマートデバイスのカテゴリーが登場している。これらのガジェットは、仮想コミュニケーションを合理化し、リモートで働くプロフェッショナルが抱える一般的な課題に対処することを目的としている。",
-        "その一つは、会議インテリジェンスに特化した米国拠点のスタートアップが開発したもので、高解像度カメラと洗練されたマイクアレイを組み合わせている。その中核機能は、オーディオとビデオをリアルタイムで処理する独自のオンデバイスAIアルゴリズムに依拠している。",
-        "このデバイスは、話者がワークスペース内を動き回っても、自動的にフレーミングして常に中心に捉える。同時に、そのノイズキャンセレーション技術は人間の音声を分離し、キーボードの打鍵音や家庭内の雑音といった周囲の音をフィルタリングすることで、すべての参加者にとっての音声の明瞭度を向上させる。",
-        "リアルタイムの機能強化に加え、統合されたAIは会話を文字起こしし、簡潔な会議要約を生成できる。この会議後の自動化により、管理上の負担が軽減され、プロフェッショナルは通話中にメモを取るのではなく、議論に集中できるようになる。",
-        "これらのデバイスの価格設定は通常、初期ハードウェア費用と、クラウドベースの要約や文字起こし保存などの高度な機能に対する月額サブスクリプション料金で構成される。例えば、あるモデルは本体価格200ドル程度で、AI機能のフルスイートには月額15ドルのサブスクリプションが必要となる。",
-        "このアプローチは、専用ウェブカメラ、スタンドアロンのスマートマイク、Otter.aiやNottaのようなクラウドベースの文字起こしサービスを組み合わせたものと直接競合する。その魅力は、これらの機能を単一のシームレスなハードウェア・ソフトウェアソリューションに統合している点にある。",
-        "> 「これらのガジェットは、日常を最適化されたものに変え、あらゆる仮想インタラクションをよりプロフェッショナルで断片化されていないものにすることを約束する。」",
-        "基盤となる技術は、リアルタイムタスクのために効率的な小型AIモデルをオンデバイス処理に利用し、より複雑な要約やアクションアイテム抽出にはGPT-4oやClaude 3.5のような強力なクラウドLLMが用いられることが多い。このハイブリッドアーキテクチャは、プライバシー、レイテンシー、計算能力のバランスを取っている。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "このニュースは、AIが私たちの日常的な仕事環境、特にリモートワークの質をどのように向上させるかを示しています。スマートカメラやマイクが、まるで専属のオペレーターや書記のように、通話中の映像と音声を最適化し、会議内容を自動で記録・要約してくれるというものです。これにより、オンライン会議につきものだった「相手の顔が切れる」「ノイズで聞き取りにくい」「メモ取りに追われる」といったストレスが軽減されるでしょう。",
-        "東京のビジネスパーソンにとって、この種のデバイスは特に会議の効率化に貢献する可能性があります。例えば、グローバルチームとの英語での会議や、日本語と英語が混在するハイブリッド会議において、AIがリアルタイムでノイズを除去し、クリアな音声を提供することで、コミュニケーションの障壁が低くなります。また、議事録作成の負担が減ることで、本来の議論や意思決定に時間を割けるようになり、生産性の向上が期待できます。",
-        "こうしたデバイスが東京のオフィスやホームオフィスに普及するには、まず日本語の音声認識と要約精度がさらに向上することが鍵となります。現在は英語圏が先行していますが、12〜24ヶ月以内には、日本語に特化したチューニングが進み、国内のSaaSベンダーとの連携も進むことで、より実用的なレベルに達するでしょう。特に、法人向けのセキュリティ要件を満たすかどうかも重要な gating factor です。",
-        "日本国内では、PLAUD AIやNottaのような音声認識・要約サービスが既に普及しており、クラウドベースでの機能提供が先行しています。これらの既存サービスがハードウェアとの連携を強化するか、あるいは国内メーカーが同様のオンデバイスAI搭載ハードウェアを開発する可能性があります。特にNTTやソニーのような企業が、高品質な音声・映像技術とAIを組み合わせた製品を投入する動向に注目が集まります。",
-        "さらに遠い未来を見据えれば、AIが効率的で自律的な作業環境を構築する能力は、地球の枠を超える可能性を秘めています。人類が地球外居住地や長期宇宙ミッションを検討する際、東京のホームオフィス向けツールで磨かれた自動化とインテリジェンスは、人間が限られたリソースと極限環境で生産性と幸福を維持するための基盤となるかもしれません。"
-      ],
-      "ja": [
-        "This news highlights how AI can elevate our daily work environment, especially for remote work. Smart cameras and microphones act like dedicated operators and scribes, optimizing video and audio during calls and automatically recording and summarizing meeting content. This should reduce the common stresses associated with online meetings, such as speakers being cut off, difficulty hearing due to noise, or being overwhelmed by note-taking.",
-        "For Tokyo business professionals, these devices could significantly contribute to meeting efficiency. For instance, in English-language meetings with global teams or hybrid meetings mixing Japanese and English, AI's real-time noise reduction and clear audio provision would lower communication barriers. Furthermore, reducing the burden of minute-taking allows more time for actual discussion and decision-making, promising increased productivity.",
-        "For such devices to become widespread in Tokyo offices and home offices, a key factor will be the further improvement of Japanese speech recognition and summarization accuracy. While English-speaking regions are currently leading, within 12 to 24 months, Japanese-specific tuning and partnerships with domestic SaaS vendors should bring these tools to a practical level. Meeting corporate security requirements will also be a crucial gating factor.",
-        "In Japan, speech recognition and summarization services like PLAUD AI and Notta are already popular, with cloud-based offerings leading the way. It is possible these existing services will strengthen their hardware integration, or domestic manufacturers might develop similar on-device AI-equipped hardware. Particular attention will be paid to moves by companies like NTT or Sony, who might introduce products combining high-quality audio-visual technology with AI.",
-        "Looking further ahead, the ability of AI to create efficient, self-sustaining work environments could extend beyond Earth. As humanity considers off-world habitats or long-duration space missions, the automation and intelligence refined in tools for a Tokyo home office might become foundational for sustaining human productivity and well-being in environments where human resources are critically limited and every interaction matters."
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Smart cameras and mics with on-device AI for better calls.",
-        "ja": "AI搭載カメラとマイクで通話体験を向上。"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based remote professional who frequently attends online meetings, this device automates intelligent framing, noise cancellation, and meeting summarization, reducing post-call administrative tasks.",
-        "ja": "オンライン会議に頻繁に参加する東京のリモートワーカーが、通話後の事務作業を減らすため、インテリジェントなフレーミング、ノイズ除去、会議要約を自動化する。"
-      },
-      "vsCompetitor": {
-        "en": "This integrates functions typically handled by separate webcams (Logitech Brio), smart microphones (Shure MV7), and cloud-based transcription services (Otter.ai, Notta) into a single hardware-software solution, offering a more seamless experience.",
-        "ja": "これは、ウェブカメラ、スマートマイク、クラウド文字起こしサービス（Otter.ai、Notta）がそれぞれ担う機能を統合し、よりシームレスな体験を提供する。"
-      },
-      "tokyoTake": {
-        "en": "While promising for remote work efficiency, Japanese language support for transcription and summarization is crucial. Current offerings are US-centric; wait 12-24 months for robust Japanese fine-tuning and local partnerships before widespread adoption in Tokyo.",
-        "ja": "リモートワーク効率化には期待できるが、日本語の文字起こし・要約精度が鍵。現状は米国中心であり、東京で広く普及するには日本語特化チューニングと国内連携が1〜2年後に進むのを待つ必要がある。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3186208",
-    "status": "published"
-  },
-  {
-    "slug": "apples-reported-on-device-ai-agent-for-mac",
-    "category": "workflow",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-11-20T00:56:01.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
-    },
-    "title": {
-      "en": "Apple's Reported On-Device AI Agent for Mac",
-      "ja": "Appleが開発中のMac向けオンデバイスAIエージェント"
-    },
-    "dek": {
-      "en": "Reports suggest Apple is developing an AI agent for macOS, aiming for deep system integration and cross-application automation directly on user devices.",
-      "ja": "AppleがmacOS向けにAIエージェントを開発中と報じられている。システムへの深い統合と、デバイス上でのアプリ横断型自動化を目指す。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "November 20, 2026",
-      "ja": "2026年11月20日"
-    },
-    "tags": [
-      {
-        "en": "Apple",
-        "ja": "Apple"
-      },
-      {
-        "en": "macOS",
-        "ja": "macOS"
-      },
-      {
-        "en": "AI Agent",
-        "ja": "AIエージェント"
-      },
-      {
-        "en": "Workflow Automation",
-        "ja": "ワークフロー自動化"
-      }
-    ],
-    "body": {
-      "en": [
-        "Apple is reportedly developing an on-device AI agent designed to automate tasks across its macOS ecosystem.",
-        "This agent is envisioned to operate locally on Mac hardware, suggesting a focus on privacy and direct system control rather than cloud-based processing. The core capability would be interacting with applications and system functions to complete complex user requests.",
-        "> an AI agent that runs your Mac",
-        "Users could instruct the agent to perform multi-step operations, such as summarizing a document from Pages, scheduling a meeting in Calendar, and drafting an email in Mail, all without manual intervention. This moves beyond simple voice commands or single-app AI features.",
-        "It would likely compete with Microsoft's Copilot, which integrates into Windows and Microsoft 365, but with Apple's characteristic emphasis on user experience and tight hardware-software integration. Existing macOS automation tools like Shortcuts and Automator offer glimpses into this potential.",
-        "Details on pricing or specific availability are not yet known, as this remains a reported development. Such a feature would likely be integrated into macOS, potentially requiring newer hardware.",
-        "The development of such an agent signals a fundamental shift in how humans might interact with digital systems. It moves computing from a tool we operate to a partner that anticipates needs and executes complex intentions autonomously, potentially redefining the boundaries between user and machine in the digital realm."
-      ],
-      "ja": [
-        "AppleがmacOS上で動作するオンデバイスAIエージェントの開発を進めていると報じられている。",
-        "このAIエージェントは、Macのハードウェア上でローカルに動作するよう設計されており、プライバシー保護とシステムへの深い統合が特徴になるだろう。その主要な機能は、アプリケーションやシステム機能を横断して複雑なユーザー要求を自動で実行することだ。",
-        "> Macを動作させるAIエージェント",
-        "ユーザーはエージェントに対し、Pagesで書類を要約し、カレンダーで会議をスケジュールし、メールで下書きを作成するといった一連の複数ステップ作業を指示できるようになる。これは、単一アプリ内のAI機能やシンプルな音声コマンドを超えたものだ。",
-        "競合としては、WindowsやMicrosoft 365に統合されたMicrosoft Copilotが挙げられるが、Appleは独自のユーザー体験とハードウェア・ソフトウェアの密接な連携を重視するだろう。既存のmacOSの「ショートカット」や「Automator」といった自動化ツールが、その可能性の一端を示している。",
-        "現在のところ、価格設定や具体的な提供時期に関する詳細は不明だ。これはまだ報道段階の開発であり、macOSの機能として統合され、最新のハードウェアを必要とする可能性もある。",
-        "このようなエージェントの開発は、人間がデジタルシステムとどのように対話するかという根本的な変化を示唆している。これは、私たちが操作するツールとしてのコンピューティングから、ニーズを予測し、複雑な意図を自律的に実行するパートナーへと移行するものであり、デジタル領域におけるユーザーと機械の境界を再定義する可能性を秘めている。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Apple is reportedly developing an advanced digital assistant for its Mac computers. Unlike current voice assistants that respond to simple commands, this \"AI agent\" would be like a highly capable personal assistant who can understand complex requests and carry out multi-step tasks across different applications on your computer. Imagine telling your Mac, \"Prepare a summary of my last five emails about Project X, find relevant files, and draft a presentation slide based on them,\" and it does it all automatically. This system would run directly on your Mac, not through a distant server, which is a key difference.",
-        "For Tokyo readers, this could mean a significant shift in how administrative tasks are handled in offices or for solo professionals. Consider the daily grind of processing invoices, compiling reports, or scheduling meetings across different time zones. An AI agent could automate these repetitive, time-consuming operations, freeing up valuable time for more strategic work. It could also enhance accessibility for those who find traditional interfaces challenging, making digital tools more inclusive.",
-        "If these reports are accurate, a public release could be 12-24 months away, likely tied to a major macOS update. The primary gating factor for its utility in Japan will be the quality and robustness of its Japanese language processing and its ability to integrate with Japanese-specific applications and workflows. Apple has a strong history of localization, but deep OS-level agency requires more than just translation.",
-        "While no direct Japanese counterpart offers this level of deep, cross-application OS integration, companies like Preferred Networks and Sakana AI are focused on developing advanced AI models. In terms of user-facing automation, LINE WORKS or freee offer some workflow automation within their ecosystems, but not across the entire OS. The gap remains for a truly integrated, on-device agent in the Japanese market."
-      ],
-      "ja": [
-        "AppleがMacパソコン向けに、より高度なデジタルアシスタントを開発していると報じられています。現在の音声アシスタントが単純な命令に答えるのに対し、この「AIエージェント」は、まるで非常に有能な秘書のように、複雑な要求を理解し、パソコン上の異なるアプリケーションを横断して複数の手順からなる作業をこなすことができます。「プロジェクトXに関する最近のメール5通を要約し、関連ファイルを検索して、それに基づいてプレゼンテーションのスライドを作成して」とMacに指示すれば、すべて自動で実行されるようなイメージです。このシステムは、遠く離れたサーバーではなく、Mac本体で直接動作する点が大きな違いです。",
-        "東京の読者にとって、これはオフィスや個人事業主の事務作業のあり方を大きく変える可能性があります。請求書の処理、レポートの作成、異なるタイムゾーンでの会議設定など、日々の繰り返し作業を考えてみてください。AIエージェントは、こうした時間のかかる定型業務を自動化し、より戦略的な仕事に貴重な時間を充てることを可能にします。また、従来のインターフェース操作に困難を感じる方々にとってのアクセシビリティも向上させ、デジタルツールをより包括的なものにするかもしれません。",
-        "もしこの報道が正確であれば、一般公開は12〜24か月後、主要なmacOSアップデートと連携して行われる可能性があります。日本での実用性を左右する主な要因は、その日本語処理の品質と堅牢性、そして日本の特定のアプリケーションやワークフローとの統合能力です。Appleはローカライズに強い実績がありますが、OSレベルでの深いエージェント機能は単なる翻訳以上のものを要求します。",
-        "日本国内で、このレベルの深いアプリケーション横断型OS統合を提供する直接の競合はまだありません。しかし、Preferred NetworksやSakana AIのような企業が高度なAIモデル開発に注力しています。ユーザー向けの自動化という点では、LINE WORKSやfreeeがそれぞれのエコシステム内で一部のワークフロー自動化を提供していますが、OS全体にわたるものではありません。日本市場では、真に統合されたオンデバイスエージェントの分野にまだ大きなギャップがあります。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Mac's on-device AI agent for cross-app automation.",
-        "ja": "Macのアプリ横断AIエージェント。"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based marketing manager who needs to synthesize data from multiple applications into a presentation and email, this agent could automate the entire workflow from data extraction to draft creation.",
-        "ja": "複数のアプリからデータを抽出し、プレゼンテーションやメールを作成する必要がある東京のマーケティングマネージャーにとって、データ抽出から下書き作成までのワークフローを自動化できる。"
-      },
-      "vsCompetitor": {
-        "en": "This competes with Microsoft Copilot's system-level integration but promises Apple's signature on-device privacy and seamless hardware-software experience, going beyond current macOS Shortcuts.",
-        "ja": "Microsoft Copilotのシステムレベル統合と競合するが、Apple独自のオンデバイスプライバシーとハードウェア・ソフトウェアのシームレスな体験を約束し、既存のmacOSショートカットを超える。"
-      },
-      "tokyoTake": {
-        "en": "While details are scarce, an on-device agent could offer strong privacy and performance benefits for Japanese users handling sensitive data, assuming robust Japanese language processing is built in from day one.",
-        "ja": "詳細は不明だが、オンデバイスエージェントは機密データを扱う日本のユーザーにとって、強力なプライバシーとパフォーマンスのメリットをもたらす。日本語処理が最初から堅牢に組み込まれるかが鍵だ。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3190713",
-    "status": "published"
-  },
-  {
-    "slug": "claude-demonstrates-advanced-reasoning-in-black-hole-physics",
-    "category": "llm-tools",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-11-19T17:30:44.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
-    },
-    "title": {
-      "en": "Claude Demonstrates Advanced Reasoning in Black Hole Physics",
-      "ja": "Claude、ブラックホール物理学で高度な推論能力を示す"
-    },
-    "dek": {
-      "en": "Anthropic's latest research reveals Claude's capacity for complex scientific problem-solving, pushing the boundaries of what large language models can model and understand.",
-      "ja": "Anthropicの最新研究は、Claudeが複雑な科学的問題解決能力を持つことを明らかにし、大規模言語モデルのモデル化・理解能力の限界を押し広げている。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "LLM Research",
-        "ja": "LLM研究"
-      },
-      {
-        "en": "Scientific Discovery",
-        "ja": "科学的発見"
-      },
-      {
-        "en": "Anthropic",
-        "ja": "Anthropic"
-      }
-    ],
-    "body": {
-      "en": [
-        "AnthropicのLLMであるClaudeが、ブラックホール物理学の分野で高度な推論能力を発揮したと、同社の最新研究が報告している。",
-        "この研究は、Claudeが単なる事実の検索やテキスト生成を超え、極めて抽象的な概念を処理し、そこから推論を行う能力を持つことを示している。これは、理論物理学における複雑な問題設定を理解し、その解決に貢献できる可能性を秘める。",
-        "米国を拠点とするAnthropicがこの研究成果を発表したのは2026年11月19日である。これは特定の製品リリースではなく、大規模言語モデルの基礎的な能力を探る学術的な取り組みに位置づけられる。",
-        "研究は、Claudeがブラックホールの挙動を記述する方程式や理論モデルを分析し、新たな洞察を導き出すプロセスに関与したことを示唆している。これは、科学的発見のプロセスにおいてAIがより深い役割を果たす可能性を提示する。",
-        "この種の高度な推論能力は、GPT-4oやGeminiといった他の主要なLLMとの間で、モデルの知的潜在能力における競争軸を形成する。直接的な競合製品というよりは、基礎研究の最前線での能力比較と捉えるべきだろう。",
-        "現状では、この研究が東京のビジネスプロフェッショナルの具体的な日々のタスクを直接的に変えるものではない。しかし、将来的に極めて専門性の高い科学分野やエンジニアリング分野で、AIが人間の研究者や設計者の強力な共同研究者となる可能性を示している。",
-        "いずれは、このような能力が地球外生命体の信号解読、恒星間航行のための推進システム設計、あるいは他の惑星のテラフォーミング計画といった、人類が地球の枠を超えて活動する際の複雑な課題解決に貢献する日が来るかもしれない。"
-      ],
-      "ja": [
-        "AnthropicのLLMであるClaudeが、ブラックホール物理学の分野で高度な推論能力を発揮したと、同社の最新研究が報告している。",
-        "この研究は、Claudeが単なる事実の検索やテキスト生成を超え、極めて抽象的な概念を処理し、そこから推論を行う能力を持つことを示している。これは、理論物理学における複雑な問題設定を理解し、その解決に貢献できる可能性を秘める。",
-        "米国を拠点とするAnthropicがこの研究成果を発表したのは2026年11月19日である。これは特定の製品リリースではなく、大規模言語モデルの基礎的な能力を探る学術的な取り組みに位置づけられる。",
-        "研究は、Claudeがブラックホールの挙動を記述する方程式や理論モデルを分析し、新たな洞察を導き出すプロセスに関与したことを示唆している。これは、科学的発見のプロセスにおいてAIがより深い役割を果たす可能性を提示する。",
-        "この種の高度な推論能力は、GPT-4oやGeminiといった他の主要なLLMとの間で、モデルの知的潜在能力における競争軸を形成する。直接的な競合製品というよりは、基礎研究の最前線での能力比較と捉えるべきだろう。",
-        "現状では、この研究が東京のビジネスプロフェッショナルの具体的な日々のタスクを直接的に変えるものではない。しかし、将来的に極めて専門性の高い科学分野やエンジニアリング分野で、AIが人間の研究者や設計者の強力な共同研究者となる可能性を示している。",
-        "いずれは、このような能力が地球外生命体の信号解読、恒星間航行のための推進システム設計、あるいは他の惑星のテラフォーミング計画といった、人類が地球の枠を超えて活動する際の複雑な課題解決に貢献する日が来るかもしれない。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This research from Anthropic shows that their AI model, Claude, can handle very complex ideas, specifically in black hole physics. Think of it like a super-smart research assistant that can not only read all the physics papers but also start to connect the dots and suggest new ideas, going beyond what a typical search engine or even a human expert might do quickly.",
-        "For Tokyo readers, this isn't about an immediate app or service. Instead, it points to a future where AI could significantly accelerate high-level scientific and engineering research. Imagine AI assisting in designing advanced earthquake-resistant structures, optimizing urban energy grids with complex simulations, or even contributing to new material science discoveries vital for Japan's manufacturing sector. The change would be in the speed and depth of R&D, making previously intractable problems more approachable.",
-        "The practical impact for everyday professionals in Tokyo is still a long way off — likely 3 to 5 years, or even longer. The main gating factor is moving from abstract research capabilities to robust, user-friendly tools that are specifically fine-tuned for practical applications and integrated into existing workflows, especially those with Japanese language and cultural nuances. The cost of running such advanced models also needs to drop significantly for widespread adoption.",
-        "In Japan, entities like the University of Tokyo's Matsuo Lab are conducting fundamental AI research, pushing the boundaries of what models can do. For applying AI to complex industrial simulations and R&D, Preferred Networks (PFN) is a key player. While PFN focuses on deep learning for real-world industrial problems, the gap remains in having a general-purpose LLM demonstrating this specific level of abstract scientific reasoning capability developed domestically and applied to uniquely Japanese challenges."
-      ],
-      "ja": [
-        "Anthropicによるこの研究は、同社のAIモデル「Claude」（クロード）が、ブラックホール物理学のような非常に複雑な概念を扱えることを示しています。これは、まるで物理学の論文をすべて読み込むだけでなく、点と点をつなぎ合わせて新しいアイデアを提案できる、非常に賢い研究助手のようです。通常の検索エンジンや、熟練した人間の専門家が迅速に行う以上のことを可能にするかもしれません。",
-        "東京で暮らす皆さんにとって、これはすぐに使えるアプリやサービスの話ではありません。むしろ、AIが高度な科学研究や工学研究を大幅に加速する未来を示唆しています。例えば、AIが高度な耐震構造の設計を支援したり、複雑なシミュレーションを用いて都市のエネルギー網を最適化したり、日本の製造業にとって不可欠な新素材の発見に貢献したりする未来を想像してみてください。変化は研究開発のスピードと深さに現れ、これまで解決困難だった問題がより取り組みやすくなるでしょう。",
-        "しかし、東京の一般のプロフェッショナルにとって、この研究が実用的な影響をもたらすまでには、まだ長い時間がかかります。おそらく3年から5年、あるいはそれ以上かかるでしょう。主な障壁は、抽象的な研究能力を、具体的な応用向けに精密に調整され、既存のワークフロー、特に日本語や日本の文化的なニュアンスに対応した堅牢で使いやすいツールへと移行させることです。また、このような高度なモデルを運用するコストが、広く普及するためには大幅に下がる必要があります。",
-        "日本国内では、東京大学の松尾研究室などがAIの基礎研究を行い、モデルができることの限界を押し広げています。AIを複雑な産業シミュレーションや研究開発に応用する分野では、Preferred Networks（プリファード・ネットワークス、PFN）が主要なプレーヤーです。PFNは現実世界の産業問題に深層学習を適用することに注力していますが、今回のような抽象的な科学的推論能力を持つ汎用LLMが国内で開発され、日本独自の課題に応用されるまでにはまだ隔たりがあります。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Claude navigates black hole physics.",
-        "ja": "Claude、ブラックホール物理学を解く。"
-      },
-      "useCase": {
-        "en": "For future theoretical physicists or aerospace engineers, it might offer an AI co-pilot for modeling complex phenomena or designing advanced systems.",
-        "ja": "将来の理論物理学者や航空宇宙エンジニアが、複雑な現象のモデリングや高度なシステム設計を行う際のAI副操縦士となる可能性を秘める。"
-      },
-      "vsCompetitor": {
-        "en": "This research primarily competes with other advanced LLMs like GPT-4o or Gemini in demonstrating raw reasoning prowess, rather than directly with existing commercial tools.",
-        "ja": "この研究は、既存の商用ツールと直接競合するのではなく、GPT-4oやGeminiのような他の高度なLLMと、純粋な推論能力の点で競い合っている。"
-      },
-      "tokyoTake": {
-        "en": "While not an immediate tool for Tokyo professionals, this research underscores the long-term potential for LLMs to handle highly abstract, scientific tasks. It suggests a future where complex R&D in fields like advanced materials or urban infrastructure might be significantly accelerated, though practical application in Japanese contexts is still years away.",
-        "ja": "東京のプロフェッショナルにとって即座に使えるツールではないが、この研究はLLMが高度に抽象的な科学的タスクを処理する長期的な可能性を示している。先進素材や都市インフラなどの複雑な研究開発が大幅に加速される未来を示唆するが、日本での実用化にはまだ数年を要するだろう。"
-      }
-    },
-    "source": {
-      "name": "Hacker News Top",
-      "url": "https://www.anthropic.com/research/claude-black-hole-physics"
-    },
-    "sourceGuid": "https://news.ycombinator.com/item?id=50563148",
     "status": "published"
   }
 ]
