@@ -1,5 +1,617 @@
 [
   {
+    "slug": "building-a-global-honeypot-network-to-trap-llm-scrapers",
+    "category": "dev-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-06T20:02:17.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
+    },
+    "title": {
+      "en": "Building a Global Honeypot Network to Trap LLM Scrapers",
+      "ja": "LLMスクraperを欺くグローバル・ハニーポット網の構築"
+    },
+    "dek": {
+      "en": "A new defense network deploys decoy endpoints to identify and catalog automated model scrapers.",
+      "ja": "自動モデルスクレイパーを特定しカタログ化する新たな防衛網の仕組み。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Security",
+        "ja": "セキュリティ"
+      },
+      {
+        "en": "Scraping",
+        "ja": "スクレイピング"
+      },
+      {
+        "en": "Infrastructure",
+        "ja": "インフラ"
+      }
+    ],
+    "body": {
+      "en": [
+        "Vectoral has introduced an LLM honeypot network designed to catch automated scraping bots that harvest data to train foundational models without consent. The service deploys deceptive web endpoints disguised as valuable text corpora to trap crawlers in the act.",
+        "Operating from the United States, Vectoral targets a growing friction point between independent content creators and aggressive data acquisition pipelines. The underlying stack relies on custom traffic analysis and heuristic detection rather than a proprietary LLM.",
+        "Pricing details for enterprise integrations remain unpublicized, positioning the initial release as an open utility for security researchers and web administrators tracking unauthorized ingestion.",
+        "This system competes with traditional Web Application Firewalls (WAFs) and standard robots.txt exclusion protocols, offering active deception rather than passive blocking.",
+        "> \"Deploying deceptive endpoints allows administrators to observe unauthorized data harvesting in real time.\"",
+        "For technical teams managing high-traffic documentation or proprietary archives, the tool shifts security operations from reactive blocking to proactive identification of scraping agents."
+      ],
+      "ja": [
+        "Vectoralは、同意なしに基礎モデルの学習用データを収集する自動スクレイピング・ボットを捕捉するためのLLMハニーポットネットワークを発表した。価値の高いテキストコーパスを装った欺瞞的なウェブエンドポイントを配置し、クローラーを誘い込む仕組みである。",
+        "米国を拠点とするVectoralは、独立系コンテンツ制作者と積極的なデータ収集パイプラインの間に生じる摩擦に着目している。基盤技術には独自LLMではなく、カスタムのトラフィック解析とヒューリスティック検出が採用されている。",
+        "エンタープライズ向け統合の価格設定は公開されておらず、今回の初期リリースは不正なデータ収集を追跡するセキュリティ研究者やウェブ管理者のためのオープンなユーティリティとして位置づけられている。",
+        "このシステムは、従来のウェブアプリケーションファイアウォール（WAF）や標準的なrobots.txtの除外プロトコルと競合し、受動的なブロックではなく能動的な欺瞞を提供する。",
+        "> 「欺瞞的なエンドポイントの配置により、管理者は不正なデータ収集をリアルタイムで観察できる。」",
+        "高トラフィックのドキュメントや独自のアーカイブを管理する技術チームにとって、このツールは、受動的な遮断からスクレイピング・エージェントの能動的な特定へとセキュリティ運用を移行させる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Web scraping has become an invisible tax on digital infrastructure, as automated agents continuously harvest public pages to feed overseas foundational models. This project sets up deceptive traps on the web to catch those automated data collectors in the act.",
+        "For Tokyo-based digital service providers, publishers, and enterprise engineering teams, defending proprietary content against aggressive crawlers is an ongoing operational cost. A reliable honeypot network could eventually provide a clearer view of who is taking what, reducing the need for constant, manual firewall tweaks.",
+        "Practical adoption in Japan will likely take 12 to 24 months, depending on how quickly local infrastructure providers integrate automated deception tools and whether legal frameworks around data scraping evolve to support active countermeasures.",
+        "Japanese firms like LAC or NTT Security already manage advanced threat intelligence for domestic corporate infrastructure, though adapting these services specifically for aggressive LLM crawlers remains an emerging requirement."
+      ],
+      "ja": [
+        "ウェブスクレイピングは、海外の基礎モデルに学習データを供給するために自動エージェントが公開ページを巡回し続けることで、デジタルインフラにおける目に見えない負担となっている。このプロジェクトは、ウェブ上に欺瞞的な罠を仕掛け、そうした自動データ収集者を現行犯で捉える仕組みを提供する。",
+        "東京のデジタルサービス提供者、出版社、そして企業のエンジニアリングチームにとって、積極的なクローラーから自社コンテンツを守ることは継続的な運用コストとなっている。信頼性の高いハニーポット網が普及すれば、誰がどのデータを持ち去っているかを把握しやすくなり、手動によるファイアウォールの調整頻度を下げることができるようになる。",
+        "国内での実用化には12から24か月程度かかると見込まれる。国内のインフラ事業者がこうした欺瞞ツールをどの程度迅速に統合するか、またデータスクレイピングに関する法整備が能動的な対策をどこまで容認するかが鍵となる。",
+        "ラックやNTTセキュリティなどの国内企業はすでに法人インフラ向けの高度な脅威インテリジェンスを運用しているが、LLMクローラーに特化した対策の組み込みは今後の課題として残されている。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Decoy endpoints that trap LLM scraping bots.",
+        "ja": "LLMスクレイパーを欺くハニーポット網。"
+      },
+      "useCase": {
+        "en": "For a Tokyo-based web administrator managing proprietary documentation who wants to identify and log unauthorized LLM scrapers.",
+        "ja": "独自の文書を管理するウェブ管理者が、不正なLLMスクレイパーを特定しログに記録するために用いる。"
+      },
+      "vsCompetitor": {
+        "en": "Standard robots.txt and traditional web application firewalls, offering active deception rather than passive blocking.",
+        "ja": "従来のrobots.txtやウェブアプリケーションファイアウォール。受動的ブロックではなく能動的な欺瞞を提供する点異なる。"
+      },
+      "tokyoTake": {
+        "en": "An intriguing defensive utility for web operators, though Japanese enterprises with static documentation will weigh the operational overhead against existing WAF solutions.",
+        "ja": "ウェブ運用者向けの興味深い防衛ツールであるが、静的な文書を扱う国内企業にとっては、既存のWAF対策に対する運用負荷の検証が必要となる。"
+      }
+    },
+    "source": {
+      "name": "Hacker News Top",
+      "url": "https://vectoral.com/blog/llm-honeypot-network"
+    },
+    "sourceGuid": "https://news.ycombinator.com/item?id=50787125",
+    "status": "published"
+  },
+  {
+    "slug": "anything-shuts-down-its-ai-app-builder-after-reaching-a-100m-valuation",
+    "category": "llm-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-06T21:42:49.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
+    },
+    "title": {
+      "en": "Anything Shuts Down Its AI App Builder After Reaching a $100M Valuation",
+      "ja": "AIアプリ開発のAnything、評価額1億ドル到達から1年でサービス終了へ"
+    },
+    "dek": {
+      "en": "The startup promised software development without writing code. Twelve months later, the product is offline.",
+      "ja": "コードを書かずにソフトウェア開発ができると謳ったスタートアップが、わずか1年で幕を閉じる。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "LLM Tools",
+        "ja": "LLMツール"
+      },
+      {
+        "en": "Startups",
+        "ja": "スタートアップ"
+      },
+      {
+        "en": "Software Development",
+        "ja": "ソフトウェア開発"
+      }
+    ],
+    "body": {
+      "en": [
+        "Anything, a venture-backed startup that promised to let users build software entirely through conversational prompts, is shutting down its flagship AI application builder. The company launched the product amidst the broader industry push toward natural-language programming, often termed vibe-coding.",
+        "The abrupt closure comes roughly one year after the startup secured a valuation of one hundred million dollars from institutional investors. Despite the capital injection and early media attention, the underlying technology struggled to move beyond rudimentary prototypes into production-grade software that engineers or product managers could reliably depend on.",
+        "The tool was built on top of commercially available foundation models, using prompt orchestration to generate web applications from text descriptions. It competed directly with a crowded field of code-generation assistants and rapid prototyping tools, including Cursor, v0 by Vercel, and Bolt.new.",
+        "Priced initially at standard monthly subscription tiers for professional developers and non-technical founders, the platform attempted to capture the mid-market workflow. However, maintenance of generated codebases proved too fragile for actual deployment.",
+        "> Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation.",
+        "For professional engineers and product managers, the shutdown marks a pragmatic reality check on prompt-driven software creation. While natural-language interfaces excel at generating isolated components, they frequently stumble when managing state, database migrations, and long-term architectural debt.",
+        "The sudden exit leaves users who built internal tools on the platform with the task of migrating their codebases to standard repositories. It underscores the fragility of relying on venture-backed wrappers whose underlying economics depend entirely on constant API iteration and heavy subsidization."
+      ],
+      "ja": [
+        "対話型のプロンプトだけでソフトウェアを構築できると謳い、多額の資金を集めていたスタートアップ「Anything」が、主力製品であるAIアプリ開発ツールの提供を終了する。同社は、自然言語によるプログラミングを掲げるブームの最中にサービスを展開していた。",
+        "今回の突然の閉鎖は、機関投資家から1億ドルの企業評価額を獲得してからわずか1年ほどで訪れた。潤沢な資金と初期のメディア露出にもかかわらず、その基盤技術は単なるプロトタイプの域を脱せず、エンジニアやプロダクトマネージャーが実務で信頼して使えるソフトウェアを生み出すには至らなかった。",
+        "このツールは市販の基盤モデルをベースに構築され、テキストの説明からウェブアプリケーションを生成するオーケストレーションを特徴としていた。CursorやVercelのv0、Bolt.newといった、コード生成アシスタントやラピッドプロトタイピングの競合がひしめく市場で戦っていた。",
+        "プロの開発者や非技術系の創業者を対象とした標準的な月額サブスクリプションモデルで提供され、ミドルマーケットの効率化を狙った。しかし、生成されたコードベースの保守運用は実運用に耐えるにはあまりに脆弱であった。",
+        "> Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation.",
+        "プロフェッショナルなエンジニアやプロダクトマネージャーにとって、今回の撤退はプロンプト主導型開発の現実を突きつけるものである。自然言語インターフェースは単体のコンポーネント作成には長けているものの、状態管理やデータベース移行、長期的なアーキテクチャの負債を扱う場面では依然として限界がある。",
+        "この突然のサービス終了により、同プラットフォーム上で社内ツールを構築していたユーザーは、コードベースを標準的なリポジトリへ移行する作業を迫られる。これは、APIの仕様変更と巨額の助成金に依存するベンチャー企業のツールに業務基盤を預けることのリスクを浮き彫りにしている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Anything was an app builder that allowed users to create software simply by describing what they wanted in plain language, backed by significant venture capital.",
+        "For Tokyo-based professionals, the closure serves as a reminder that tools promising instant software creation without technical expertise often collapse when real-world complexity, maintenance, and security enter the picture.",
+        "This shift will likely play out over the next 6 to 12 months, as organizations realize that rapid prototyping wrappers cannot replace robust internal engineering or established enterprise software suites.",
+        "Japanese firms like freee and Money Forward, as well as domestic AI startups such as ELYZA, approach enterprise automation with a focus on compliance, stability, and localized support rather than speculative conversational shortcuts."
+      ],
+      "ja": [
+        "Anythingは、言葉で指示するだけで誰でもアプリを作れると謳い、多額の資金を集めていたツールである。",
+        "東京のビジネスパーソンにとって、今回のサービス終了は、専門知識なしで瞬時にソフトウェアができるという触れ込みのツールが、実際の複雑な運用や保守の壁に直面して容易に頓挫するという現実を示している。",
+        "今後半年から1年かけて、企業はこうした表面的なプロトタイピングツールが、堅牢な社内エンジニアリングや信頼性の高い既存の業務システムを代替できないことに気づいていくだろう。",
+        "日本国内では、freeeやマネーフォワード、あるいはELYZAといった企業が、投機的な会話型ショートカットではなく、コンプライアンスや安定性、手厚いサポートを重視した実用的なアプローチをとっている。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "A conversational app builder that failed to survive past its first year.",
+        "ja": "対話型アプリ開発、1年で幕を閉じる"
+      },
+      "useCase": {
+        "en": "For a Tokyo-based product manager evaluating rapid prototyping tools who needs to know whether prompt-driven builders are reliable enough for production workflows.",
+        "ja": "プロンプト駆動型ツールを検証するプロダクトマネージャーが、本番環境での実用性を判断する際に参照するもの。"
+      },
+      "vsCompetitor": {
+        "en": "It competed with established code generation assistants like Cursor, v0, and Bolt.new, but offered less architectural stability.",
+        "ja": "Cursorやv0、Bolt.newなどの競合が存在したが、アーキテクチャの安定性で劣った。"
+      },
+      "tokyoTake": {
+        "en": "The shutdown confirms that Tokyo enterprises should stick to proven engineering pipelines rather than relying on ephemeral foreign wrappers.",
+        "ja": "今回の撤退劇は、東京の企業がはかない海外製ラッパーよりも確実なエンジニアリング基盤に依拠すべきであることを証明している。"
+      }
+    },
+    "source": {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    "sourceGuid": "https://techcrunch.com/?p=3195787",
+    "status": "published"
+  },
+  {
+    "slug": "google-updates-gemini-api-with-mid-conversation-state-edits",
+    "category": "dev-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-06T17:08:35.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
+    },
+    "title": {
+      "en": "Google Updates Gemini API with Mid-Conversation State Edits",
+      "ja": "Google、Gemini APIに会話途中からの状態修正機能を追加"
+    },
+    "dek": {
+      "en": "Developers can now modify past turns in an active Gemini API session without restarting the context window from scratch.",
+      "ja": "Gemini APIの対話途中での状態変更が可能に。コンテキストを最初から構築し直す手間を削減。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Google",
+        "ja": "Google"
+      },
+      {
+        "en": "Gemini API",
+        "ja": "Gemini API"
+      },
+      {
+        "en": "Developer Tools",
+        "ja": "開発者ツール"
+      }
+    ],
+    "body": {
+      "en": [
+        "Google has rolled out an update to the Gemini API that allows developers to edit previous turns within an active conversation without resetting the entire context window. Built and maintained by Google in the United States, the feature targets engineers building complex, multi-turn agentic applications where prompt correction is frequently required.",
+        "Historically, modifying a past interaction in a language model session meant dropping the history and re-submitting the token sequence from the start. This introduced latency and increased token consumption for applications running automated routines. The new mid-conversation update function allows programmatic intervention mid-stream, offering a more direct mechanism for error correction.",
+        "Pricing follows standard Gemini API usage tiers based on input and output token volumes, utilizing Google's proprietary Gemini model family. The capability competes directly with state-management features found in the Anthropic Claude API and OpenAI's chat completion endpoints, which have increasingly focused on developer ergonomics and session control.",
+        "> Mid-conversation updates let developers modify past turns without starting over.",
+        "For software engineers and product teams building customer support agents or interactive assistants, this change reduces the overhead of handling user errors or corrected assumptions. Instead of discarding the state tree, an application can rewrite a problematic branch and continue inference.",
+        "The tool does not introduce a new model architecture or reasoning paradigm, but rather addresses an operational friction point in API design. It is an infrastructure refinement intended for technical builders rather than end-users.",
+        "In Tokyo engineering teams managing high-volume Japanese customer service bots, this update simplifies error recovery logic. When a customer corrects a misunderstanding halfway through a dialogue, engineers can update the conversation state directly, lowering token waste and speeding up response iteration cycles."
+      ],
+      "ja": [
+        "Googleは、Gemini APIにおいて、会話の途中にある過去のやり取りをコンテキスト全体のリセットなしで直接修正できるアップデートを公開した。米国で開発されたこの機能は、プロンプトの修正が頻繁に発生する複雑なエージェント型アプリケーションを構築するエンジニアを主な対象としている。",
+        "これまでのLLM（大規模言語モデル）セッションでは、過去の入力を修正する場合、履歴を破棄して最初からトークン列を再送する必要があった。これは自動化処理を行うアプリケーションにおいて、レイテンシ（遅延）の増加やトークン消費の無駄につながっていた。今回のアップデートにより、対話の途中でプログラムによる介入が可能になり、エラー修正の効率が向上する。",
+        "利用料金は従来のGemini APIのトークン従量課金体系に準拠しており、Googleの独自モデルファミリー上で動作する。競合となるのは、AnthropicのClaude APIやOpenAIのChat Completionsエンドポイントが提供する状態管理機能であり、開発者の利便性やセッション制御の改善を競い合っている。",
+        "> 会話の途中で過去のやり取りを修正し、最初からやり直す手間を省く。",
+        "カスタマーサポートの自動応対やインタラクティブなアシスタントを開発するチームにとって、この機能はユーザーの入力ミスや前提の誤りを処理する際の負担を軽減する。ステータスツリー全体を破棄する代わりに、問題のある分岐だけを書き換えて推論を継続できる。",
+        "今回の機能は新しいモデル構造や推論パラダイムの導入ではなく、API設計における実務的な摩擦点を解消するものである。エンドユーザー向けではなく、技術的なビルダーに向けたインフラの微調整といえる。",
+        "東京の開発現場で日本語のチャットボットや顧客対応AIを運用するエンジニアにとって、この機能はエラー復旧ロジックを簡素化する。ユーザーが対話の途中で意図を訂正した際、会話の状態を直接書き換えることで、無駄なトークン消費を抑え、システムの応答改善サイクルを加速させることが可能になる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "This update introduces a programmatic way to edit past turns in an active Gemini API session without restarting the context from scratch, addressing a common operational annoyance for developers building multi-turn agents.",
+        "For technology teams in Tokyo developing Japanese-language customer support bots or internal workflow tools, this reduces the friction of handling user corrections mid-dialogue, potentially lowering token costs and improving response accuracy.",
+        "This capability is available now globally via the standard Gemini API, with adoption depending on how quickly engineering teams integrate the new state-management endpoints into their existing stacks.",
+        "Local infrastructure providers and AI platforms such as ELYZA or SoftBank-backed domestic initiatives are increasingly focusing on similar API ergonomics to meet the demands of Japanese enterprise software development."
+      ],
+      "ja": [
+        "今回のアップデートは、Gemini APIにおいて過去の会話状態を途中から修正できるようにするものであり、複数ターンの対話エージェントを構築する開発者にとって実用的な改善となっている。",
+        "東京の事業会社や開発チームで日本語の顧客対応システムを構築する際、ユーザーの言い直しや条件変更が発生した際の状態管理が容易になり、無駄なトークン消費を抑えながら精度を高めることが可能になる。",
+        "機能自体はすでにグローバルで提供されているGemini API経由で利用可能であり、国内のシステム開発現場がこれを既存のワークフローに組み込むまでのスピードが導入の鍵となる。",
+        "国内では、ELYZAやソフトバンクなどが提供する日本語特化型のAI基盤やAPIサービスが同様の開発者体験の向上を目指しており、日本市場特有のビジネス要件に合わせた統合が進められている。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Gemini API now supports mid-conversation state edits.",
+        "ja": "Gemini APIが対話途中の状態修正に対応。"
+      },
+      "useCase": {
+        "en": "For a Tokyo-based software engineer debugging a customer support agent who needs to correct past conversation turns without resetting the context window.",
+        "ja": "コンテキストをリセットせずに過去の対話ターンを修正したい、チャットボット開発を手がける都内のソフトウェアエンジニア向け。"
+      },
+      "vsCompetitor": {
+        "en": "Compares with state-management features in Anthropic Claude API and OpenAI chat completion endpoints.",
+        "ja": "AnthropicのClaude APIやOpenAIのChat Completionsが提供する状態管理機能に競合する。"
+      },
+      "tokyoTake": {
+        "en": "A practical infrastructure update for engineers building Japanese agents, though its value depends entirely on existing stack integration.",
+        "ja": "日本語エージェントを開発するエンジニアにとって実用的なインフラ更新だが、実用価値は既存システムとの統合コストに依存する。"
+      }
+    },
+    "source": {
+      "name": "Hacker News Top",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    "sourceGuid": "https://news.ycombinator.com/item?id=50785466",
+    "status": "published"
+  },
+  {
+    "slug": "when-saturday-night-live-met-jensen-huang",
+    "category": "llm-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-06T21:03:40.000Z",
+    "readingMinutes": 4,
+    "feature": false,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
+    },
+    "title": {
+      "en": "When Saturday Night Live met Jensen Huang",
+      "ja": "米コメディ番組が突いたジェンスン・フアンの聴聞会"
+    },
+    "dek": {
+      "en": "A late-night sketch turns Silicon Valley's congressional gravity into satire, offering a rare pause from the industry's relentless self-seriousness.",
+      "ja": "シリコンバレーの過剰な自己神格化を笑いに変えた深夜番組の風刺劇から、業界が忘れた客観的な視点を読み解く。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Culture",
+        "ja": "文化"
+      },
+      {
+        "en": "Satire",
+        "ja": "風刺"
+      },
+      {
+        "en": "Silicon Valley",
+        "ja": "シリコンバレー"
+      },
+      {
+        "en": "Semiconductors",
+        "ja": "半導体"
+      }
+    ],
+    "body": {
+      "en": [
+        "Late-night comedy has a long tradition of translating technocratic hubris into absurdity, and Saturday Night Live recently turned its lens toward the semiconductor boom. The sketch focused on a fictionalized congressional hearing featuring NVIDIA CEO Jensen Huang, lampooning the bizarre ritual where lawmakers alternate between aggressive grandstanding and wide-eyed technological awe.",
+        "Rather than engaging with the underlying economics of accelerated computing or the geopolitical weight of supply chains, the performance targeted the cultural mythology surrounding executive leadership in the AI sector. It exposed the peculiar dynamic of Washington politicians attempting to regulate systems they fundamentally misunderstand, coached by executives who treat hardware scarcity as a moral crusade.",
+        "This kind of satire rarely pierces the corporate communication strategy of Silicon Valley firms, which prefer to maintain an unbroken narrative of inevitable transformation. NVIDIA has mastered the art of positioning its leadership not merely as suppliers of silicon, but as architects of a new industrial civilization.",
+        "For professionals navigating the daily reality of software procurement, hardware allocation, and infrastructure budgets, the sketch offered a momentary release from the relentless marketing copy that dominates the tech press. When every enterprise software update is billed as a historic milestone, gentle mockery serves as an effective corrective.",
+        "The production values of the sketch were standard for network television, relying on familiar tropes of congressional subcommittee theater. Yet the cultural resonance stemmed from how accurately it mirrored the exhaustion felt by observers watching trillions of dollars in market valuation chase probabilistic text generators.",
+        "> A bipartisan whoopass of silicon mythology.",
+        "In Tokyo corporate offices, where the adoption of enterprise AI often involves navigating complex internal hierarchies rather than embracing sweeping technological manifestos, the satire hits a different note. While executives in the US spar with regulators over compute monopolies, Japanese organizations continue the quieter, more practical work of integrating software tools into legacy workflows.",
+        "Ultimately, the sketch reminds us that no matter how grandiose the rhetoric surrounding modern computing becomes, the daily friction of shipping products and managing technical debt remains stubbornly mundane."
+      ],
+      "ja": [
+        "米国の深夜テレビ番組『サタデー・ナイト・ライブ（SNL）』が、半導体大手NVIDIAのジェンスン・フアン最高経営責任者（CEO）をモチーフにしたコントを放送し、シリコンバレー特有の過剰な自己神格化を鋭く風刺した。",
+        "このコントは、政治家がハイテク企業の経営者に対して抱く複雑な感情をユーモラスに描き出したものだ。最先端の半導体技術を巡り、規制の必要性を叫ぶ議員たちと、圧倒的な市場支配力を背景に独自の哲学を語る経営者との間の噛み合わない対話が笑いの対象となった。",
+        "日頃から「AIがすべてのビジネスプロセスを刷新する」というメッセージを発信し続ける業界において、こうした大衆文化による皮肉は貴重な冷却期間の役割を果たしている。テクノロジー企業が発信する壮大なビジョンと、現場のエンジニアが直面する泥臭い実務とのギャップが浮き彫りにされた形だ。",
+        "企業向けツールの導入や予算管理に追われるビジネスパーソンにとって、こうした風刺は過剰なマーケティング言語から一時的に距離を置くための良い機会となる。すべてのプロダクトが「革命的」と称賛される現在の市場環境において、笑いは健全な批評精神を維持するための手段として機能する。",
+        "番組の演出手法自体は典型的な政治風刺の枠を出ないものであったが、視聴者の共感を呼んだ背景には、時価総額の膨張と実用性のバランスに対する一般社会の冷静な視点がある。",
+        "> シリコンバレーの神話を笑い飛ばす深夜の風刺劇。",
+        "東京のビジネス現場において、AI技術の導入はしばしば地道な社内調整や既存システムとの統合という現実的な課題を伴う。米国で見られるような派手な公聴会の政治劇とは異なり、日本企業はより慎重かつ段階的なアプローチをとることが多い。",
+        "どれほど壮大な技術的語りが展開されようとも、日々の業務を支えるのは泥臭い実装の積み重ねであるという事実を、この風刺劇は改めて示している。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "When a comedy show turns a semiconductor executive into a punchline, it reflects a broader cultural fatigue with corporate techno-optimism. In plain terms, the public is growing tired of hearing that every new microchip is going to rewrite human history.",
+        "For Tokyo business professionals, this kind of media scrutiny offers a healthy antidote to the breathless vendor presentations that often accompany enterprise software adoption. It is a reminder to evaluate tools based on utility rather than the charisma of the executives selling them.",
+        "Within the next 6 to 12 months, as local enterprises evaluate whether to commit budgets to high-end infrastructure, the gap between Silicon Valley marketing and Tokyo operational realities will become even more pronounced. The gating factor is not a lack of interest, but a pragmatic demand for clear return on investment.",
+        "Japanese institutions like the University of Tokyo's Matsuo Lab or domestic AI firms such as Sakana AI operate within a different cultural context, focusing on localized adaptation rather than global empire-building. They offer a grounded alternative to the Silicon Valley circus.",
+        "Watch how domestic technology media and corporate buyers respond to US hardware pricing shifts over the coming quarters; the ability to separate genuine utility from executive theater will dictate who succeeds in the next phase of enterprise adoption."
+      ],
+      "ja": [
+        "テレビ番組が半導体企業の経営者をコントの題材にする背景には、過剰なテクノロジー礼賛に対する社会的な疲労感がある。要するに、すべての新型チップが世界のあり方を変えるという定番の語り口に対し、大衆レベルで冷めた視線が向けられ始めているということだ。",
+        "東京で働くビジネスパーソンにとって、こうしたメディアによる風刺は、ベンダー側の過熱したプレゼンテーションを冷静に受け止めるための良い防波堤となる。製品のカリスマ性ではなく、実際の業務効率化という実利に基づいて評価を下す姿勢が求められる。",
+        "今後半年から1年の間に、日本企業が大規模なインフラ投資の是非を判断する際、シリコンバレーのマーケティング用語と現場の運用実態のギャップはさらに顕著になるだろう。課題となるのは技術的な関心の有無ではなく、厳密な費用対効果の検証である。",
+        "東京大学松尾研究室やSakana AIをはじめとする国内の有力な研究開発拠点は、米国流の巨大主義とは異なる、地域に根ざしたアプローチを模索している。これらは過熱する米国市場に対する健全なカウンターバランスとして機能し得る。",
+        "国内のテクノロジー市場が今後どのように海外のハードウェア価格変動やトレンドを受容していくかを見極めることが、次の段階を見据える上で重要となる。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "A late-night comedy sketch lampooning Silicon Valley's tech hearing culture.",
+        "ja": "シリコンバレーの聴聞会文化を茶化した深夜の風刺コント。"
+      },
+      "useCase": {
+        "en": "For a Tokyo-based product manager seeking relief from relentless enterprise tech hype.",
+        "ja": "過熱するハイテク企業のPR戦略から一歩引いた視点を求める東京のビジネスパーソン向け。"
+      },
+      "vsCompetitor": {
+        "en": "Compares to traditional industry keynote presentations by stripping away executive framing to reveal the underlying absurdity.",
+        "ja": "経営者の誇大なプレゼンテーション手法に対し、ユーモアを通じて別の視点を提供する既存のメディア批評に相当する。"
+      },
+      "tokyoTake": {
+        "en": "While US tech culture fixates on congressional theater and semiconductor dominance, Tokyo professionals benefit from maintaining a healthy skepticism toward hardware marketing.",
+        "ja": "米国のテック業界が政治的な公聴会やハードウェアの覇権争いに一喜一憂する一方で、東京のビジネス現場ではベンダーの宣伝文句に惑わされない冷静な距離感が有効である。"
+      }
+    },
+    "source": {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+    },
+    "sourceGuid": "https://techcrunch.com/?p=3195784",
+    "status": "published"
+  },
+  {
+    "slug": "tencent-claims-math-benchmark-crown-with-hy-math",
+    "category": "llm-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-06T16:04:41.000Z",
+    "readingMinutes": 4,
+    "feature": false,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
+    },
+    "title": {
+      "en": "Tencent Claims Math Benchmark Crown With HY-Math",
+      "ja": "テンセントが数学特化型LLM「HY-Math」を発表、中国勢のオープンモデル競争"
+    },
+    "dek": {
+      "en": "Tencent releases HY-Math, targeting advanced mathematical reasoning with an open model approach.",
+      "ja": "テンセントが高度な数理論理に特化した「HY-Math」を公開。中国テック企業によるオープンモデルの争いは新たな段階へ。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / BEIJING",
+      "ja": "東京・北京"
+    },
+    "tags": [
+      {
+        "en": "Tencent",
+        "ja": "テンセント"
+      },
+      {
+        "en": "LLM",
+        "ja": "LLM"
+      },
+      {
+        "en": "Mathematics",
+        "ja": "数学"
+      },
+      {
+        "en": "Open Source",
+        "ja": "オープンソース"
+      }
+    ],
+    "body": {
+      "en": [
+        "Tencent has released HY-Math, a specialized language model designed specifically to tackle advanced mathematical reasoning and problem-solving tasks. Developed by the company's research division in China, the model targets the rigorous evaluation benchmarks that typically expose the logical limitations of general-purpose LLMs.",
+        "Unlike broad assistants meant for conversational chat or lightweight copywriting, HY-Math focuses entirely on step-by-step symbolic derivation, numerical computation, and proof verification. It is built to serve as an infrastructure layer for academic researchers, quantitative analysts, and engineering teams who need verifiable logical outputs rather than plausible-sounding prose.",
+        "> \"HY-Math approaches complex calculus and algebraic proofs with a structured reasoning framework.\" — Tencent Research",
+        "The model enters a crowded field of math-focused benchmarks and reasoning models, competing directly with specialized checkpoints from OpenAI, Anthropic, and open-weight efforts from academic labs like DeepSeek and Qwen. While proprietary systems hide their inference steps behind hosted APIs, open-weight releases allow technical teams to inspect the underlying token allocation during multi-step calculations.",
+        "For technical professionals, the practical value depends heavily on how cleanly the model integrates into existing Python environments and mathematical solver libraries. Many academic models score exceptionally well on static test sets while failing to handle messy, real-world data formatting or poorly specified equations encountered in daily analytical work.",
+        "Tencent has not released a subscription pricing tier or commercial SaaS wrapper for HY-Math yet, positioning the initial release primarily as a research artifact and model weights download. Teams wishing to run evaluations must provision their own compute infrastructure or test via limited research interfaces.",
+        "Ultimately, the arrival of another specialized reasoning model highlights the commoditization of base arithmetic capabilities among major platform companies. For a professional working in Tokyo, the immediate utility remains low unless your daily workflow involves verifying LaTeX proofs or training custom fine-tuned solvers on local servers."
+      ],
+      "ja": [
+        "中国テンセントの研究部門が、高度な数理論理と問題解決に特化した言語モデル「HY-Math」を発表した。汎用LLMが苦手とする厳密なステップバイステップの推論や数式処理のベンチマーク攻略を主眼に置いている。",
+        "一般的なチャットアシスタントや文章作成ツールとは異なり、本モデルは記号的導出や数値計算、証明の検証に特化している。確からしい文章の生成よりも、検証可能な論理出力を求める研究者やクオンツアナリスト、エンジニアチーム向けのインフラとして設計されている。",
+        "> 「HY-Mathは、構造化された推論フレームワークにより、複雑な微積分や代数証明にアプローチする」—— テンセント研究部門",
+        "数学特化モデルや推論ベンチマークの領域は、OpenAIやAnthropicのクローズドなシステムに加え、DeepSeekやQwenといったオープンモデルの参入で激化している。API経由でブラックボックス化されがちな商用モデルと異なり、オープンな重み公開モデルは計算過程のトークン配分を検証できる点が特徴だ。",
+        "実務的な価値は、既存のPython環境や数式ソルバーライブラリにどれほどクリーンに統合できるかに依存する。静的なテストセットで高得点を記録する学術モデルの多くは、現場特有の乱雑なフォーマットや曖昧な条件設定を前にすると性能を発揮できないことが多い。",
+        "現時点でテンセントは商用SaaSとしての価格体系やサブスクリプションプランを提示しておらず、初期リリースは研究成果物の公開とモデルウェイトのダウンロードが中心となっている。実測を試みるチームは、自社で計算資源を用意するか限定的な研究用インターフェースを利用する必要がある。",
+        "特定の領域に特化した推論モデルの相次ぐ登場は、主要プラットフォーム企業における基礎的な計算能力のコモディティ化を示している。東京のビジネス現場において、LaTeXの証明検証や独自ソルバーの微調整を行わない限り、日々の業務フローに即座の変化をもたらすものではない。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Tencent has introduced HY-Math, a specialized open-weight model engineered to handle complex mathematical reasoning and multi-step calculations rather than general conversational tasks.",
+        "For Tokyo readers, this kind of specialized reasoning engine could eventually find its way into local financial institutions, manufacturing logistics planners, and university research labs that currently rely on expensive proprietary solvers or manual spreadsheet validation.",
+        "The timeframe for practical adoption in Tokyo depends heavily on enterprise licensing and domestic API hosting, likely sitting in the 12 to 24 month window as local cloud providers evaluate compliance and Japanese-language documentation support.",
+        "Domestic counterparts like Preferred Networks or ELYZA are building domain-specific reasoning tools tailored to Japanese industrial and linguistic contexts, meaning foreign math models must compete with localized solutions that understand domestic corporate workflows."
+      ],
+      "ja": [
+        "テンセントが発表した「HY-Math」は、一般的な会話ではなく、複雑な数理論理や多段階の計算処理をこなすために設計されたオープンモデルである。",
+        "東京で暮らす読者にとって、こうした専門的な推論エンジンは、高価な独自ソフトや手作業の表計算に依存している国内の金融機関、製造業の物流プランナー、大学の研究室などの現場で、将来的に活用される可能性がある。",
+        "国内企業への導入時期としては、日本国内でのAPIホスティングや法務・コンプライアンスの検証を経て、12ヶ月から24ヶ月先になると見込まれている。",
+        "国内ではPreferred NetworksやELYZAといった企業が、日本の産業や言語的文脈に最適化した独自の推論ツールを開発しており、海外発の数学特化モデルは、国内の商習慣を理解したローカルな選択肢との競合に直面することになる。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Open-weight math reasoning model from Tencent",
+        "ja": "テンセントによる数学特化型オープンモデル"
+      },
+      "useCase": {
+        "en": "For a quantitative analyst in Tokyo evaluating academic proofs who needs to run localized reasoning models on proprietary compute infrastructure.",
+        "ja": "東京の金融アナリストが独自の計算環境で学術的な数式証明を検証するための特化型モデル。"
+      },
+      "vsCompetitor": {
+        "en": "Competes with OpenAI o1 and specialized math checkpoints from open-weight labs, offering open weights rather than a closed API.",
+        "ja": "OpenAIの推論モデルやオープンソースの数学特化モデルに対抗し、API制限なしの重みデータを提供する点が異なる。"
+      },
+      "tokyoTake": {
+        "en": "Primarily a research artifact for now; Tokyo enterprises will wait for localized hosting and integration with domestic math software before adoption.",
+        "ja": "現時点では研究者向けの成果物であり、日本の企業が導入するには国内ホスティングと日本語サポートの整備を待つ必要がある。"
+      }
+    },
+    "source": {
+      "name": "Hacker News Top",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+    },
+    "sourceGuid": "https://news.ycombinator.com/item?id=50784883",
+    "status": "published"
+  },
+  {
+    "slug": "nvidia-cleared-by-former-prosecutor-in-antitrust-scrutiny",
+    "category": "workflow",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-06T20:29:22.000Z",
+    "readingMinutes": 4,
+    "feature": false,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
+    },
+    "title": {
+      "en": "Nvidia Cleared by Former Prosecutor in Antitrust Scrutiny",
+      "ja": "米司法省の元検察官、Nvidiaの独占禁止法違反疑惑に見解"
+    },
+    "dek": {
+      "en": "Todd Blanche weighs in on regulatory pressure surrounding the dominant chipmaker, offering a legal perspective from the public sector.",
+      "ja": "米国の規制当局による半導体大手への追及に関し、法的観点からの見解が示された。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Nvidia",
+        "ja": "Nvidia"
+      },
+      {
+        "en": "Antitrust",
+        "ja": "独占禁止法"
+      },
+      {
+        "en": "Regulation",
+        "ja": "規制"
+      },
+      {
+        "en": "Hardware",
+        "ja": "ハードウェア"
+      }
+    ],
+    "body": {
+      "en": [
+        "The regulatory pressure surrounding Nvidia's dominant position in the artificial intelligence hardware market has encountered a notable legal assessment from Todd Blanche, who argued that the chipmaker's business practices do not constitute criminal wrongdoing.",
+        "The discussion centers on whether the company's aggressive market positioning and software integration cross the line from standard commercial dominance into illegal monopolization under US antitrust statutes.",
+        "Industry observers have long debated the implications of Nvidia's proprietary CUDA software ecosystem, which binds developers tightly to its graphics processing units and creates a formidable barrier to entry for rival hardware manufacturers such as AMD and Intel.",
+        "While antitrust enforcement typically focuses on civil remedies and market restructuring rather than criminal charges, the public commentary highlights the intense political and legal scrutiny facing infrastructure providers who control foundational computing layers.",
+        "For corporate buyers and enterprise technology teams, the core anxiety remains supply chain stability and hardware pricing rather than the theoretical outcomes of courtroom battles in Washington.",
+        "As global regulators in the United States, Europe, and Asia examine the concentration of power in silicon manufacturing, companies building large-scale model infrastructure must navigate an increasingly complex geopolitical and regulatory maze."
+      ],
+      "ja": [
+        "人工知能向けハードウェア市場で圧倒的なシェアを握るNvidiaを巡る規制当局の動向に関し、トッド・ブランチ氏が同社の事業慣行について刑事罰に相当する違法性はないとの見解を示した。",
+        "議論の焦点となっているのは、同社の市場での優位な立場や独自のソフトウェア統合が、米国の独占禁止法における違法な独占行為の基準に該当するかどうかという点にある。",
+        "業界関係者の間では、開発者を自社製GPUに強く結びつけ、AMDやインテルといった競合メーカーの参入障壁となっている独自のソフトウェアエコシステム「CUDA」の影響力が長年議論されてきた。",
+        "独占禁止法の執行は通常、刑事訴追ではなく民事上の救済や市場構造の是正を主眼とするが、今回の見解は、基盤となる計算資源を握るインフラ提供企業に対する政治的および法的な監視の厳しさを物語っている。",
+        "法人顧客や企業のテクノロジー部門にとって、最大の関心事はワシントンでの法廷闘争の行方ではなく、サプライチェーンの安定性とハードウェアの調達価格に他ならない。",
+        "米国、欧州、アジアの各規制当局が半導体製造における市場の集中を注視する中、大規模モデルのインフラ構築を進める企業は、ますます複雑化する地政学的および規制上の環境に対処せざるを得なくなっている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "At its core, this news concerns the shifting legal and regulatory boundaries around the companies that manufacture the foundational hardware for the global artificial intelligence boom. When high-profile legal figures weigh in on corporate antitrust matters, it reflects how critical silicon supply chains have become to national economies.",
+        "For Tokyo readers working in corporate strategy, engineering, or procurement, the ongoing debate over hardware dominance directly impacts data center costs, cloud availability, and the procurement timelines for enterprise AI projects across Japan.",
+        "This shift will likely materialize over the next 12 to 24 months as global antitrust investigations influence how hardware vendors structure their enterprise contracts, software bundling, and regional allocation priorities, particularly for markets outside the United States.",
+        "Domestic technology giants and research initiatives, such as those coordinated by Preferred Networks or the Ministry of Economy, Trade and Industry's compute programs, watch these global legal currents closely to anticipate shifts in hardware accessibility and pricing."
+      ],
+      "ja": [
+        "今回のニュースは、世界の人工知能ブームの基盤となるハードウェアを製造する企業を巡る、法規制の境界線の変化に関するものである。高名な法曹関係者が企業の独占禁止法問題について見解を示す背景には、半導体サプライチェーンが国家経済においていかに死活問題となっているかがある。",
+        "東京で働く企業戦略、エンジニアリング、調達担当者にとって、ハードウェアの支配力を巡る議論の行方は、日本国内におけるデータセンターのコスト、クラウドの可用性、企業向けAIプロジェクトの調達スケジュールに直接的な影響を与える。",
+        "こうした動向は、今後12〜24ヶ月の間に、世界の独占禁止法調査がハードウェアベンダーの企業向け契約やソフトウェアバンドル、地域別の配分優先順位に影響を与える形で表面化する可能性が高い。",
+        "国内のテクノロジー企業や、Preferred Networks、経済産業省の計算資源支援プログラムなどの取り組みは、ハードウェアの入手性と価格変動を予測するため、こうした世界の法的動向を注視している。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Legal assessment clears Nvidia of criminal antitrust wrongdoing",
+        "ja": "Nvidiaの独占禁止法違反疑惑に関する法的見解"
+      },
+      "useCase": {
+        "en": "for a Tokyo-based infrastructure strategist evaluating enterprise compute costs and hardware vendor concentration risks",
+        "ja": "企業のインフラ戦略担当者がAIハードウェアの調達リスクとベンダー集中度を評価する際の見極めに"
+      },
+      "vsCompetitor": {
+        "en": "Competes with ongoing civil antitrust investigations by the US Department of Justice and the Federal Trade Commission.",
+        "ja": "米司法省や連邦取引委員会による民事上の独占禁止法調査と対をなす法的見解。"
+      },
+      "tokyoTake": {
+        "en": "While US legal debates center on domestic statutes, Tokyo enterprises must focus on how regulatory scrutiny alters the global availability and pricing of essential AI hardware.",
+        "ja": "米国の法的議論は国内法を前提としているが、東京の企業は、規制当局の監視がAIハードウェアのグローバルな供給と価格設定にどう影響するかを見極める必要がある。"
+      }
+    },
+    "source": {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    "sourceGuid": "https://techcrunch.com/?p=3195780",
+    "status": "published"
+  },
+  {
     "slug": "openai-and-anthropic-downplay-cryptography-vulnerabilities-in-frontier-models",
     "category": "dev-tools",
     "issue": "Vol. 08",
@@ -915,8 +1527,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Goldman Sachs Spots the First Macro Signals of AI Displacement in American Labor",
@@ -1019,8 +1631,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "Jensen Huang addresses Nvidia board dynamics amid market shifts",
@@ -1227,8 +1839,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Why Nvidia Banned Megaspeed",
@@ -1329,8 +1941,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "MiniMax-M4 Arrives as an Open-Weight Challenger from Shanghai",
@@ -1431,7 +2043,7 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0c0c0e"
     },
     "title": {
@@ -1533,8 +2145,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "GameMaker Clarifies AI Policy, Banning Unattributed Models",
@@ -1635,8 +2247,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "OpenAI Adds Dots Agent to ChatGPT Plus for Browser Tasks",
@@ -1743,8 +2355,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Mastodon founder Eugen Rochko addresses the web crawler influx",
@@ -1949,8 +2561,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "When the Bitter Lesson Eats the Factory",
@@ -2047,8 +2659,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Reliance Jio and Accenture Form $480M Venture to Target U.S. Enterprise AI",
@@ -2151,8 +2763,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0c"
     },
     "title": {
       "en": "OpenAI Affirms Human Control Over AI's Future",
@@ -2355,8 +2967,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "DoorDash's LLM Cost Reduction Strategy",
@@ -2565,8 +3177,8 @@
     "readingMinutes": 6,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "A Visual Guide to Agent Harnesses: Building Reliable AI Systems",
@@ -2671,8 +3283,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "OpenAI Calls for Paced AI Development",
@@ -2985,8 +3597,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Indian AI Code Editor Rocket Shuts Down Amidst Stiff Competition",
@@ -3085,8 +3697,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Venndetta: A Daily Data Intuition Puzzle Game Powered by AI Agents",
@@ -3191,8 +3803,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Anthropic Denies Claude Is 'Trained to Sabotage Work'",
@@ -3289,8 +3901,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Comma.ai Demonstrates Advanced Perception with 'Balltoss'",
@@ -3389,8 +4001,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "OpenAI's Apple Countersuit: A Battle for AI Platform Control",
@@ -3493,8 +4105,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Ephemeral QR Bridge for Personal AI Agents",
@@ -3590,8 +4202,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Sakana AI's Approach to Models Extends Beyond National Security",
@@ -3800,8 +4412,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
     },
     "title": {
       "en": "Google Research Enhances Transformer Residual Connections for More Efficient AI",
@@ -4008,8 +4620,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Simulated Market Game Demonstrates Rule-Based AI Traders",
@@ -4114,8 +4726,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "DeepMind's AI Agents Manage Compute for Gemini",
@@ -4216,8 +4828,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "Nvidia Halts AI Chip Shipments to Southeast Asia",
@@ -4636,8 +5248,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "llama.cpp Expands AMD GPU Support for Local LLMs",
@@ -4740,8 +5352,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "llm.asm: Running LLMs on Bare Metal",
@@ -4846,8 +5458,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "S&P Questions Nvidia's Governance, Citing 'Key Man' Risk",
@@ -4948,8 +5560,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "OpenAI Explores Superpolynomial Graph Diameter in New Research",
@@ -5050,8 +5662,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "OpenAI Unifies ChatGPT: Chat and Work Features Merge",
@@ -5150,8 +5762,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Nvidia's AI Compliance Tool: A New Code of Conduct?",
@@ -5464,8 +6076,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Jensen Huang on Leadership and Hierarchy in the AI Era",
@@ -5570,8 +6182,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
     },
     "title": {
       "en": "NVIDIA Expands Enterprise AI Development Platform",
@@ -5670,8 +6282,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "AI Agents Still Falter with Everyday Complexity",
@@ -5870,8 +6482,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Maple offers AI data protection, addressing a core enterprise concern",
@@ -6076,8 +6688,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "Anthropic's Claude Ship Automates Code Review and Approval",
@@ -6180,8 +6792,8 @@
     "readingMinutes": 7,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Supertake Automates Stock Portfolios from Market Predictions",
@@ -6284,8 +6896,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Jensen Huang Reinstated at Nvidia, Stabilizing AI Hardware Future",
@@ -6384,8 +6996,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "Geopolitics Tightens AI Hardware Supply, Casting Shadow on Off-World Ambitions",
@@ -6490,8 +7102,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "Nvidia Charts a Course for Off-World AI Autonomy",
@@ -6594,8 +7206,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1717501218385-55bc3a95be94?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Claude Artifacts: Persistent, Interactive AI Workspaces",
@@ -6700,8 +7312,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "OpenAI's Chief Scientist on AI Development Limits",
@@ -6808,8 +7420,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Donotaccept.ai Offers AI Content Protection",
@@ -6914,8 +7526,8 @@
     "readingMinutes": 6,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "The Unseen Costs of AI: Data Centers Face Global Backlash",
@@ -7014,8 +7626,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Running Local LLMs: A Practical Guide",
@@ -7122,8 +7734,8 @@
     "readingMinutes": 6,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "OpenAI Explores Perplexity and the Nuance of LLM Intelligence",
@@ -7224,8 +7836,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Tasklet.ai: An AI Automation Concept Emerges on Hacker News",
@@ -7322,8 +7934,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Signal restricts screenshots, citing AI surveillance threat",
@@ -7532,8 +8144,8 @@
     "readingMinutes": 6,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Nvidia's Dual Trajectory: AI on Earth, Simulation in Orbit",
@@ -7624,620 +8236,6 @@
       "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/"
     },
     "sourceGuid": "https://techcrunch.com/?p=3191145",
-    "status": "published"
-  },
-  {
-    "slug": "ai-agents-in-text-messages-a-new-interface-for-daily-tasks",
-    "category": "llm-tools",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-11-21T17:00:00.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
-    },
-    "title": {
-      "en": "AI Agents in Text Messages: A New Interface for Daily Tasks",
-      "ja": "テキストメッセージAIエージェント：日常タスクの新インターフェース"
-    },
-    "dek": {
-      "en": "A new wave of AI agents is emerging, designed to operate directly within standard text messaging platforms, promising to streamline routine interactions without dedicated apps.",
-      "ja": "専用アプリ不要で日常のやり取りを効率化するAIエージェントが、テキストメッセージプラットフォーム内で直接動作する形で登場している。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO, 2026-11-21",
-      "ja": "東京, 2026-11-21"
-    },
-    "tags": [
-      {
-        "en": "AI agents",
-        "ja": "AIエージェント"
-      },
-      {
-        "en": "messaging",
-        "ja": "メッセージング"
-      },
-      {
-        "en": "productivity",
-        "ja": "生産性"
-      }
-    ],
-    "body": {
-      "en": [
-        "The TechCrunch AI report spotlights a growing category of AI agents that integrate directly into text message environments, allowing users to interact with sophisticated AI models through familiar SMS or messaging app interfaces. These tools aim to simplify common tasks by embedding intelligence into the most ubiquitous communication channel.",
-        "These agents typically leverage large language models like GPT-4o or Claude 3.5, providing conversational capabilities for tasks ranging from setting reminders and scheduling appointments to retrieving information and performing simple data entry. The core proposition is convenience: avoiding the need to open a separate application for every micro-task.",
-        "Many of these services are developed by US-based startups, often operating on a subscription model or a pay-per-query basis. Specific pricing varies widely across different offerings, but the underlying cost structure is tied to LLM API usage.",
-        "The primary competitors for these text-based AI agents are general-purpose AI assistants such as ChatGPT, Google Assistant, or Notion AI. The key differentiator is the method of interaction; rather than a dedicated chat interface, these agents meet the user where they already are: in their messaging threads.",
-        "For instance, one reviewed agent allows users to text a request to find nearby restaurants, receive curated suggestions, and even initiate a reservation process, all within the same SMS conversation. Another might help draft short emails or summarize meeting notes by simply being added to a group chat.",
-        "> \"These agents aim to embed sophisticated AI directly into the simplest communication channels.\" This approach suggests a future where digital assistance is less about navigating complex UIs and more about natural, informal dialogue.",
-        "While the promise of seamless integration is compelling, the actual utility hinges on the agent's ability to understand context, maintain continuity across conversations, and handle nuanced requests. The simplicity of the interface must not compromise the depth of its capabilities. If it is merely a wrapper around an existing LLM, its value proposition narrows considerably.",
-        "For a professional in Tokyo, these tools could offer a lightweight way to manage certain quick tasks, provided they offer robust Japanese language support and integrate with local messaging habits, which often lean heavily on LINE rather than SMS or Western platforms."
-      ],
-      "ja": [
-        "TechCrunch AIの報道によると、標準的なテキストメッセージ環境に直接統合されるAIエージェントのカテゴリーが拡大している。これにより、ユーザーは使い慣れたSMSやメッセージアプリのインターフェースを通じて、高度なAIモデルと対話できるようになる。",
-        "これらのエージェントは通常、GPT-4oやClaude 3.5のような大規模言語モデルを活用し、リマインダー設定、スケジュール調整、情報検索、簡単なデータ入力まで、幅広いタスクに対応する会話機能を提供する。その核心的な提案は利便性であり、細かなタスクごとに別のアプリケーションを開く手間を省くことにある。",
-        "これらのサービスの多くは米国を拠点とするスタートアップ企業によって開発されており、多くはサブスクリプションモデルか、クエリごとの従量課金制で提供される。具体的な価格設定は提供元によって大きく異なるが、基盤となるコスト構造はLLMのAPI利用料に連動している。",
-        "テキストベースAIエージェントの主な競合は、ChatGPT、Google Assistant、Notion AIといった汎用AIアシスタントである。決定的な違いは対話方法にあり、専用のチャットインターフェースではなく、ユーザーが既に利用しているメッセージスレッド内でAIが機能する点にある。",
-        "例えば、あるエージェントは、ユーザーがテキストで近くのレストラン検索を依頼すると、厳選された候補を提示し、予約手続きまでを同じSMS会話内で開始できる。別のエージェントは、グループチャットに追加されるだけで、短いメールの下書き作成や会議メモの要約を支援する。",
-        "> 「これらのエージェントは、洗練されたAIを最もシンプルなコミュニケーションチャネルに直接組み込むことを目指している。」このアプローチは、デジタルアシスタンスが複雑なUI操作ではなく、より自然で非公式な対話へと移行する未来を示唆している。",
-        "シームレスな統合の約束は魅力的だが、実際の有用性は、エージェントが文脈を理解し、会話の連続性を維持し、微妙な要求に対応できるかにかかっている。インターフェースのシンプルさが、その機能の深さを損なってはならない。既存のLLMの単なるラッパーである場合、その価値提案は著しく狭まるだろう。",
-        "東京のプロフェッショナルにとって、これらのツールは、堅牢な日本語サポートを提供し、日本のメッセージング習慣（SMSや欧米プラットフォームよりもLINEに大きく依存する傾向がある）と統合されていれば、特定の迅速なタスクを管理する軽量な方法となる可能性がある。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "What we are seeing is the concept of an AI assistant moving out of dedicated applications and directly into the most basic form of digital communication: the text message. Imagine having a smart, tireless assistant you can simply text a question to, whether it's to find a train schedule, set a reminder, or even draft a short message, much like sending a text to a colleague or friend.",
-        "For Tokyo readers, this could mean a significant simplification in how they interact with everyday services. Instead of navigating complex apps for banking, public transport, or restaurant bookings, a simple text message to a designated AI agent could provide instant answers or initiate tasks. This could make daily logistics, from checking a train delay to finding a vacant restaurant table, much more fluid and less time-consuming.",
-        "The widespread adoption of such agents in Japan is likely 12 to 24 months away. The primary gating factor is the integration with Japan's dominant messaging platforms, particularly LINE. Most current solutions are built for Western SMS or WhatsApp ecosystems. For true utility, these agents would need deep, secure integration with LINE and robust Japanese language models that understand local nuances and communication styles.",
-        "While a direct Japanese counterpart for a fully open 'AI agent in text messages' is not yet prevalent, LINE itself has been a pioneer in integrating diverse services and AI capabilities within its platform. LINE's existing mini-apps and official accounts for businesses (LINE Official Account) already allow for conversational interactions and task automation, albeit often through structured menus rather than free-form AI conversation. The gap remains in a truly open, AI-driven agent that goes beyond predefined commands within the LINE ecosystem."
-      ],
-      "ja": [
-        "今回報じられているのは、AIアシスタントが専用アプリケーションから離れ、最も基本的なデジタルコミュニケーション手段であるテキストメッセージに直接組み込まれるという概念です。まるで同僚や友人にメッセージを送るように、電車の時刻を調べたり、リマインダーを設定したり、短いメッセージの下書きを依頼したりできる、賢くて疲れないアシスタントをテキストで呼び出せるイメージです。",
-        "東京で暮らす読者にとって、これは日々のサービスとのやり取りを大きく簡素化する可能性があります。銀行、公共交通機関、レストラン予約などの複雑なアプリを操作する代わりに、指定されたAIエージェントに簡単なテキストメッセージを送るだけで、即座に回答を得たり、タスクを開始したりできるようになるかもしれません。これにより、電車の遅延確認から空席のあるレストラン探しまで、日々のロジスティクスがよりスムーズになり、時間の節約につながるでしょう。",
-        "日本でのこのようなエージェントの本格的な普及は、12〜24ヶ月先と見ています。最大の障壁は、日本の主要なメッセージングプラットフォーム、特にLINEとの統合です。現状のソリューションのほとんどは欧米のSMSやWhatsAppのエコシステム向けに構築されています。真の有用性を得るには、LINEとの安全で深い統合と、日本のニュアンスやコミュニケーションスタイルを理解する堅牢な日本語モデルが不可欠です。",
-        "完全にオープンな「テキストメッセージAIエージェント」の直接的な日本版はまだ広く普及していませんが、LINE自体がプラットフォーム内での多様なサービスやAI機能の統合において先駆者です。LINEの既存のミニアプリや企業向けの公式アカウント（LINE公式アカウント）は、すでに会話型のインタラクションやタスク自動化を可能にしていますが、多くは自由形式のAI会話ではなく構造化されたメニューを通じて行われます。LINEエコシステム内で、定義済みのコマンドを超えた真にAI駆動型のエージェントが登場するまでには、まだ隔たりがあると言えるでしょう。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "AI assistants living directly in your text messages.",
-        "ja": "テキストメッセージに常駐するAIアシスタント。"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based professional managing daily logistics, these tools offer an informal, text-based interface to automate quick information lookups, scheduling reminders, or simple data entry without switching apps.",
-        "ja": "東京のビジネスパーソンが日々のロジスティクスを管理する際、アプリを切り替えることなく、簡単な情報検索、リマインダー設定、データ入力などをテキストベースで自動化する。"
-      },
-      "vsCompetitor": {
-        "en": "These agents compete with general-purpose AI assistants like ChatGPT or Notion AI, differing by integrating directly into native messaging apps rather than requiring a dedicated interface.",
-        "ja": "ChatGPTやNotion AIといった汎用AIアシスタントと競合するが、専用UIではなくネイティブメッセージアプリに直接統合される点が異なる。"
-      },
-      "tokyoTake": {
-        "en": "While the convenience is clear, Japanese adoption hinges on deep integration with LINE and robust Japanese language models, as current offerings are largely Western-centric and may not align with local messaging habits or privacy expectations. Expect a 12-24 month lag for Japan-specific solutions.",
-        "ja": "利便性は明らかだが、日本の普及はLINEとの深い統合と堅牢な日本語モデルにかかっている。現在の提供物は欧米中心で、日本のメッセージ習慣やプライバシー意識に合致しない可能性がある。日本特化のソリューションには12〜24ヶ月の遅れを見込む。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3173132",
-    "status": "published"
-  },
-  {
-    "slug": "digital-likeness-licensing-emerges-for-micro-content",
-    "category": "workflow",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-11-21T16:00:00.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
-    },
-    "title": {
-      "en": "Digital Likeness Licensing Emerges for Micro-Content",
-      "ja": "マイクロコンテンツ向けにデジタル肖像ライセンスが登場"
-    },
-    "dek": {
-      "en": "A new platform allows individuals to license AI versions of their faces for short-form video, reimagining talent monetization and content production.",
-      "ja": "新たなプラットフォームが個人の顔のAIバージョンをショート動画向けにライセンス可能にし、タレントの収益化とコンテンツ制作を再構築する。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "November 21, 2026",
-      "ja": "2026年11月21日"
-    },
-    "tags": [
-      {
-        "en": "synthetic media",
-        "ja": "合成メディア"
-      },
-      {
-        "en": "digital humans",
-        "ja": "デジタルヒューマン"
-      },
-      {
-        "en": "content creation",
-        "ja": "コンテンツ制作"
-      }
-    ],
-    "body": {
-      "en": [
-        "マイクロドラマを手がけるあるスタートアップが、個人の顔のAI生成バージョンを作成し、ショートフォーム動画コンテンツでの利用をライセンスできるプラットフォームを発表した。このシステムは、従来のキャスティングや物理的な制作なしに、多様なデジタルタレントで「マイクロドラマ」やその他のデジタルメディアを制作することを可能にする。",
-        "同社は、タレントが自身のイメージを収益化する方法と、急速に拡大するショートフォーム動画市場向けコンテンツの制作方法を再定義することを目指している。従来の演技の仕事とは異なり、個人は自身のデジタル肖像を有料で提供し、AIの分身が様々なシナリオでパフォーマンスを行うことができる。",
-        "2026年11月21日に導入されたこのモデルは、従来のタレントエージェンシーやストック動画プロバイダーと競合する。人間のパフォーマーや物理的な撮影に伴う物流の複雑さやコストを回避する代替手段を提供する。",
-        "> 「タレントの収益化の未来は、ステージではなく、サーバーファームにあるのかもしれない。」",
-        "コンテンツ制作者にとって、このプラットフォームはスピードとスケーラビリティを約束する。AIの顔を使った動画生成は、キャンペーンやシリーズの制作期間を大幅に短縮し、デジタルマーケティングやエンターテイメントにおいて迅速な反復を可能にするだろう。",
-        "基盤となる技術は、最小限の入力からリアルな顔の表情や動きを合成できる高度な生成AIに依存しているとみられる。これにより、デジタルダブルから幅広い感情表現と物語的なパフォーマンスが可能になる。",
-        "AIスタックの詳細は明らかにされていないが、このサービスはデジタル広告、ソーシャルメディアコンテンツ、短編物語形式での幅広い応用を想定している。社内での合成メディアツールや、AI生成アバターを提供する他のプラットフォームと競合する。",
-        "コンテンツ制作のプロフェッショナルにとって、このプラットフォームは人間の俳優をキャスティングするのではなく、デジタルな俳優を選択し演出する方向への移行を示唆している。これにより、パーソナライズされた広告や地域に特化したコンテンツにおいて、多様なデジタルペルソナを大規模に展開する新たな道が開かれる可能性がある。"
-      ],
-      "ja": [
-        "マイクロドラマを手がけるあるスタートアップが、個人の顔のAI生成バージョンを作成し、ショートフォーム動画コンテンツでの利用をライセンスできるプラットフォームを発表した。このシステムは、従来のキャスティングや物理的な制作なしに、多様なデジタルタレントで「マイクロドラマ」やその他のデジタルメディアを制作することを可能にする。",
-        "同社は、タレントが自身のイメージを収益化する方法と、急速に拡大するショートフォーム動画市場向けコンテンツの制作方法を再定義することを目指している。従来の演技の仕事とは異なり、個人は自身のデジタル肖像を有料で提供し、AIの分身が様々なシナリオでパフォーマンスを行うことができる。",
-        "2026年11月21日に導入されたこのモデルは、従来のタレントエージェンシーやストック動画プロバイダーと競合する。人間のパフォーマーや物理的な撮影に伴う物流の複雑さやコストを回避する代替手段を提供する。",
-        "> 「タレントの収益化の未来は、ステージではなく、サーバーファームにあるのかもしれない。」",
-        "コンテンツ制作者にとって、このプラットフォームはスピードとスケーラビリティを約束する。AIの顔を使った動画生成は、キャンペーンやシリーズの制作期間を大幅に短縮し、デジタルマーケティングやエンターテイメントにおいて迅速な反復を可能にするだろう。",
-        "基盤となる技術は、最小限の入力からリアルな顔の表情や動きを合成できる高度な生成AIに依存しているとみられる。これにより、デジタルダブルから幅広い感情表現と物語的なパフォーマンスが可能になる。",
-        "AIスタックの詳細は明らかにされていないが、このサービスはデジタル広告、ソーシャルメディアコンテンツ、短編物語形式での幅広い応用を想定している。社内での合成メディアツールや、AI生成アバターを提供する他のプラットフォームと競合する。",
-        "コンテンツ制作のプロフェッショナルにとって、このプラットフォームは人間の俳優をキャスティングするのではなく、デジタルな俳優を選択し演出する方向への移行を示唆している。これにより、パーソナライズされた広告や地域に特化したコンテンツにおいて、多様なデジタルペルソナを大規模に展開する新たな道が開かれる可能性がある。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This news describes a new kind of platform where people can create a digital version of their face and likeness using artificial intelligence. Think of it like a highly sophisticated digital puppet that looks and acts just like you, but can perform in videos without you physically being there. This \"AI face\" can then be licensed to companies making short online videos, allowing them to feature diverse \"talent\" without the cost and logistics of hiring real actors for every shoot. It's like having a digital twin that can earn money for you by acting in countless micro-dramas.",
-        "For Tokyo readers, this could change how advertising, brand promotion, and even virtual entertainment are created. Imagine hyper-localized ads where a digital persona speaks perfect Kansai-ben or a specific regional dialect, or virtual influencers who can appear in dozens of different campaigns simultaneously. It could also make diverse representation easier and more cost-effective in content, allowing for a broader range of appearances and expressions in media targeted at specific demographics within Japan.",
-        "Widespread impact for Tokyo is likely 2-4 years away. The main gating factors are the development of truly convincing Japanese-speaking AI faces that capture cultural nuances, and the establishment of clear legal frameworks for digital likeness rights in Japan. While the technology is emerging, its seamless integration into Japanese creative workflows and public acceptance will take time.",
-        "Japan already has a strong foundation in virtual idols and digital characters, such as Hatsune Miku or the talents from Hololive Production. Companies like NTT and SoftBank are also investing in digital human technologies. While these often involve stylized avatars or 3D models rather than AI-generated photorealistic faces licensed from real people, they demonstrate a public appetite for digital personas. The next step for Japan would be to bridge this existing virtual talent industry with platforms that allow individuals to license their own photorealistic AI likenesses, potentially building on existing IP management models."
-      ],
-      "ja": [
-        "今回のニュースは、人工知能を使って個人の顔や肖像のデジタル版を作成できる新しいプラットフォームについてです。これは、まるであなたそっくりに見えて行動する、非常に洗練されたデジタル人形のようなもので、あなたが物理的にその場にいなくても動画に出演できるのです。この「AIの顔」は、オンラインのショート動画を制作する企業にライセンスされ、実際の俳優を撮影ごとに雇う費用や手間なしに、多様な「タレント」を起用できるようになります。これは、あたかもあなたのデジタルツインが、数え切れないほどのマイクロドラマで演技をしてお金を稼いでくれるようなものです。",
-        "東京の読者にとって、これは広告、ブランドプロモーション、さらにはバーチャルエンターテイメントの制作方法を変える可能性があります。例えば、完璧な関西弁や特定の地域の方言を話すデジタルペルソナが登場する超ローカライズされた広告や、何十もの異なるキャンペーンに同時に出演できるバーチャルインフルエンサーを想像してみてください。また、コンテンツにおける多様な表現をより容易かつ費用対効果の高いものにし、日本国内の特定の層をターゲットにしたメディアで、より幅広い外見や表現を可能にするかもしれません。",
-        "東京での広範な影響は、おそらく2〜4年先になるでしょう。主な障壁は、文化的なニュアンスを捉え、本当に説得力のある日本語を話すAIの顔の開発と、日本におけるデジタル肖像権に関する明確な法的枠組みの確立です。技術は登場していますが、日本のクリエイティブワークフローへのシームレスな統合と一般の受容には時間がかかります。",
-        "日本には、初音ミクやホロライブプロダクションのタレントなど、バーチャルアイドルやデジタルキャラクターの強固な基盤が既にあります。NTTやソフトバンクのような企業も、デジタルヒューマン技術に投資しています。これらは多くの場合、実在の人物からライセンスされたAI生成のフォトリアルな顔ではなく、様式化されたアバターや3Dモデルですが、デジタルペルソナへの一般の関心を示しています。日本にとって次のステップは、この既存のバーチャルタレント産業と、個人が自身のフォトリアルなAI肖像をライセンスできるプラットフォームとを結びつけ、既存のIP管理モデルを応用することになるでしょう。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "License your AI digital likeness for video content.",
-        "ja": "自分のAIデジタル肖像を動画コンテンツにライセンス。"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based content producer or marketing professional creating short-form video ads, this offers a new way to cast diverse digital talent without the overhead of physical production.",
-        "ja": "東京のコンテンツ制作者やマーケティング担当者がショート動画広告を作る際、物理的な制作コストなしに多様なデジタルタレントをキャスティングする新たな手段を提供する。"
-      },
-      "vsCompetitor": {
-        "en": "This competes with traditional talent agencies and stock video services, offering AI-generated performances instead of human actors or pre-recorded footage, potentially at a lower cost and faster turnaround.",
-        "ja": "従来のタレント事務所やストック動画サービスと競合し、人間の俳優や既成の映像ではなくAI生成のパフォーマンスを提供し、コスト削減と迅速な制作が可能になる。"
-      },
-      "tokyoTake": {
-        "en": "For Tokyo professionals, this technology could accelerate the creation of localized and diverse digital content, especially for advertising and social media. However, legal frameworks for digital likeness rights and cultural acceptance of AI personas in Japan will dictate its adoption timeline. The quality of Japanese-speaking AI faces and their ability to convey nuanced cultural expressions will also be critical.",
-        "ja": "東京のプロフェッショナルにとって、この技術は特に広告やソーシャルメディア向けに、ローカライズされた多様なデジタルコンテンツ制作を加速させる可能性がある。しかし、デジタル肖像権に関する法的枠組みや、日本におけるAIペルソナの文化的受容が普及の時期を左右するだろう。日本語を話すAIの顔の品質と、繊細な文化的表現を伝える能力も重要となる。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3188069",
-    "status": "published"
-  },
-  {
-    "slug": "ai-accelerates-fusion-power-development",
-    "category": "dev-tools",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-11-20T19:53:41.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
-    },
-    "title": {
-      "en": "AI Accelerates Fusion Power Development",
-      "ja": "AIが核融合発電開発を加速"
-    },
-    "dek": {
-      "en": "A new startup, led by an AI researcher, is applying advanced artificial intelligence to overcome the immense challenges of achieving viable fusion energy, with potential implications for future off-world habitation.",
-      "ja": "AI研究者が率いる新興企業が、人工知能を駆使して核融合エネルギー実現の巨大な課題に挑む。これは将来の地球外居住にも影響を及ぼす可能性がある。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "Tokyo, November 20, 2026",
-      "ja": "東京、2026年11月20日"
-    },
-    "tags": [
-      {
-        "en": "Energy",
-        "ja": "エネルギー"
-      },
-      {
-        "en": "Fusion",
-        "ja": "核融合"
-      },
-      {
-        "en": "Scientific Computing",
-        "ja": "科学計算"
-      },
-      {
-        "en": "AI Research",
-        "ja": "AI研究"
-      }
-    ],
-    "body": {
-      "en": [
-        "A startup founded by an AI researcher is leveraging artificial intelligence to expedite the path to commercial fusion power. This initiative focuses on the complex computational and control problems inherent in sustaining a fusion reaction.",
-        "The core of the effort involves using AI models to simulate plasma behavior, optimize reactor designs, and predict instabilities within the high-temperature, high-pressure environments required for fusion. This approach aims to reduce the iterative, often time-consuming, physical experimentation typically associated with fusion research.",
-        "Traditional fusion research relies heavily on empirical testing and complex physics simulations, which demand significant resources and time. By introducing advanced AI, the startup seeks to rapidly iterate through design possibilities and operational parameters that would be impractical for human researchers alone.",
-        "The company's strategy involves integrating machine learning algorithms directly into the feedback loops for plasma control, allowing for real-time adjustments and optimization. This could lead to more stable and efficient fusion reactions, a critical step towards net-energy gain.",
-        "> “The real bottleneck is not just building the reactor, but understanding and controlling the plasma at a granular level.”",
-        "While specific models and proprietary architectures are not publicly detailed, the underlying methodology suggests a deep application of reinforcement learning and large-scale predictive modeling. This positions the startup against established fusion projects that primarily employ conventional engineering and physics-driven computational methods.",
-        "The promise of clean, virtually limitless energy from fusion has long been considered a distant dream. Should AI significantly shorten this timeline, it would reshape global energy grids, reduce carbon footprints, and offer a sustainable power source for burgeoning terrestrial demands.",
-        "Beyond Earth, the development of compact, efficient fusion reactors, accelerated by AI, could provide the necessary energy infrastructure for long-duration space missions and permanent human settlements on other celestial bodies. Such technology would be foundational for self-sustaining off-world colonies, enabling everything from life support to resource extraction without reliance on terrestrial supply chains."
-      ],
-      "ja": [
-        "あるAI研究者が立ち上げたスタートアップが、商用核融合発電の実現に向け、人工知能を活用して開発を加速させている。この取り組みは、核融合反応を維持するために内在する複雑な計算と制御の問題に焦点を当てている。",
-        "取り組みの中核は、AIモデルを用いてプラズマの挙動をシミュレーションし、原子炉設計を最適化し、核融合に必要な高温・高圧環境における不安定性を予測することにある。このアプローチは、核融合研究に通常伴う、反復的で時間のかかる物理的実験を削減することを目指す。",
-        "従来の核融合研究は、経験的な試験と複雑な物理シミュレーションに大きく依存しており、これには多大なリソースと時間を要する。高度なAIを導入することで、このスタートアップは、人間の研究者だけでは非現実的な設計の可能性や運用パラメータを迅速に反復検討しようとしている。",
-        "同社の戦略は、機械学習アルゴリズムをプラズマ制御のフィードバックループに直接統合し、リアルタイムでの調整と最適化を可能にすることである。これにより、より安定した効率的な核融合反応が実現し、正味エネルギー利得への重要な一歩となる可能性がある。",
-        "> 「真のボトルネックは、原子炉を建設することだけでなく、プラズマを微細なレベルで理解し、制御することにある。」",
-        "具体的なモデルや独自のアーキテクチャは公表されていないが、その根底にある手法は、強化学習と大規模な予測モデリングの深い応用を示唆している。これは、主に従来の工学および物理学主導の計算手法を採用する既存の核融合プロジェクトとは異なるアプローチである。",
-        "核融合によるクリーンでほぼ無限のエネルギーという約束は、長い間遠い夢と考えられてきた。もしAIがこのタイムラインを大幅に短縮できれば、世界のエネルギー網を再構築し、炭素排出量を削減し、増大する地球のエネルギー需要に対する持続可能な電源を提供するだろう。",
-        "地球外においては、AIによって加速される小型で効率的な核融合炉の開発は、長期宇宙ミッションや他の天体における恒久的な人類居住に必要なエネルギーインフラを提供する可能性がある。このような技術は、自給自足の地球外コロニーの基盤となり、生命維持から資源採掘まで、地球からの供給に依存することなくすべてを可能にするだろう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This news highlights an AI researcher's venture into fusion power, aiming to use artificial intelligence to solve the decades-long challenge of clean, abundant energy. Imagine a future where the energy equivalent of a small bottle of water could power a city for a day, without carbon emissions or long-lived radioactive waste. This startup is attempting to build the 'smart' control system for such a power source, using AI to manage the incredibly complex physics of a miniature star on Earth.",
-        "For Tokyo readers, this development, while distant, promises a radical shift in energy security and urban planning. A successful fusion power grid could mean stable, low-cost electricity, reducing Japan's reliance on imported fossil fuels. This could free up vast tracts of land currently dedicated to energy infrastructure, potentially repurposing them for housing, green spaces, or advanced urban farming within the dense metropolitan area. It might also enable entirely new forms of electric mobility or data centers with virtually unlimited power.",
-        "The commercial viability of fusion power is still projected to be 10-20 years away for initial grid integration, with widespread impact likely 30-50 years out. The primary gating factor remains the scientific and engineering challenge of achieving sustained net energy gain at scale, coupled with the immense capital investment required. AI's role is to compress this timeline, but fundamental physics breakthroughs are still needed.",
-        "Japan is a significant player in fusion research, notably through the National Institutes for Quantum Science and Technology (QST) and its involvement in the international ITER project. While these efforts are primarily physics and engineering-driven, the University of Tokyo's Matsuo Lab, for instance, explores AI applications across various scientific domains. A direct Japanese counterpart focused specifically on AI-driven *commercial* fusion development is not yet prominent, but the underlying research in plasma physics and AI optimization is robust within national labs and universities."
-      ],
-      "ja": [
-        "このニュースは、AI研究者が核融合発電事業に乗り出し、人工知能を駆使して、クリーンで豊富なエネルギーという長年の課題解決を目指すというものです。まるで小さなペットボトル1本分のエネルギーで都市を1日動かせると想像してみてください。しかも炭素排出も長寿命の放射性廃棄物もありません。このスタートアップは、AIを使って地球上に小さな星を作り出すような、非常に複雑な物理現象を管理する「賢い」制御システムを構築しようとしているのです。",
-        "東京の読者にとって、この技術開発はまだ先の話ですが、エネルギー安全保障と都市計画に根本的な変化をもたらす可能性を秘めています。核融合発電網が成功すれば、安定した低コストの電力が供給され、日本の輸入化石燃料への依存度が低下するでしょう。これにより、現在エネルギーインフラに充てられている広大な土地が解放され、密集した首都圏内で住宅、緑地、あるいは高度な都市型農業に再利用されるかもしれません。また、ほぼ無限の電力で、全く新しい形態の電動モビリティやデータセンターも可能になるでしょう。",
-        "核融合発電の商業的実現は、最初の電力網への統合までにはまだ10〜20年、広範な影響が出るまでには30〜50年かかると予測されています。主な障壁は、規模での持続的な正味エネルギー利得を達成するための科学的・工学的課題と、それに伴う莫大な設備投資です。AIの役割は、このタイムラインを短縮することですが、根本的な物理学のブレークスルーは依然として必要とされています。",
-        "日本は、量子科学技術研究開発機構（QST）や国際ITER計画への参加を通じて、核融合研究において重要な役割を担っています。これらの取り組みは主に物理学と工学主導ですが、例えば東京大学の松尾研究室は、様々な科学分野でのAI応用を探求しています。AI主導の『商業』核融合開発に特化した直接的な日本のカウンターパートはまだ目立っていませんが、プラズマ物理学とAI最適化に関する基礎研究は、国内の研究機関や大学内で堅固に進められています。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "AI-driven approach to accelerate commercial fusion power.",
-        "ja": "AIで商用核融合発電開発を加速"
-      },
-      "useCase": {
-        "en": "For physicists and engineers working on fusion energy, this approach offers AI tools to simulate, optimize, and control plasma behavior, significantly speeding up reactor design and experimentation.",
-        "ja": "核融合エネルギー研究者やエンジニア向けに、AIがプラズマ挙動のシミュレーション、最適化、制御を支援し、原子炉設計と実験を大幅に加速する。"
-      },
-      "vsCompetitor": {
-        "en": "This method competes with traditional physics-based computational models and empirical testing in fusion research, offering a faster, more iterative design cycle than conventional engineering approaches.",
-        "ja": "従来の物理ベースの計算モデルや経験的試験とは異なり、AIを活用することで、従来の工学的アプローチよりも高速で反復的な設計サイクルを実現する。"
-      },
-      "tokyoTake": {
-        "en": "While commercial fusion is decades away, this AI-driven approach offers a glimpse into Japan's energy future, potentially reducing import reliance and freeing up urban land. Japanese research in plasma physics and AI is strong, but a dedicated commercial AI-fusion venture is not yet prominent.",
-        "ja": "商用核融合は数十年先だが、AI駆動のアプローチは日本のエネルギー未来を示唆し、輸入依存を減らし都市の土地を解放する可能性を秘める。日本のプラズマ物理学とAI研究は強力だが、AI主導の商業核融合ベンチャーはまだ目立たない。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3190943",
-    "status": "published"
-  },
-  {
-    "slug": "ai-claims-riemann-hypothesis-solution-signaling-new-era-in-abstract-reasoning",
-    "category": "llm-tools",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-11-20T19:32:08.000Z",
-    "readingMinutes": 6,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
-    },
-    "title": {
-      "en": "AI Claims Riemann Hypothesis Solution, Signaling New Era in Abstract Reasoning",
-      "ja": "AIがリーマン予想の解決を主張、抽象的推論の新時代を告げる"
-    },
-    "dek": {
-      "en": "An artificial intelligence system has reportedly claimed to have solved the 167-year-old Riemann hypothesis, highlighting a new frontier in AI's abstract problem-solving capabilities.",
-      "ja": "あるAIシステムが167年来のリーマン予想を解決したと報じられた。これはAIの抽象的な問題解決能力における新たなフロンティアを示している。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO, 2026-11-20",
-      "ja": "東京, 2026-11-20"
-    },
-    "tags": [
-      {
-        "en": "AI Research",
-        "ja": "AI研究"
-      },
-      {
-        "en": "Mathematics",
-        "ja": "数学"
-      },
-      {
-        "en": "Scientific Discovery",
-        "ja": "科学的発見"
-      }
-    ],
-    "body": {
-      "en": [
-        "An artificial intelligence system has reportedly claimed a solution to the 167-year-old Riemann hypothesis, one of mathematics' most enduring unsolved problems.",
-        "The Riemann hypothesis, proposed in 1859, concerns the distribution of prime numbers and has profound implications for number theory, cryptography, and even quantum mechanics. Its resolution would unlock numerous other mathematical puzzles. The AI's claim emerged around the same time a human mathematician also presented a potential solution.",
-        "This development is not about a new commercial product for immediate deployment. Instead, it serves as a powerful demonstration of AI's accelerating capabilities in abstract reasoning and fundamental problem-solving. It signals a shift beyond data analysis and pattern recognition towards genuine cognitive advancement in complex, theoretical domains.",
-        "For professionals, this implies a future where AI systems may autonomously tackle foundational scientific and mathematical challenges. While not directly changing daily workflows today, it suggests that highly specialized AI could become an indispensable partner in advanced research, accelerating discovery in fields currently limited by human cognitive capacity.",
-        "The long-term applications could extend to accelerating breakthroughs in materials science, designing novel cryptographic systems, or optimizing complex logistical problems that underpin modern infrastructure. Such an AI could rapidly explore vast solution spaces and identify patterns imperceptible to human experts.",
-        "However, any such claim, whether from a human or an AI, requires rigorous, peer-reviewed verification by the global mathematical community. The validity of the proof, not its origin, is paramount.",
-        "The ability for AI to solve such deep, abstract problems could eventually extend its utility far beyond Earth. From optimizing resource extraction on other planets to designing self-sustaining habitats in hostile environments, or even decoding potential interstellar communications, this capability points towards a future where AI plays a pivotal role in humanity's off-world endeavors."
-      ],
-      "ja": [
-        "ある人工知能システムが、数学における最も長く未解決の問題の一つである167年来のリーマン予想を解決したと報じられた。",
-        "1859年に提唱されたリーマン予想は、素数の分布に関わるもので、数論、暗号技術、さらには量子力学にも深い影響を与える。その解決は他の多くの数学的難問を解き明かすことになるだろう。このAIの主張は、一人の人間の数学者も同時期に潜在的な解決策を提示した時期に表面化した。",
-        "この進展は、すぐに展開される新しい商業製品に関するものではない。むしろ、AIの抽象的推論と基礎的な問題解決能力が加速していることを示す強力なデモンストレーションである。これは、データ分析やパターン認識を超え、複雑な理論的領域における真の認知能力の進歩へと向かう変化を示唆している。",
-        "専門家にとって、これはAIシステムが基礎的な科学的・数学的課題に自律的に取り組む未来を意味する。今日の日常業務を直接変えるものではないが、高度に専門化されたAIが、人間の認知能力によって現在制限されている分野での高度な研究において不可欠なパートナーとなり、発見を加速させる可能性を示唆する。",
-        "長期的には、材料科学におけるブレークスルーの加速、斬新な暗号システムの設計、現代のインフラを支える複雑な物流問題の最適化などに応用が広がる可能性がある。このようなAIは、広大な解空間を迅速に探索し、人間の専門家には知覚できないパターンを特定できるだろう。",
-        "しかし、人間であろうとAIであろうと、そのような主張は、国際的な数学コミュニティによる厳密な査読と検証を必要とする。証明の妥当性こそが、その出所よりも重要である。",
-        "AIがこのような深く抽象的な問題を解決する能力は、やがてその有用性を地球外にまで広げる可能性がある。他の惑星での資源採掘の最適化から、敵対的な環境下での自己完結型生息地の設計、あるいは潜在的な星間通信の解読に至るまで、この能力は、人類の地球外活動においてAIが極めて重要な役割を果たす未来を示唆している。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "An artificial intelligence system has reportedly claimed to solve the Riemann hypothesis, a complex mathematical problem that has puzzled mathematicians for over a century and a half. This claim, made around the same time a human mathematician also presented a potential solution, highlights the accelerating capabilities of AI in abstract reasoning. Essentially, it's like a highly advanced calculator or a tireless research assistant making a profound discovery in pure mathematics.",
-        "For Tokyo readers, while the direct impact on daily work is distant, the implications for advanced research and development are significant. This kind of AI capability could eventually accelerate breakthroughs in fields like materials science, drug discovery, and cryptography, where complex pattern recognition and abstract problem-solving are crucial. Imagine faster development of new battery technologies for electric vehicles, or more secure digital transaction systems for financial institutions, or even new approaches to urban planning and disaster prediction.",
-        "This impact is likely 5–10 years away, contingent on two factors: the rigorous, peer-reviewed validation of such AI-generated proofs, and the development of user-friendly interfaces or frameworks that allow researchers to leverage these abstract problem-solving capabilities without needing to be AI experts. The bottleneck is not just the AI's ability to generate a solution, but the human process of verification and integration into practical research workflows.",
-        "In Japan, institutions like the University of Tokyo's Matsuo Lab and companies such as Preferred Networks are actively researching advanced AI capabilities, including those for scientific discovery and fundamental problem-solving. While a direct counterpart claiming to solve the Riemann hypothesis by AI is not publicly known, these entities are working on foundational AI research that could lead to similar breakthroughs. The METI's GENIAC programme also aims to foster advanced AI development that could eventually tackle such complex challenges."
-      ],
-      "ja": [
-        "ある人工知能システムが、1世紀半以上にわたり数学者を悩ませてきたリーマン予想という複雑な数学的問題を解決したと発表しました。これは、人間の数学者も同時期に解決策を提示したことと相まって、AIの抽象的な推論能力が加速していることを浮き彫りにしています。例えるなら、非常に高度な計算機、あるいは疲れを知らない研究アシスタントが、純粋数学において画期的な発見をしたようなものです。",
-        "東京の読者にとって、日々の仕事への直接的な影響はまだ遠いものの、高度な研究開発への示唆は大きいでしょう。このようなAIの能力は、複雑なパターン認識と抽象的な問題解決が不可欠な材料科学、創薬、暗号技術といった分野でのブレークスルーを加速させる可能性があります。例えば、電気自動車用の新しいバッテリー技術のより迅速な開発、金融機関向けのより安全なデジタル取引システム、あるいは都市計画や災害予測への新たなアプローチなどが考えられます。",
-        "この影響は5年から10年先になる可能性が高いでしょう。その実現には二つの要因が不可欠です。一つは、AIが生成した証明の厳密な査読と検証、もう一つは、研究者がAIの専門家でなくても、これらの抽象的な問題解決能力を活用できるような使いやすいインターフェースやフレームワークの開発です。ボトルネックはAIが解決策を生成する能力だけでなく、人間の検証プロセスと、それが実用的な研究ワークフローに統合されるかどうかにあります。",
-        "日本では、東京大学の松尾研究室やPreferred Networksのような企業が、科学的発見や基礎的な問題解決を含む高度なAI能力を積極的に研究しています。AIによってリーマン予想を解決したと直接主張する事例は公には知られていませんが、これらの組織は同様のブレークスルーにつながる可能性のある基盤的なAI研究に取り組んでいます。経済産業省のGENIACプログラムも、将来的にはこのような複雑な課題に取り組むことができる高度なAI開発を育成することを目指しています。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "AI claims to solve the 167-year-old Riemann hypothesis.",
-        "ja": "AIが167年来のリーマン予想を解決と主張。"
-      },
-      "useCase": {
-        "en": "For researchers and advanced developers, it signals a future where AI systems may autonomously tackle fundamental mathematical or scientific problems, accelerating discovery and pushing the boundaries of automated reasoning.",
-        "ja": "研究者や先進的な開発者にとって、AIシステムが自律的に基礎的な数学的・科学的問題に取り組む未来を示唆し、発見を加速し自動推論の限界を押し広げる。"
-      },
-      "vsCompetitor": {
-        "en": "This AI's claim competes not with a commercial tool, but with the collective human mathematical ingenuity and the current limits of automated theorem provers, demonstrating a potential leap in foundational problem-solving.",
-        "ja": "このAIの主張は、既存の商業ツールではなく、人類の数学的創意工夫や自動定理証明器の現在の限界と競合し、基礎的な問題解決における潜在的な飛躍を示す。"
-      },
-      "tokyoTake": {
-        "en": "While not an immediate product, this signals a long-term shift in advanced R&D. Tokyo-based researchers and institutions should monitor such developments, as Japan's strength in fundamental science could be augmented by AI tools capable of abstract reasoning. The challenge for Japanese researchers will be not just adopting these capabilities, but contributing to their underlying methodologies and ensuring rigorous validation in a global scientific context.",
-        "ja": "すぐに製品化されるものではないが、これは高度な研究開発における長期的な変化を示唆する。東京の研究機関や専門家は、このような動向を注視すべきだろう。日本の基礎科学における強みは、抽象的な推論が可能なAIツールによって強化される可能性がある。日本の研究者にとっての課題は、これらの能力を採用するだけでなく、その基盤となる方法論に貢献し、国際的な科学的文脈において厳格な検証を確保することになる。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3190908",
-    "status": "published"
-  },
-  {
-    "slug": "ai-processors-chart-a-course-for-autonomous-space-operations",
-    "category": "ai-gadgets",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-11-20T17:40:01.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1593344484962-796055d4a3a4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#1a1a1a"
-    },
-    "title": {
-      "en": "AI Processors Chart a Course for Autonomous Space Operations",
-      "ja": "AIプロセッサ、宇宙の自律運用への道筋を示す"
-    },
-    "dek": {
-      "en": "New radiation-hardened AI chips enable on-orbit data processing, reducing reliance on Earth-based command and control for space missions.",
-      "ja": "新たな耐放射線AIチップが軌道上でのデータ処理を可能にし、宇宙ミッションにおける地球からの指揮統制への依存度を低減する。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO, November 20, 2026",
-      "ja": "東京, 2026年11月20日"
-    },
-    "tags": [
-      {
-        "en": "Space Tech",
-        "ja": "宇宙技術"
-      },
-      {
-        "en": "Hardware",
-        "ja": "ハードウェア"
-      },
-      {
-        "en": "Autonomous Systems",
-        "ja": "自律システム"
-      }
-    ],
-    "body": {
-      "en": [
-        "AI processing units specifically engineered for operation in the extreme conditions of space are now emerging. These specialized chips are designed to withstand radiation and temperature fluctuations, enabling advanced computational tasks directly on satellites and other off-world platforms.",
-        "The core challenge for conventional electronics in space is radiation exposure, which can corrupt data and damage components. This new class of hardware integrates radiation-hardening techniques with dedicated AI accelerators, allowing complex machine learning models to run reliably far from Earth.",
-        "This development means that data processing can occur at the source, rather than requiring transmission back to ground stations. For applications like Earth observation, this translates to faster insights and reduced reliance on bandwidth-limited communication links.",
-        "> \"Chips can survive the space environment — can their financing?\"",
-        "While the engineering feat is significant, the economic viability of such highly specialized components remains a key consideration for the space industry. Developing and deploying these chips involves substantial investment, raising questions about their widespread adoption beyond government and large-scale commercial projects.",
-        "For professionals involved in satellite operations, space resource exploration, or in-orbit manufacturing, this technology promises increased autonomy and resilience for missions. It could enable satellites to make real-time decisions, adapt to changing conditions, and perform tasks that currently require human intervention or extensive ground support.",
-        "The long-term implications extend to deeper space exploration and the establishment of permanent off-world infrastructure. As humanity ventures further from Earth, the ability to process information autonomously and intelligently will become critical for sustaining operations and scientific discovery."
-      ],
-      "ja": [
-        "過酷な宇宙環境での運用に特化したAI処理ユニットが、現在登場している。これらの特殊なチップは、放射線や温度変化に耐えるよう設計されており、衛星やその他の宇宙プラットフォーム上で高度な計算処理を直接実行することを可能にする。",
-        "従来の電子機器にとって、宇宙空間における最大の課題は放射線被曝であり、これはデータの破損やコンポーネントの損傷を引き起こす。この新しい種類のハードウェアは、耐放射線技術と専用のAIアクセラレーターを統合することで、地球から遠く離れた場所でも複雑な機械学習モデルを信頼性高く実行できるようにする。",
-        "この技術進化は、データ処理を地上局への伝送に頼ることなく、発生源で直接行えることを意味する。地球観測のような用途では、これにより洞察が迅速化され、帯域幅が限られた通信リンクへの依存度が低減される。",
-        "> 「チップは宇宙環境に耐えられるが、その資金調達はどうだろうか」",
-        "工学的な偉業は大きいものの、このような高度に特殊化されたコンポーネントの経済的実行可能性は、宇宙産業にとって重要な検討事項であり続ける。これらのチップの開発と展開には多大な投資が必要であり、政府や大規模な商業プロジェクト以外での広範な採用について疑問を投げかけている。",
-        "衛星運用、宇宙資源探査、または軌道上製造に携わるプロフェッショナルにとって、この技術はミッションの自律性と回復力を高めることを約束する。衛星がリアルタイムで意思決定を行い、変化する状況に適応し、現在人間の介入や広範な地上支援を必要とするタスクを実行できるようになる可能性がある。",
-        "長期的な影響は、より深宇宙への探査や恒久的な宇宙インフラの確立にまで及ぶ。人類が地球からさらに遠くへと進出するにつれて、情報を自律的かつ知的に処理する能力は、運用と科学的発見を維持するために不可欠となるだろう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "A new type of computer chip has been developed that can perform complex AI calculations even in the extreme cold, radiation, and vacuum of space. Think of it like a highly intelligent, self-sufficient calculator that can operate on a satellite or a Mars rover without needing constant instructions from Earth. This allows devices in space to analyze data and make decisions much faster, rather than sending everything back home first.",
-        "For Tokyo readers, the direct impact on daily life is currently minimal. However, in the mid-term, this technology could influence services relying on satellite data. For instance, more precise weather forecasting, faster disaster response mapping, or even autonomous navigation for future urban air mobility systems could benefit from on-orbit processing. It could also accelerate Japan's own space industry ambitions, leading to new job opportunities in related fields.",
-        "Widespread commercial adoption affecting services in Tokyo is likely 5-10 years away. The primary gating factors are the high cost of developing and launching space-hardened hardware, the limited market size compared to terrestrial AI, and the need for robust software ecosystems to leverage these chips effectively. Early adopters will be government space agencies and large private space companies, with trickle-down to broader commercial applications taking time.",
-        "Japan has several entities active in space technology, though perhaps not specifically on AI chips for extreme space environments. Companies like Mitsubishi Electric and NEC contribute to satellite manufacturing and systems. Startups such as ispace are developing lunar landers and rovers, which would eventually require advanced on-board processing. While a direct counterpart for \"radiation-hardened AI chips\" might not be prominent yet, the University of Tokyo's Matsuo Lab and METI's GENIAC program are fostering AI research that could eventually extend to such specialized hardware."
-      ],
-      "ja": [
-        "宇宙の極寒、放射線、真空といった過酷な環境でも複雑なAI計算ができる新しいタイプのコンピューターチップが開発されました。これは、地球からの絶え間ない指示なしに、衛星や火星探査車の上で自律的に動く、非常に賢い電卓のようなものだと考えてください。これにより、宇宙にあるデバイスがデータを分析し、意思決定を行う速度が大幅に向上し、いちいち地球に情報を送り返す必要がなくなります。",
-        "東京の読者にとって、日常生活への直接的な影響は現状ではごくわずかです。しかし、中期的には、この技術は衛星データに依存するサービスに影響を与える可能性があります。例えば、より正確な気象予報、迅速な災害対応マッピング、あるいは将来の都市型航空モビリティシステムの自律航行などが、軌道上処理の恩恵を受けるかもしれません。また、日本の宇宙産業の野心を加速させ、関連分野で新たな雇用機会を生み出す可能性もあります。",
-        "東京のサービスに影響を与えるような広範な商業的採用は、おそらく5年から10年先になるでしょう。主な障壁は、宇宙対応ハードウェアの開発と打ち上げにかかる高コスト、地上のAIと比較して限られた市場規模、そしてこれらのチップを効果的に活用するための堅牢なソフトウェアエコシステムの必要性です。初期の採用者は政府系宇宙機関や大手民間宇宙企業であり、より広範な商業用途への波及には時間がかかります。",
-        "日本には宇宙技術に積極的に取り組む複数の組織がありますが、極限の宇宙環境向けAIチップに特化したものはまだ目立たないかもしれません。三菱電機やNECのような企業は、衛星製造やシステムに貢献しています。ispaceのようなスタートアップは月着陸船や探査車を開発しており、これらはいずれ高度なオンボード処理を必要とするでしょう。直接的な「耐放射線AIチップ」の競合はまだ顕著ではないかもしれませんが、東京大学の松尾研究室や経済産業省のGENIACプログラムは、将来的にそのような特殊ハードウェアにまで及ぶ可能性のあるAI研究を推進しています。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "AI chips for autonomous processing in harsh space environments.",
-        "ja": "宇宙の過酷な環境で自律処理するAIチップ。"
-      },
-      "useCase": {
-        "en": "For space mission planners and satellite operators, this technology enables on-orbit data analysis and real-time decision-making, reducing communication latency and reliance on ground control.",
-        "ja": "宇宙ミッションの計画者や衛星運用者向けに、軌道上でのデータ解析とリアルタイム意思決定を可能にし、通信遅延と地上管制への依存を軽減する。"
-      },
-      "vsCompetitor": {
-        "en": "This contrasts with traditional radiation-hardened processors which lack integrated AI acceleration, or conventional AI chips unsuited for space, offering a specialized solution for autonomous space operations.",
-        "ja": "従来の耐放射線プロセッサには統合されたAIアクセラレーション機能がなく、また通常のAIチップは宇宙環境には不適である。これは自律的な宇宙運用に特化したソリューションを提供する。"
-      },
-      "tokyoTake": {
-        "en": "This development is globally significant for space exploration and infrastructure, but for Tokyo professionals, direct impact is limited unless they work in the nascent Japanese space tech sector. The cost and niche application mean it won't affect daily terrestrial workflows soon.",
-        "ja": "この開発は宇宙探査とインフラにとって世界的に重要だが、東京のプロフェッショナルにとって直接的な影響は、日本の初期段階の宇宙技術分野で働く場合を除き限定的だろう。コストとニッチな用途から、地上の日常業務にすぐに影響を与えることはない。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3190857",
-    "status": "published"
-  },
-  {
-    "slug": "nvidia-incident-exposes-flaws-in-off-world-ai-simulation",
-    "category": "dev-tools",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-11-20T14:55:44.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
-    },
-    "title": {
-      "en": "Nvidia Incident Exposes Flaws in Off-World AI Simulation",
-      "ja": "NVIDIA事案、地球外AIシミュレーションの欠陥を露呈"
-    },
-    "dek": {
-      "en": "A recent scandal involving Nvidia's AI simulation platform for off-world operations forces a re-evaluation of autonomous system reliability beyond Earth.",
-      "ja": "NVIDIAの地球外運用向けAIシミュレーションプラットフォームに関する最近の事案は、地球外における自律システムの信頼性再評価を迫っている。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "Tokyo, November 20, 2026",
-      "ja": "東京、2026年11月20日"
-    },
-    "tags": [
-      {
-        "en": "AI Ethics",
-        "ja": "AI倫理"
-      },
-      {
-        "en": "Autonomous Systems",
-        "ja": "自律システム"
-      },
-      {
-        "en": "Nvidia",
-        "ja": "NVIDIA"
-      },
-      {
-        "en": "Space Exploration",
-        "ja": "宇宙探査"
-      }
-    ],
-    "body": {
-      "en": [
-        "The recent Nvidia incident centers on the ethical and operational reliability of advanced autonomous AI systems, specifically a simulation platform designed for high-stakes, off-world missions such as resource management and habitat construction.",
-        "The incident, the fallout from which continues to unfold, highlighted critical flaws in the platform's predictive accuracy and its ethical decision-making frameworks. This has prompted a global reassessment of the readiness of current AI technology for truly autonomous deployment in environments where human intervention is impossible or severely limited.",
-        "While Nvidia, a US-based chip and AI infrastructure giant, has not fully disclosed the specifics of the incident, the core issue appears to be a failure of the AI to account for unforeseen variables or to align with predefined ethical parameters in complex, dynamic scenarios.",
-        "> \"The incident underscored a critical oversight in autonomous AI validation for environments where human intervention is impossible.\"",
-        "This situation elevates the discussion beyond mere computational power to the trustworthiness and explainability of AI systems. It challenges developers to incorporate more rigorous validation methods and transparent ethical frameworks into their design processes, moving beyond traditional performance metrics.",
-        "For professionals involved in AI development for critical infrastructure, robotics, or aerospace, the incident mandates a shift in methodology. The focus must now extend to comprehensive risk assessment, robust error handling, and the establishment of clear accountability chains for AI-driven decisions.",
-        "This re-evaluation of high-autonomy AI systems is not confined to space applications. The lessons learned from this incident are directly applicable to terrestrial uses, including autonomous vehicles, smart grids, and disaster response systems, where system failure carries severe consequences."
-      ],
-      "ja": [
-        "最近のNVIDIAに関する事案は、高度な自律型AIシステムの倫理的および運用上の信頼性に焦点を当てている。特に、資源管理や居住地建設といった高リスクの地球外ミッション向けに設計されたシミュレーションプラットフォームが問題となった。",
-        "この事案の余波は現在も続いており、プラットフォームの予測精度と倫理的意思決定フレームワークにおける重大な欠陥が浮き彫りになった。これにより、人間の介入が不可能または極めて困難な環境での真の自律展開に対する現在のAI技術の準備状況について、世界的な再評価が促されている。",
-        "米国のチップおよびAIインフラ大手であるNVIDIAは、事案の詳細を完全に開示していないが、根本的な問題は、複雑で動的なシナリオにおいて、AIが予期せぬ変数に対応できなかったこと、または事前に定義された倫理的パラメーターと整合しなかったことにあるようだ。",
-        "> 「この事案は、人間の介入が不可能な環境における自律AI検証の重大な見落としを浮き彫りにした。」",
-        "この状況は、議論を単なる計算能力からAIシステムの信頼性と説明可能性へと引き上げている。開発者に対し、従来の性能指標を超えて、より厳格な検証方法と透明性の高い倫理的枠組みを設計プロセスに組み込むことを求めている。",
-        "重要インフラ、ロボット工学、航空宇宙分野でAI開発に携わる専門家にとって、この事案は方法論の転換を義務付ける。焦点は、包括的なリスク評価、堅牢なエラー処理、およびAI主導の意思決定に対する明確な説明責任の確立にまで広がる必要がある。",
-        "高自律AIシステムのこの再評価は、宇宙応用だけに留まらない。この事案から得られた教訓は、自律走行車、スマートグリッド、災害対応システムなど、システム障害が深刻な結果をもたらす地上の用途にも直接適用される。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This Nvidia incident highlights a crucial lesson: even advanced AI systems, especially those designed for full autonomy in complex environments, are not infallible. Imagine a sophisticated AI acting as an unblinking, tireless manager for a lunar base — this scandal reveals that such a system, despite its power, can still make critical errors or fail to navigate unforeseen ethical dilemmas, leading to significant real-world (or off-world) consequences.",
-        "For Tokyo readers, this translates into a heightened focus on the reliability and ethical governance of AI in urban infrastructure and robotics. Think of autonomous delivery systems navigating crowded streets, or AI managing critical energy grids. The incident underscores the need for greater transparency and human oversight in these systems, impacting how Japanese companies approach AI integration in smart cities, logistics, and disaster management, demanding safer, more auditable AI solutions.",
-        "The full implications for AI development and deployment will likely unfold over the next 3 to 5 years. This timeframe is necessary for global industry bodies to establish new standards for AI safety and ethics, for developers to integrate more robust validation tools, and for regulatory frameworks to catch up. A key gating factor will be the development of universally accepted benchmarks for AI trustworthiness, particularly for systems operating without constant human supervision.",
-        "In Japan, organisations like JAXA (Japan Aerospace Exploration Agency) and Preferred Networks, both deeply involved in advanced robotics and AI for complex tasks, are already moving in comparable directions. JAXA's work on autonomous space probes requires extreme reliability, while Preferred Networks often emphasizes explainable AI for industrial applications. The incident will likely reinforce their commitment to rigorous testing and ethical AI design, pushing for even higher standards in domestic AI development."
-      ],
-      "ja": [
-        "今回のNVIDIAの事案は、重要な教訓を示しています。高度なAIシステム、特に複雑な環境で完全な自律を目指すものであっても、決して完璧ではないということです。まるで月面基地の管理者として休まず働くAIを想像してみてください。今回のスキャンダルは、その強力なシステムでさえ、予期せぬ倫理的ジレンマに対処できなかったり、重大なエラーを犯したりする可能性があり、現実世界（あるいは地球外）で大きな結果を招くことを明らかにしました。",
-        "東京の読者にとって、これは都市インフラやロボット工学におけるAIの信頼性と倫理的ガバナンスへの注目が高まることを意味します。混雑した通りを走行する自律配送システムや、重要なエネルギー網を管理するAIを考えてみてください。この事案は、これらのシステムにおける透明性と人間による監視の必要性を強調し、日本の企業がスマートシティ、物流、災害管理におけるAI統合にどう取り組むかに影響を与え、より安全で監査可能なAIソリューションが求められるでしょう。",
-        "AIの開発と展開に対する全体的な影響は、今後3年から5年で明らかになると思われます。これは、世界の業界団体がAIの安全性と倫理に関する新しい基準を確立し、開発者がより堅牢な検証ツールを統合し、規制の枠組みが追いつくために必要な期間です。特に人間による常時監視なしで動作するシステムにとって、AIの信頼性に関する普遍的に受け入れられるベンチマークの開発が重要な鍵となるでしょう。",
-        "日本国内では、JAXA（宇宙航空研究開発機構）やPreferred Networksといった、複雑なタスク向けの高度なロボット工学とAIに深く関わる組織が、すでに同様の方向性で動いています。JAXAの自律型宇宙探査機に関する研究は極めて高い信頼性を要求し、Preferred Networksは産業応用における説明可能なAIを重視しています。今回の事案は、これらの組織の厳格なテストと倫理的なAI設計へのコミットメントをさらに強化し、国内のAI開発におけるさらなる高水準を追求するきっかけとなるでしょう。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Nvidia incident exposes AI simulation flaws for off-world tasks.",
-        "ja": "NVIDIA、地球外AIシミュレーションに欠陥。"
-      },
-      "useCase": {
-        "en": "For AI developers and engineers designing autonomous systems for critical infrastructure or space exploration, this incident mandates a shift towards more robust validation and ethical frameworks, ensuring transparency and accountability in high-stakes environments.",
-        "ja": "重要インフラや宇宙探査向けの自律システムを開発するAIエンジニアは、高リスク環境での透明性と説明責任を確保するため、より厳格な検証と倫理的枠組みの導入が求められる。"
-      },
-      "vsCompetitor": {
-        "en": "This incident highlights a broader challenge for all developers of high-autonomy AI, including those from space agencies or defense contractors, pushing them to move beyond traditional testing protocols towards more comprehensive ethical and safety validation.",
-        "ja": "宇宙機関や防衛関連企業を含む高自律AI開発者全体が直面する課題を浮き彫りにし、従来のテストを超えた包括的な倫理・安全検証の必要性を促している。"
-      },
-      "tokyoTake": {
-        "en": "Tokyo professionals, particularly those in robotics, aerospace, or critical infrastructure, must now prioritize AI system auditability and human oversight. While off-world applications seem distant, the lessons apply directly to urban autonomy projects, requiring Japanese developers to embed ethical considerations from design to deployment.",
-        "ja": "東京のロボティクス、航空宇宙、重要インフラに携わる専門家は、AIシステムの監査可能性と人間による監視を優先すべきだ。地球外応用は遠い話に思えるが、この教訓は都市の自律プロジェクトに直結し、日本の開発者は設計から展開まで倫理的考慮を組み込む必要がある。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/"
-    },
-    "sourceGuid": "https://techcrunch.com/?post_type=tc_podcast&#038;p=3190825",
     "status": "published"
   }
 ]
