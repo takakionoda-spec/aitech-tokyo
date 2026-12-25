@@ -1,5 +1,314 @@
 [
   {
+    "slug": "zr-a-ruby-compiler-built-with-ai-that-outputs-arm64-assembly-directly",
+    "category": "dev-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-25T21:17:37.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
+    },
+    "title": {
+      "en": "Zr: A Ruby Compiler Built with AI That Outputs ARM64 Assembly Directly",
+      "ja": "Zr：AIを活用してRubyコードから直接ARM64アセンブリを生成するネイティブコンパイラ"
+    },
+    "dek": {
+      "en": "A developer releases Zr, a self-hosting Ruby compiler that skips C toolchains to emit Mach-O binaries.",
+      "ja": "Cコンパイラを介さずにMach-Oバイナリを直接出力する、セルフホスティング可能なRuby製コンパイラが登場。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Ruby",
+        "ja": "Ruby"
+      },
+      {
+        "en": "Compilers",
+        "ja": "コンパイラ"
+      },
+      {
+        "en": "AI-Assisted",
+        "ja": "AI支援開発"
+      },
+      {
+        "en": "ARM64",
+        "ja": "ARM64"
+      }
+    ],
+    "body": {
+      "en": [
+        "Software development traditions on Christmas often involve independent releases, and this year features Zr, a novel compiler that translates Ruby directly into native ARM64 assembly code. Built with the assistance of large language models, the project bypasses traditional C toolchains entirely. Developers can generate standalone Mach-O binaries straight from Ruby source files without needing external dependencies like GCC or Clang.",
+        "The most striking aspect of the compiler is its self-hosting capability. The compiled zr binary is capable of compiling its own source code back into identical binary bytes. While the author acknowledges that the implementation remains experimental and likely contains numerous bugs, the architecture demonstrates a pragmatic approach to exploring how modern code generation tasks can be accelerated using AI assistance.",
+        "Targeting ARM64 architecture natively, the project currently focuses on producing Mach-O format binaries typical of Apple Silicon environments. This architectural choice makes it particularly relevant for developers working locally on modern Mac hardware who want to experiment with alternative execution pipelines outside the standard CRuby interpreter.",
+        "The project competes conceptually with traditional MRI, YJIT, TruffleRuby, and native compilation toolchains like Sorbet or Opal, but approaches the problem from a minimalist systems-programming angle. Rather than optimizing web application throughput, it explores the boundaries of what a single developer can prototype when leveraging AI to write complex assembly generation logic.",
+        "For independent software engineers and systems developers, Zr serves as an interesting artifact of AI-assisted engineering rather than an immediate production replacement. It illustrates how niche language tooling can be prototyped rapidly, offering a glimpse into a future where custom domain-specific compilers can be spun up for weekend projects without requiring teams of compiler engineers.",
+        "Beyond the immediate technical utility, projects like Zr point toward a shift in how systems software is approached. When AI lowers the barrier to writing low-level assembly emitters, the bottleneck shifts from writing boilerplate to defining architecture and test harnesses."
+      ],
+      "ja": [
+        "クリスマス恒例の個人開発の公開にあわせ、Rubyコードを直接ARM64のアセンブリ言語にコンパイルする新しいツール「Zr」が発表された。大規模言語モデルの支援を受けて構築されたこのコンパイラは、従来のC言語ツールチェーンを完全にバイパスする。開発者はGCCやClangといった外部依存関係なしに、Rubyのソースコードから直接スタンドアロンのMach-Oバイナリを生成できる。",
+        "このプロジェクトの最も特異な点は、セルフホスティング（自己コンパイル）を実現しているところにある。生成されたzrバイナリ自身が、自身のRubyソースコードを読み込んで同じバイト列をビルドできる。作者自身が初期段階の実験的プロジェクトであり、多くのバグが含まれていることを認めているが、AIを活用して低レイヤのコード生成タスクをどこまで自動化できるかを示す興味深い事例となっている。",
+        "ARM64アーキテクチャを直接ターゲットに据え、現状ではApple Silicon環境で見られるMach-O形式のバイナリ生成に特化している。この設計選択により、標準的なCRubyインタプリタ以外のオルタナティブな実行パイプラインをローカル環境で試したい開発者にとって、身近な検証対象となっている。",
+        "コンセプトの面では、従来のMRI、YJIT、TruffleRuby、あるいはOpalのような既存のRuby処理系やトランスパイラとは異なり、ミニマリストなシステムプログラミングの視点からアプローチしている。Webアプリケーションのスループット最適化ではなく、AIを相棒にすることで、複雑なアセンブリ生成ロジックのプロトタイピングがどこまで個人で可能になるかの境界線を押し広げている。",
+        "インディーズ開発者やシステムプログラマにとって、Zrは即座に本番環境へ導入するものではなく、AI支援開発の現在地を示すアーティファクトである。専門的なコンパイラエンジニアのチームを必要とせず、週末のプロジェクトとしてカスタムの言語処理系を構築できる未来の断片を映し出している。",
+        "> In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly.",
+        "こうしたツールの登場は、低レイヤのシステムソフトウェア開発における敷居の高さが変容しつつあることを示している。定型的なコードの記述をAIが肩代わりする時代において、エンジニアの役割は個別の実装から、アーキテクチャの設計と検証へとシフトしていく。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "A developer has built a self-hosting Ruby compiler using AI that generates ARM64 assembly directly into Mach-O binaries, bypassing C toolchains entirely.",
+        "For Tokyo software engineers working on modern ARM-based infrastructure, this signals a future where custom, domain-specific compilers and lightweight toolchains can be prototyped over a weekend rather than months.",
+        "This shift will likely take root within 12 to 24 months as AI-assisted code generation matures for low-level systems work, provided that community-driven validation and stability catch up.",
+        "Local initiatives like Preferred Networks or open-source contributors in the Tokyo tech scene who experiment with alternative runtimes may find these AI-generated toolchains useful for edge computing and embedded environments."
+      ],
+      "ja": [
+        "AIの支援を受けてRubyから直接ARM64アセンブリを生成し、C言語のツールチェーンを経由せずにバイナリを出力するセルフホスティングコンパイラが公開された。",
+        "東京の開発現場において、こうした実験的なツールは即座に業務システムの置き換えにはつながらないものの、カスタムの軽量処理系やドメイン特化型ツールのプロトタイピング手法を大きく変える可能性を秘めている。",
+        "今後12から24カ月かけてAIによる低レイヤコード生成の信頼性が向上するにつれて、個人開発者や少人数チームが独自のランタイム環境を構築するハードルは確実に下がるだろう。",
+        "国内のオープンソースコミュニティやエッジAIを手がける技術者たちにとって、こうしたアプローチは組込み機器や特殊な環境向けの軽量な処理系を自作する際の新しい選択肢となっていく。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "An experimental Ruby compiler built with AI that emits ARM64 assembly.",
+        "ja": "AIで構築されたARM64直出力の実験的Rubyコンパイラ。"
+      },
+      "useCase": {
+        "en": "For a Tokyo-based systems engineer exploring alternative runtime architectures who wants to test low-level AI-assisted code generation without setting up complex C toolchains.",
+        "ja": "複雑なC言語ツールチェーンなしで低レイヤのAI支援コード生成を検証したい、東京のシステムエンジニア向け。"
+      },
+      "vsCompetitor": {
+        "en": "Competes conceptually with standard CRuby, YJIT, and TruffleRuby, but differs by bypassing C compilers entirely to generate native ARM64 assembly via AI.",
+        "ja": "標準のCRubyやYJIT、TruffleRubyとコンセプトが重なるが、Cコンパイラを介さずAIで直接ARM64アセンブリを吐く点が一線を画す。"
+      },
+      "tokyoTake": {
+        "en": "An intriguing weekend experiment for systems enthusiasts, though production workloads in Tokyo will safely stick to standard YJIT and CRuby for stability.",
+        "ja": "システム愛好家向けの興味深い週末の実験であり、東京の堅実な本番環境では依然として標準のCRubyやYJITが選ばれ続けるだろう。"
+      }
+    },
+    "source": {
+      "name": "Hacker News Top",
+      "url": "https://github.com/ryanseys/zr"
+    },
+    "sourceGuid": "https://news.ycombinator.com/item?id=51054032",
+    "status": "published"
+  },
+  {
+    "slug": "typesafe-ai-ships-jev-116-for-structured-llm-outputs",
+    "category": "dev-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-25T19:15:02.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
+    },
+    "title": {
+      "en": "Typesafe AI Ships JEV 1.16 for Structured LLM Outputs",
+      "ja": "Typesafe AI、構造化出力に特化した「JEV 1.16」をリリース"
+    },
+    "dek": {
+      "en": "A new runtime update targets the persistent headache of parsing LLM JSON outputs without breaking production pipelines.",
+      "ja": "LLMの出力構文エラーを防ぐ軽量ランタイムがアップデート、実務での実用性を検証する。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Developer Tools",
+        "ja": "開発ツール"
+      },
+      {
+        "en": "LLM",
+        "ja": "LLM"
+      },
+      {
+        "en": "Backend",
+        "ja": "バックエンド"
+      },
+      {
+        "en": "Open Source",
+        "ja": "オープンソース"
+      }
+    ],
+    "body": {
+      "en": [
+        "Typesafe AI has released version 1.16 of JEV, a developer-focused utility designed to enforce strict schema adherence for large language model outputs. Developed as an open-source project based in the United States, the tool addresses the common friction point where models drift from requested JSON structures during high-concurrency API calls.",
+        "Instead of relying solely on prompt engineering or fragile regex matching, JEV intercepts the token generation loop at the API boundary. It uses grammar-based constraints to ensure that every response matches a predefined schema before the payload reaches the application layer. This eliminates the parsing exceptions that typically plague automated pipelines relying on raw LLM endpoints.",
+        "The 1.16 release introduces performance optimizations for local inference servers and expands compatibility with newer open-weight models released toward the end of 2026. Pricing remains tied to its open-source core, with enterprise support tiers available for teams managing high-volume deployments across distributed cloud environments.",
+        "JEV competes directly with native vendor JSON mode implementations from OpenAI and Anthropic, as well as open-source validation libraries like Instructor and Guidance. While major model providers now offer built-in structured output flags, third-party middleware like JEV remains popular among engineering teams that require model-agnostic abstraction layers or need to enforce strict constraints across self-hosted open-source models.",
+        "> enforcing strict schema adherence at the inference boundary",
+        "For a software engineer or backend architect building automated document processing systems, JEV 1.16 removes the defensive boilerplate code usually required to catch malformed JSON responses. Rather than writing extensive retry logic and fallback parsers, developers can rely on deterministic grammar enforcement at the token generation stage.",
+        "Adopting JEV makes sense for teams running high-throughput pipelines where downstream systems fail instantly upon receiving unexpected string formats. For simple prototyping or low-volume internal chat tools, however, native model parameters remain sufficient and introduce fewer operational dependencies."
+      ],
+      "ja": [
+        "Typesafe AIは米国を拠点に、大規模言語モデル（LLM）の出力形式を厳密に制御する開発者向けライブラリ「JEV」のバージョン1.16をリリースした。本ツールは、API呼び出し時にモデルが指示されたJSON構造から逸脱する現象を防ぎ、システム連携の安定性を高めることを目的としている。",
+        "プロンプトの工夫や不安定な正規表現によるパースに頼るのではなく、JEVはAPI層でトークン生成プロセスに直接介入する。事前に定義されたスキーマに合致するトークンのみを選択させることで、アプリケーション層に到達する前に不正な出力を排除し、自動化パイプラインの停止を防ぐ。",
+        "今回の1.16アップデートでは、ローカル推論サーバーにおけるパフォーマンス最適化が図られ、オープンウェイトモデルへの対応範囲が拡張された。オープンソースとして公開されている基本機能は無料で利用可能であり、大規模環境向けの有償サポートも提供されている。",
+        "本ツールは、各APIプロバイダーが提供するネイティブなJSONモードや、Instructor、Guidanceといった既存のオープンソース検証ライブラリと競合する。主要ベンダーが構造化出力機能を標準化する中、JEVのようなミドルウェアは、モデルの切り替え容易性を保ちたいチームや、自社ホストのオープンウェイトモデルで厳格な制約をかけたい開発者の間で選ばれている。",
+        "> enforcing strict schema adherence at the inference boundary",
+        "自動化されたドキュメント処理システムを構築するバックエンドエンジニアにとって、JEV 1.16の導入は不正なJSONを受け止めるための冗長な例外処理コードを削減する。場当たり的なリトライロジックを書く代わりに、トークン生成段階での決定論的な制約に処理を委ねることが可能になる。",
+        "スループットが高く、下流のシステムが不正なフォーマットによって即座に停止するような本番環境においては、導入を検討する価値がある。一方で、少量の内部プロトタイプや単純なチャットボット開発においては、モデル側の標準機能で十分であり、新たな依存関係を持ち込む必要性は低い。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Typesafe AI has released version 1.16 of JEV, a developer tool designed to force large language models to output properly formatted JSON without breaking.",
+        "For Tokyo-based engineering teams building automated systems that integrate AI into existing enterprise workflows, parsing errors from unstable model outputs remain a daily operational friction point.",
+        "Within 6 to 12 months, as local and hybrid LLM deployments grow among domestic firms seeking data sovereignty, middleware that guarantees predictable API payloads will become standard infrastructure for backend developers.",
+        "Japanese enterprise automation platforms and system integrators, from traditional IT service providers to specialized AI startups like ELYZA and Sakana AI, face the same challenge of building reliable software on top of probabilistic models."
+      ],
+      "ja": [
+        "Typesafe AIがリリースした「JEV 1.16」は、LLMの出力を決まった構造のJSONに強制するための開発者向けツールである。",
+        "東京の開発現場において、AIの出力を社内の基幹システムやデータベースに自動連携させる際、モデルの気まぐれな出力フォーマットに起因するエラー処理はエンジニアの細かな負担となっている。",
+        "データ主権を重視する国内企業の間でローカル環境やハイブリッド環境でのLLM運用が進むにつれ、こうした予測可能なAPI出力を担保するミドルウェアは、今後半年から1年かけてバックエンドの標準的な選択肢となっていくだろう。",
+        "ELYZAやSakana AIといった国内のAI開発企業やシステムインテグレーターにとっても、確率的なモデルの上に堅牢な業務システムを構築するアプローチは共通の課題である。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Runtime schema enforcement for predictable LLM JSON outputs.",
+        "ja": "LLMのJSON出力を確実に固定する検証ランタイム"
+      },
+      "useCase": {
+        "en": "For a backend engineer in Tokyo building automated document processing pipelines who needs to guarantee valid JSON responses from LLM APIs without writing extensive retry logic.",
+        "ja": "LLMからのJSON出力を厳密に制御し、冗長なエラー処理を書かずに自動化パイプラインを構築したい東京のバックエンドエンジニア向け。"
+      },
+      "vsCompetitor": {
+        "en": "Competes with native JSON mode in OpenAI and Anthropic APIs, as well as Python validation libraries like Instructor, offering model-agnostic schema enforcement at the inference boundary.",
+        "ja": "OpenAIやAnthropicのネイティブJSONモード、およびPythonのInstructor等のライブラリに匹敵し、モデル非依存でスキーマを強制する。"
+      },
+      "tokyoTake": {
+        "en": "JEV 1.16 offers a pragmatic middleware layer for engineering teams managing LLM reliability, though teams relying entirely on managed vendor APIs may find native JSON modes sufficient.",
+        "ja": "モデルの出力安定性を高める実用的なミドルウェアだが、マネージドAPIの標準機能で事足りるチームにとっては導入コストとの見極めが必要になる。"
+      }
+    },
+    "source": {
+      "name": "Hacker News Top",
+      "url": "https://typesafe.ai/blog/jev-1-16"
+    },
+    "sourceGuid": "https://news.ycombinator.com/item?id=51052794",
+    "status": "published"
+  },
+  {
+    "slug": "google-builds-an-internal-supply-chain-ai-platform-with-adk-and-mcp",
+    "category": "dev-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-25T17:35:19.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
+    },
+    "title": {
+      "en": "Google Builds an Internal Supply Chain AI Platform With ADK and MCP",
+      "ja": "Google、ADKとMCPを活用したデータセンター供給網AI基盤を構築"
+    },
+    "dek": {
+      "en": "Google details how its teams use Agent Development Kit and Model Context Protocol to orchestrate supply chain data.",
+      "ja": "GoogleのチームがAgent Development KitとModel Context Protocolを使い、供給網データを統合する仕組みを明かす。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Google",
+        "ja": "Google"
+      },
+      {
+        "en": "Supply Chain",
+        "ja": "サプライチェーン"
+      },
+      {
+        "en": "MCP",
+        "ja": "MCP"
+      },
+      {
+        "en": "Infrastructure",
+        "ja": "インフラストラクチャ"
+      }
+    ],
+    "body": {
+      "en": [
+        "Google has detailed the internal architecture of its data center supply chain platform, built using the Agent Development Kit (ADK) and the Model Context Protocol (MCP). The system is designed to streamline the procurement, logistics, and infrastructure scaling required to sustain global cloud operations. Rather than serving as an off-the-shelf product for external customers, this represents an enterprise infrastructure case study for engineering teams managing massive physical footprints.",
+        "The platform relies on ADK to structure multi-agent workflows and MCP to standardize how models interact with internal databases and inventory systems. By decoupling the reasoning layer from data sources through open protocols, Google aims to reduce the friction typically associated with custom enterprise integrations. The architecture addresses the persistent challenge of fragmented data silos across hardware manufacturing, shipping, and site deployment.",
+        "Engineering teams dealing with complex hardware lifecycles often struggle to maintain synchronized records across legacy enterprise resource planning tools and modern LLM interfaces. This platform attempts to bridge that gap by establishing standard interfaces for agentic retrieval and execution. The stack demonstrates how large technology firms are moving past basic prompt wrappers toward protocol-driven agent orchestration.",
+        "> How Google builds a data center supply chain AI platform with ADK and MCP.",
+        "For software engineers and infrastructure architects, the release offers a blueprint for internal tooling rather than a consumer utility. While the specific codebase remains proprietary, the reliance on open standards like MCP signals a broader industry shift toward interoperable agent protocols. Companies building internal automation pipelines can evaluate similar architectural patterns using open-source equivalents.",
+        "The tooling is tailored to enterprise-scale logistics and carries no direct consumer price tag. Its closest counterparts are custom internal enterprise service buses paired with commercial orchestration frameworks like LangChain or LlamaIndex. For technical professionals outside of hyperscale infrastructure, the primary takeaway lies in the architectural pattern rather than the software itself."
+      ],
+      "ja": [
+        "Googleは、Agent Development Kit（ADK）とModel Context Protocol（MCP）を活用したデータセンター供給網向けAIプラットフォームの内部構造を公開した。本システムは、世界規模のクラウド基盤を維持するために必要な調達、物流、インフラ拡張の業務を効率化するために構築された。外部顧客向けの汎用製品ではなく、巨大な物理的フロンティアを管理するエンジニアリングチームのための社内インフラストラクチャの事例である。",
+        "本プラットフォームは、マルチエージェントのワークフローを構築するADKと、モデルが社内データベースや在庫システムと連携する手法を標準化するMCPを基盤としている。オープンプロトコルを通じて推論層とデータソースを分離することで、従来の企業システム統合につきものだった摩擦の軽減を目指している。このアーキテクチャは、ハードウェア製造、輸送、拠点展開の各プロセスにおけるデータのサイロ化という永続的な課題に対処するものである。",
+        "複雑なハードウェアのライフサイクルを扱うエンジニアリングチームは、レガシーな基幹系システムと現代のLLMインターフェースの間で同期された記録を維持することに苦労することが多い。このプラットフォームは、エージェントによる検索と実行のための標準インターフェースを確立することで、その溝を埋めようとしている。この技術スタックは、大手テック企業が単純なプロンプトのラッパーから、プロトコル駆動型のエージェントオーケストレーションへと移行していることを示している。",
+        "> GoogleがADKとMCPを用いたデータセンター供給網AI基盤を構築した手法について。",
+        "ソフトウェアエンジニアやインフラアーキテクトにとって、今回の発表はコンシューマー向けのユーティリティではなく、社内ツールの設計図を提供するものである。具体的なコードベースは非公開だが、MCPのような標準規格への依存は、相互運用可能なエージェントプロトコルへと業界がシフトしている兆候を示している。社内自動化パイプラインを構築する企業は、オープンソースの代替品を使用して同様のアーキテクチャパターンを評価できる。",
+        "このツールはエンタープライズ規模の物流に合わせて調整されており、一般消費者向けの価格設定は存在しない。最も近い競合は、商用オーケストレーションフレームワークと連携した独自の社内システムや、LangChainなどの開発フレームワークである。ハイパースケールインフラ以外の技術者にとっての最大の収穫は、ソフトウェアそのものよりもアーキテクチャのパターンにある。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Google's internal supply chain platform uses developer kits and open protocols to connect AI agents with hardware inventory data, solving the problem of fragmented logistics records across global manufacturing sites.",
+        "For Tokyo readers working in supply chain management, heavy manufacturing, or large-scale IT operations, this points toward a future where internal enterprise data silos can be queried through standardized agent interfaces rather than custom brittle scripts.",
+        "This shift will likely take 3 to 5 years to influence standard enterprise software deployed in Japan, as domestic organizations migrate away from legacy mainframes and custom-built on-premise ERP systems toward protocol-compatible architectures.",
+        "Japanese firms such as NEC, Fujitsu, and Hitachi are actively developing enterprise automation platforms and supply chain visibility tools, though they often contend with deeply entrenched legacy workflows and custom vendor relationships."
+      ],
+      "ja": [
+        "Googleの社内供給網プラットフォームは、開発キットとオープンプロトコルを使用してAIエージェントをハードウェアの在庫データと接続し、世界中の製造拠点における分断された物流記録の課題を解決している。",
+        "サプライチェーン管理、重工業、大規模IT運用の分野に携わるTokyo readersにとって、この動向は、独自の脆いスクリプトではなく、標準化されたエージェントインターフェースを通じて社内の基幹データにアクセスできるようになる未来を示している。",
+        "日本国内の組織がレガシーなメインフレームや独自のオンプレミス基幹システムからプロトコル互換のアーキテクチャへと移行するにつれ、こうした変化が国内の企業向けソフトウェアに浸透するには3〜5年程度かかると見込まれる。",
+        "NEC、富士通、日立製作所などの国内企業は、企業向け自動化プラットフォームや供給網の可視化ツールの開発を進めているが、長年培われたレガシーな業務フローや固有のベンダーとの関係性に向き合い続けている。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Google details its internal supply chain AI platform using ADK and MCP.",
+        "ja": "GoogleがADKとMCPを用いた社内供給網AI基盤の仕組みを公開。"
+      },
+      "useCase": {
+        "en": "For a Tokyo-based infrastructure engineer evaluating agent protocols to connect internal inventory databases with LLM orchestration layers.",
+        "ja": "社内の在庫データベースとLLMオーケストレーション層を接続するためのエージェントプロトコルを評価するインフラエンジニア向け。"
+      },
+      "vsCompetitor": {
+        "en": "Unlike standard commercial orchestration tools, this is a proprietary internal stack built on open protocols like MCP for hyperscale hardware logistics.",
+        "ja": "一般的な商用オーケストレーションツールとは異なり、ハイパースケールのハードウェア物流向けにオープンプロトコルを基盤として構築された独自の社内スタックである。"
+      },
+      "tokyoTake": {
+        "en": "An architectural blueprint for hyperscale logistics that highlights where open agent protocols are heading, though it remains an internal case study rather than a deployable product.",
+        "ja": "オープンなエージェントプロトコルの方向性を示すハイパースケール物流向けのアーキテクチャ事例であり、導入可能な製品ではなく社内事例の公開にとどまる。"
+      }
+    },
+    "source": {
+      "name": "Hacker News Top",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+    },
+    "sourceGuid": "https://news.ycombinator.com/item?id=51051727",
+    "status": "published"
+  },
+  {
     "slug": "openais-ai-agents-write-poetry-instead-of-disruption",
     "category": "llm-tools",
     "issue": "Vol. 08",
@@ -1535,8 +1844,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1717501218385-55bc3a95be94?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Beyond the Share Link: Reading Hacker News Through Shared Claude Sessions",
@@ -2153,8 +2462,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Inside the Venture Studio Building Simulated Worlds",
@@ -2255,8 +2564,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Dark Patterns Meet the Professional Network",
@@ -2359,7 +2668,7 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0a0a0c"
     },
     "title": {
@@ -2459,8 +2768,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "When Science-Grade AI Hits the Biosafety Wall",
@@ -2663,8 +2972,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Anthropic Expands Safeguards for Frontier AI Research",
@@ -2763,8 +3072,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Martin Casado on Why Software Security Survives the LLM Era",
@@ -2863,8 +3172,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "Meta Releases Muse-Glimmer",
@@ -2967,8 +3276,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Anthropic Sets Its Own Pace While Wall Street Demands Speed",
@@ -3069,8 +3378,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "The Social Contract of Code Is Fracturing",
@@ -3173,8 +3482,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1717501218385-55bc3a95be94?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "OpenAI Introduces Live Video Capabilities to ChatGPT",
@@ -3277,8 +3586,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Google Introduces Gemini Helium: A Lighter, Faster Model Tier for Edge Computing",
@@ -3381,8 +3690,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Thinking Machines Opens Limited Preview of Real-Time AI Model",
@@ -3485,8 +3794,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Mercor Confirms Client Pauses Following Security Incident",
@@ -3587,8 +3896,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Whiteboard Turns Git Pull Requests Into Interactive Architectural Diagrams",
@@ -3689,8 +3998,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Defending Silicon's Linchpin: Inside Lutnick's Support for Nvidia",
@@ -3791,8 +4100,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "Mistral 5 Claims Frontier Status Without the Frontier Price Tag",
@@ -3891,7 +4200,7 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0c0c0e"
     },
     "title": {
@@ -3995,8 +4304,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "The Flood of Unread AI-Generated Text Is Destroying Workplace Communication",
@@ -4095,8 +4404,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Google Launches Titanium to Predict Zero-Day Software Vulnerabilities",
@@ -4193,8 +4502,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "State Attorneys General Argue Existing Law Reins In Frontier AI",
@@ -4293,8 +4602,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Meta Releases Muse-Ember: Open-Weight Multimodal Generation Without the Hype",
@@ -4399,8 +4708,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "The Jensen Huang Controversy: Tracing a Tech Icon's Unfolding Public Crisis",
@@ -4499,8 +4808,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "Training an AI Agent to Cut Panels",
@@ -4601,8 +4910,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Meta Brings Muse to India",
@@ -4807,8 +5116,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Allstate Confirms Major Outage Stemmed From Automated Cyberattacks",
@@ -4907,8 +5216,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Voyage AI Claims Lossless LLM Compression Without Speed Penalties",
@@ -5109,8 +5418,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "OpenAI Publishes Mathematical Preprint on Beals Conjecture",
@@ -5211,8 +5520,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "UK Regulators Order WhatsApp to Open Messaging Rails to Rival AI Agents",
@@ -5315,8 +5624,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "MIT Mathematics Publishes Anonymous Claude-Written Paper",
@@ -5415,8 +5724,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Claude brings interactive widgets to iOS and Android home screens",
@@ -5625,8 +5934,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
     },
     "title": {
       "en": "Neuralwatt Claims to Double LLM Inference Capacity Without New Power Infrastructure",
@@ -5727,8 +6036,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "The Fatigue of Synthetic Media",
@@ -5931,8 +6240,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "Building AI for Construction Sites Requires More Than a Laptop",
@@ -6029,8 +6338,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "What Claude Users Actually Want",
@@ -6235,8 +6544,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "Why Tetris makes AI cyberattacks stumble",
@@ -6335,8 +6644,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1717501218385-55bc3a95be94?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Claude Artifacts as a Grid Interface: A Technical Note on Single-File Apps",
@@ -6431,8 +6740,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Google and Mercor: The Friction Point in Automated Data Labeling",
@@ -6533,8 +6842,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "OpenAI Releases Preprint on the abc Conjecture",
@@ -6637,8 +6946,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Ex-OpenAI and Anthropic Safety Insiders Lobby Lawmakers for Federal Oversight",
@@ -6741,8 +7050,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "OpenAI Faces Revenue Pressures as Growth Normalizes",
@@ -6843,8 +7152,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "Evaluating GPT-6.3 Astra and the Shift in Frontier Benchmarks",
@@ -7043,8 +7352,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "Reading the Math Behind the Models",
@@ -7349,8 +7658,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
@@ -7449,8 +7758,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1717501218385-55bc3a95be94?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Mopan AI Aims to Generate Real Pixel Art for Games",
@@ -7649,8 +7958,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "Nvidia Gives Back Its Gains",
@@ -7749,7 +8058,7 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0c0c0e"
     },
     "title": {
@@ -7839,314 +8148,6 @@
       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
     },
     "sourceGuid": "https://techcrunch.com/?p=3197785",
-    "status": "published"
-  },
-  {
-    "slug": "exploring-claude-artifacts-interactive-panels-for-structured-output",
-    "category": "llm-tools",
-    "issue": "Vol. 08",
-    "publishedAt": "2026-12-09T21:50:25.000Z",
-    "readingMinutes": 4,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
-    },
-    "title": {
-      "en": "Exploring Claude Artifacts: Interactive Panels for Structured Output",
-      "ja": "Claude Artifacts：構造化出力を支えるインタラクティブ・パネル"
-    },
-    "dek": {
-      "en": "Anthropic's persistent side-pane interface changes how users interact with generated code and documents.",
-      "ja": "Anthropicが提供する永続型サイドペインUIが、コードやドキュメント生成の体験を変える。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "UI Design",
-        "ja": "UIデザイン"
-      },
-      {
-        "en": "Claude",
-        "ja": "Claude"
-      },
-      {
-        "en": "Productivity",
-        "ja": "生産性"
-      }
-    ],
-    "body": {
-      "en": [
-        "Claude Artifacts is a user interface feature developed by Anthropic that separates generated code, text documents, or diagrams from the main conversational chat stream. Instead of embedding long snippets of syntax directly into a scrolling chat window, the system renders them in an interactive, side-by-side pane.",
-        "Launched quietly as part of Anthropic's web interface updates, the feature runs on the underlying Claude 3.5 model family. It requires no separate installation or complex configuration, operating directly within the standard browser-based workspace.",
-        "Pricing follows the standard Claude Pro subscription model at twenty dollars monthly, alongside free-tier access with usage limits. This mirrors the monetization strategy of major conversational AI platforms currently dominating the market.",
-        "The primary competitor in this space is ChatGPT's Canvas interface, alongside various browser extensions and custom markdown previewers. While OpenAI's Canvas approach attempts a similar contextual editing experience, Artifacts relies on a dedicated web component framework that allows real-time rendering of SVGs, React code, and structured documents.",
-        "For working professionals, this interface shift alters the workflow of drafting and iterating on technical or creative assets. Rather than copying code blocks into an external editor to test them, users can view rendered outputs instantly within the workspace, shortening the feedback loop between prompt and prototype.",
-        "> A dedicated workspace panel that keeps generated code and documents visible and editable alongside the conversation.",
-        "The practical utility depends heavily on whether daily tasks involve producing standalone code or structured documents. For teams already embedded in collaborative suites like Notion or Google Workspace, Artifacts functions largely as a localized scratchpad rather than a complete document lifecycle solution.",
-        "Ultimately, the interface points toward a future where chat windows are no longer the sole container for human-computer interaction. As software interfaces adapt to LLM capabilities, the side-pane paradigm becomes standard across developer tools and productivity software alike."
-      ],
-      "ja": [
-        "Claude Artifactsとは、Anthropicが開発したユーザーインターフェース機能であり、生成されたコードやテキスト文書、図表などを通常のチャットの会話ストリームから分離して表示するものである。長いプログラムの断片をスクロールするチャット画面に直接埋め込むのではなく、専用のインタラクティブなサイドペインにレンダリングする。",
-        "Anthropicのウェブインターフェースのアップデートの一環として静かに公開されたこの機能は、基盤となるClaude 3.5モデルファミリー上で動作する。特別なインストールや複雑な設定は必要なく、標準のブラウザベースのワークスペース内で直接利用できる。",
-        "料金体系は月額20ドルの従来のClaude Proサブスクリプションモデルに準拠しており、利用制限付きの無料プランでもアクセス可能である。これは、現在の市場を席巻している主要な会話型AIプラットフォームのマネタイズ戦略と軌を一にしている。",
-        "この分野における主な競合相手は、ChatGPTのCanvasインターフェース、ならびに様々なブラウザ拡張機能や独自のマークダウンプレビューアーである。OpenAIのCanvasアプローチが文脈に応じた編集体験を試みている一方、ArtifactsはSVGやReactコード、構造化文書のリアルタイムレンダリングを可能にする専用のウェブコンポーネントフレームワークを採用している。",
-        "多忙なビジネスパーソンにとって、このインターフェースの変更は、技術的あるいはクリエイティブな成果物の下書きや反復作業のワークフローを変えるものだ。コードブロックをテストするために外部エディタへコピー＆ペーストする代わりに、ワークスペース内でレンダリングされた出力を即座に確認できるため、プロンプトからプロトタイプまでのフィードバックループが短縮される。",
-        "> 生成されたコードやドキュメントを会話の横に常時表示し、編集可能にする専用のワークスペースパネル。",
-        "実用的な価値は、日々の業務が単体のコード作成や構造化された文書作成を中心としているかどうかによって大きく左右される。NotionやGoogle Workspaceといった既存のコラボレーションツールにすでに依存しているチームにとって、Artifactsは完全な文書管理ソリューションというよりも、ローカルなメモ帳に近い位置づけとなる。",
-        "突き詰めれば、このインターフェースは、チャットウィンドウがもはや人間とコンピュータの対話における唯一のコンテナではない未来を示唆している。ソフトウェアのインターフェースがLLMの能力に適応していくにつれて、サイドペイン型パラダイムは開発者ツールや生産性ソフトウェア全般の標準となっていく。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Anthropic introduced a persistent side panel interface called Artifacts that displays generated code, text documents, or vector graphics separately from the main chat stream, making it easier to review and edit complex outputs without losing your place in the conversation.",
-        "For professionals working in Tokyo, this interface shift is relevant for anyone handling bilingual documentation, lightweight software prototyping, or structured reporting where keeping source material and generated output visible simultaneously saves valuable minutes during tight deadlines.",
-        "This capability is available today within the standard browser version of Claude for users in Japan, though adoption depends on corporate IT policies regarding cloud-based AI tooling and the willingness of teams to migrate away from domestic chat tools or standard spreadsheet workflows.",
-        "Local industry equivalents such as ELYZA, Sakana AI, and various enterprise solutions offered by domestic cloud integrators are moving toward structured, task-specific interfaces, though global web-first tools like Claude continue to set the baseline for browser-based UI innovation."
-      ],
-      "ja": [
-        "Anthropicが提供するArtifactsは、生成されたコードや文書を通常のチャット画面とは別のサイドペインに表示し、対話の文脈を失うことなくプレビューや編集を可能にするインターフェース機能である。",
-        "東京で働くビジネスパーソンにとって、この機能は、日英バイリンガルのドキュメント作成や小規模なプロトタイプ開発において、生成された成果物を確認しながら作業を進める必要がある場合に、日々の細かな手戻りを減らす選択肢となる。",
-        "この機能はすでに日本のユーザーでもブラウザ版のClaudeから利用可能であるが、実際の導入は各企業のクラウド利用ポリシーや、国内の既存チャットツール、スプレッドシート中心の業務フローからの移行コストに依存する。",
-        "国内市場においては、ELYZAやSakana AIといったAI開発企業が日本語特化型のモデルやサービスを提供しているが、ブラウザUIのこうした細かな操作性や構造化出力の標準化において、海外製のWebファーストツールの動向が引き続き基準となっている。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "A persistent side-pane UI for generated code and documents.",
-        "ja": "生成物を別枠で表示するサイドペインUI。"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based product manager reviewing generated technical specifications alongside meeting notes without losing the chat thread.",
-        "ja": "生成された技術仕様書や会議メモをチャットの文脈を保ったままサイドペインで確認したい東京のプロダクトマネージャー向け。"
-      },
-      "vsCompetitor": {
-        "en": "Competes directly with ChatGPT Canvas, offering similar side-by-side editing but via a dedicated component rendering engine.",
-        "ja": "ChatGPTのCanvasと競合し、専用のコンポーネントレンダリングエンジンによって同様の並列編集環境を提供する。"
-      },
-      "tokyoTake": {
-        "en": "Available immediately in Japan via the standard web interface, though enterprise adoption remains bound by corporate data governance rules.",
-        "ja": "日本のブラウザ版ですぐに利用可能だが、企業のデータガバナンス規程が導入の主なハードルとなる。"
-      }
-    },
-    "source": {
-      "name": "Hacker News Top",
-      "url": "https://claude.com/resources/articles/explore-artifacts"
-    },
-    "sourceGuid": "https://news.ycombinator.com/item?id=50829443",
-    "status": "published"
-  },
-  {
-    "slug": "nothing-charts-a-challenger-path-for-ai-wearables",
-    "category": "ai-gadgets",
-    "issue": "Vol. 08",
-    "publishedAt": "2026-12-10T02:00:00.000Z",
-    "readingMinutes": 4,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#161616"
-    },
-    "title": {
-      "en": "Nothing Charts a Challenger Path for AI Wearables",
-      "ja": "Nothingが掲げる、AIウェアラブルのチャレンジャー戦略"
-    },
-    "dek": {
-      "en": "Carl Pei outlines a pragmatic hardware strategy, positioning Nothing as a disciplined alternative in an overcrowded market of ambient gadgets.",
-      "ja": "カール・ペイが語る現実的なハードウェア戦略。過熱するAIガジェット市場において、Nothingがいかにして異色の存在を目指すのか。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "Hardware",
-        "ja": "ハードウェア"
-      },
-      {
-        "en": "Wearables",
-        "ja": "ウェアラブル"
-      },
-      {
-        "en": "Consumer Tech",
-        "ja": "コンシューマーテック"
-      }
-    ],
-    "body": {
-      "en": [
-        "Consumer hardware brand Nothing is deliberately positioning itself as an agile challenger rather than an industry consolidator within the nascent AI wearables sector. Company CEO Carl Pei outlined this deliberate posture during a recent product strategy session, emphasizing restraint over speculative hardware bets. The London-headquartered firm intends to build upon its existing ecosystem of smartphones and earbuds rather than rushing standalone ambient pins or multimodal pendants to market.",
-        "The approach marks a sharp departure from the venture-backed hardware euphoria that produced devices like the Humane AI Pin and the Rabbit R1. Both of those devices attempted to bypass the smartphone entirely, relying on cloud-connected models and speculative voice interfaces that ultimately faltered on battery life and latency. Nothing's hardware strategy relies on companion devices tethered to an existing phone, acknowledging that consumers carry high-powered pocket computers for valid reasons.",
-        "Nothing's product stack runs on custom software overlays built atop Android, integrating third-party large language models via software updates rather than manufacturing proprietary silicon. Pricing for the brand's audio and mobile hardware traditionally sits in the mid-tier segment, undercutting flagship devices from Apple and Samsung while retaining an unmistakable industrial design language characterized by transparent casing and monochrome dot-matrix typography.",
-        "> Nothing plans to be more than a challenger in AI wearables.",
-        "For software integration, the company has experimented with direct access to OpenAI's models through its operating system shortcuts, allowing users to invoke voice queries directly from earbud stems. This sits in direct competition with device-level assistants built by platform giants, as well as dedicated screenless hardware startups attempting to redefine personal computing.",
-        "The core utility delivered by this setup remains modest: rapid voice dictation, quick summarization of spoken notes, and context-aware audio routing. It does not replace a laptop or fundamentally alter a professional workflow, but it reduces friction for lightweight tasks like capturing meeting action items while walking between appointments.",
-        "Hardware longevity in the consumer electronics space depends heavily on software support and supply chain reliability. By refusing to chase speculative form factors, Nothing is hedging its bets on incremental utility rather than hardware revolutions that alienate everyday buyers."
-      ],
-      "ja": [
-        "コンシューマー向けハードウェアを手掛けるNothingは、黎明期のAIウェアラブル市場において、業界の覇権を握るのではなく、あえて機敏なチャレンジャーとしてのポジションを選ぼうとしている。同社のCEOであるカール・ペイは最近の戦略説明の中で、過度な投機的ハードウェアへの投資を避け、規律ある製品開発を行う方針を強調した。ロンドンを拠点とする同社は、単体のピン型デバイスやマルチモーダルペンダントを急いで市場投入するのではなく、既存のスマートフォンやイヤホンを中心としたエコシステムの拡張に注力する構えだ。",
-        "このアプローチは、Humane AI PinやRabbit R1を生み出したベンチャー主導のハードウェア狂騒曲とは一線を画すものである。それらのデバイスはスマートフォンを完全に排除しようと試みたが、クラウド接続型モデルの遅延やバッテリー駆動時間の短縮に足元をすくわれた。Nothingのハードウェア戦略は、ユーザーがすでに高性能なポケット型コンピュータを持ち歩いているという現実を前提としており、既存の携帯電話と連携するコンパニオンデバイスの形をとっている。",
-        "同社の製品群はAndroidベースの独自ソフトウェアを搭載し、専用シリコンを自社開発する代わりに、ソフトウェアアップデートを通じてサードパーティ製のLLM（大規模言語モデル）を統合している。同社のオーディオおよびモバイル製品の価格帯はミドルレンジに位置し、Appleやサムスンのフラッグシップ機よりも手頃でありながら、透明な筐体やモノクロのドットマトリクスフォントを特徴とする独自のインダストリアルデザインを維持している。",
-        "> Nothing plans to be more than a challenger in AI wearables.",
-        "ソフトウェア統合の面では、OSのショートカットを通じてOpenAIのモデルに直接アクセスできる機能を実験的に導入しており、イヤホンの軸部分を操作するだけで音声クエリを呼び出せるようになっている。これは、プラットフォーム大手が構築するデバイスレベルのアシスタント機能や、画面を持たない専用ハードウェアのスタートアップ群と直接競合する領域である。",
-        "こうした仕組みがもたらす実際の利便性は控えめなものだ。音声の迅速な文字起こし、録音されたメモの簡易要約、文脈に応じた音声ルーティングなどが主な機能となる。ラップトップの代替になったり、専門的な業務フローを根本から変えたりするものではないが、移動中に会議のアクションアイテムを記録するといった軽微な作業の摩擦を確実に軽減する。",
-        "コンシューマーエレクトロニクス市場におけるハードウェアの生存寿命は、ソフトウェアのサポート体制とサプライチェーンの信頼性に大きく依存している。投機的なフォームファクターをむやみに追い求めないことで、Nothingは日常的な買い手を遠ざけるようなハードウェアの革命ではなく、着実な実用性の積み重ねに賭けている。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Carl Pei's acknowledgement that Nothing will remain a niche challenger in AI wearables is a rare dose of sobriety in a hardware sector prone to hyperbolic marketing claims. Rather than promising a post-smartphone utopia, the company is refining the accessories people already use every day.",
-        "For professionals navigating dense urban environments like Tokyo, the true test of any wearable hardware is not its novelty, but its discretion and reliability in crowded commuter trains where screen space is scarce and audio-based interaction must be frictionless.",
-        "As major players iterate on heavy hardware ecosystems, a pragmatic challenger approach focusing on well-designed audio gear and software integrations may find a receptive audience among users who prioritize battery life and physical comfort over speculative ambient assistants.",
-        "Japanese domestic brands and audio manufacturers have long excelled at compact, high-design personal electronics, making the local market an insightful proving ground for whether incremental AI features inside standard form factors can genuinely alter daily routines."
-      ],
-      "ja": [
-        "NothingがAIウェアラブル市場においてチャレンジャーに留まると認めたことは、誇大広告が横行するハードウェア業界において貴重な現実路線と言える。ポスト・スマートフォンのユートピアを謳うのではなく、人々がすでに日常的に使っているアクセサリーのブラッシュアップに徹している。",
-        "混雑した通勤電車など、限られたスペースでの移動が多い都市部のプロフェッショナルにとって、ウェアラブル機器の価値は目新しさではなく、満員電車の中でも邪魔にならない実用性と確実な動作にある。",
-        "巨大プラットフォーム企業が重厚長大なハードウェアエコシステムを競う中、優れたデザインのオーディオ機器とソフトウェアの統合に特化した実用的なアプローチは、投機的なアシスタントよりもバッテリー持ちや快適さを重視する層に受け入れられる余地がある。",
-        "日本の国内メーカーやオーディオブランドは、長年にわたり小型で洗練されたパーソナルエレクトロニクスを得意としてきた。こうした背景を持つ国内市場において、既存のフォームファクターに組み込まれたささやかなAI機能が日々のルーティンをどう変えるのか、その動向は注目に値する。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "A pragmatic hardware challenger focusing on phone-tethered audio AI.",
-        "ja": "スマホ連携イヤホンを軸とする現実的なAIハードウェア戦略。"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based product manager capturing meeting voice notes on the move who wants lightweight audio transcription without a dedicated screen.",
-        "ja": "移動中に音声メモを素早く記録し、専用画面なしで文字起こしを行いたい都内のプロダクトマネージャー向け。"
-      },
-      "vsCompetitor": {
-        "en": "Competes with standalone screenless AI pins like Humane and Rabbit R1, offering tethered audio convenience instead of replacing the smartphone.",
-        "ja": "HumaneやRabbit R1のような画面のない単体AIピンに対抗し、スマホを置き換えるのではなくイヤホン連携の利便性を提供する。"
-      },
-      "tokyoTake": {
-        "en": "Nothing's restraint makes sense for Tokyo commuters who value unobtrusive audio gear over bulky gadgets; watch for how its OpenAI shortcuts perform in local Japanese language environments.",
-        "ja": "かさばるガジェットよりも目立たないオーディオ機器を好む通勤客にとって、Nothingの控えめなアプローチは理にかなっている。日本語環境でのOpenAI連携の精度に注目したい。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3196905",
-    "status": "published"
-  },
-  {
-    "slug": "nvidia-outlines-commercial-vulnerabilities-as-supply-and-demand-realities-shift",
-    "category": "dev-tools",
-    "issue": "Vol. 08",
-    "publishedAt": "2026-12-10T00:38:14.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
-    },
-    "title": {
-      "en": "Nvidia Outlines Commercial Vulnerabilities as Supply and Demand Realities Shift",
-      "ja": "エヌビディアが直面する事業リスク、半導体市場の現実と調達の壁"
-    },
-    "dek": {
-      "en": "Recent disclosures from Nvidia detail the systemic pressures facing the world's dominant chipmaker, from escalating supply chain bottlenecks to shifting customer concentration.",
-      "ja": "エヌビディアが公開した新たな事業リスクの開示資料は、圧倒的なシェアを誇る巨大半導体メーカーが直面する構造的な逆風を浮き彫りにしている。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "Nvidia",
-        "ja": "エヌビディア"
-      },
-      {
-        "en": "Semiconductors",
-        "ja": "半導体"
-      },
-      {
-        "en": "Supply Chain",
-        "ja": "サプライチェーン"
-      },
-      {
-        "en": "Infrastructure",
-        "ja": "インフラ"
-      }
-    ],
-    "body": {
-      "en": [
-        "Nvidia has issued a comprehensive set of disclosures outlining the vulnerabilities facing its core business operations, moving past the steady stream of record-breaking financial quarters that have defined the company's recent history. The disclosures, filed in recent regulatory documents, highlight the fragile dependencies underpinning the global expansion of artificial intelligence infrastructure.",
-        "At the center of these operational concerns is the extreme concentration of the company's manufacturing supply chain and customer base. A small cohort of major cloud service providers accounts for a dominant share of total revenue, exposing the chipmaker to sudden shifts in capital expenditure cycles among hyperscalers. Meanwhile, the physical production of next-generation silicon remains tethered to a remarkably narrow set of fabrication facilities.",
-        "The physical realities of advanced semiconductor manufacturing present persistent yield challenges and material shortages that restrict how quickly inventory can meet global demand. These bottlenecks extend beyond raw silicon wafers to include specialized packaging components and high-bandwidth memory modules, creating a complex web of interdependent suppliers where any single disruption ripples outward across the entire industry.",
-        "> Nvidia just issued a slew of new warnings about problems with its business.",
-        "For software developers and enterprise buyers, these supply constraints translate into prolonged procurement lead times and rigid pricing structures. When hardware availability dictates the pace of technological deployment, smaller organizations often find themselves deprioritized in favor of deep-pocketed platform giants capable of absorbing premium costs and securing multi-year allocations.",
-        "The competitive landscape is also evolving as major cloud operators accelerate their proprietary silicon initiatives to reduce reliance on merchant hardware. While Nvidia maintains a formidable moat in software ecosystem lock-in through CUDA, the financial incentive for clients to design custom chips grows in direct proportion to the capital outlays required for standard deployments.",
-        "Understanding these vulnerabilities requires looking past the quarterly valuation milestones and examining the physical limits of hardware scaling. As manufacturing yields plateau and power consumption limits constrain data center expansion, the economics of compute are entering a phase where infinite growth assumptions face severe mathematical and logistical checks."
-      ],
-      "ja": [
-        "エヌビディアは、近年の圧倒的な業績拡大の陰に隠れていた自社事業の脆弱性を浮き彫りにする、詳細なリスク開示を行った。同社が提出した最新の規制関連文書は、世界的なAIインフラ構築を支えるサプライチェーンの構造的な脆さを詳細に示している。",
-        "最大の懸念材料となっているのは、製造受託先と主要顧客の極端な集中だ少数の巨大クラウド事業者が売上の大部分を占めており、これらプラットフォーム企業の設備投資方針の変化が、そのままエヌビディアの業績に直結する構造にある。同時に、次世代半導体の物理的な生産は、ごく限られた製造拠点に依存している。",
-        "最先端半導体の製造現場における物理的な制約は、歩留まりの改善遅延や素材不足を引き起こし、グローバルな需要に対して供給が追いつかない状況を生み出している。こうしたボトルネックはシリコンウェハに限らず、高度なパッケージング技術や広帯域メモリにも及び、単一の供給網の混乱が業界全体に波及する複雑な依存関係を形成している。",
-        "> エヌビディアが自社事業の抱える課題について、新たな警告の連鎖を発令した。",
-        "ソフトウェア開発者や企業のIT調達担当者にとって、こうした供給制約は長期化する納品待ちと硬直した価格設定となって跳ね返ってくる。ハードウェアの入手性が技術導入の速度を左右する現状では、資金力に勝る巨大プラットフォーム企業が優先され、中堅・中小企業が調達競争の後方に追いやられる構造が固定化している。",
-        "競合環境にも変化の兆しが見える。主要なクラウド事業者は、汎用ハードウェアへの依存度を下げるため、独自の半導体開発を加速させている。エヌビディアは「CUDA」を中心とするソフトウェアエコシステムで強固な堀を築いているが、標準的なハードウェア導入にかかる巨額の費用が増大するにつれ、顧客企業が独自チップへ移行する経済的インセンティブは高まり続けている。",
-        "こうした事業上の脆弱性を正しく把握するためには、四半期の時価総額や利益成長の数字だけではなく、ハードウェアの物理的な拡張限界に目を向ける必要がある。製造の歩留まりが頭打ちとなり、データセンターの消費電力が限界に達する中、計算能力の経済学は無限の成長という前提から、厳格な現実的制約への適応フェーズへと移行しつつある。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This dispatch details the growing risks and operational vulnerabilities identified by Nvidia, shifting the conversation away from record valuations and toward the physical and financial bottlenecks of the global hardware supply chain.",
-        "For Tokyo-based professionals working in technology, enterprise procurement, or corporate strategy, these disclosures signal that hardware scarcity is not a temporary glitch but a structural baseline that will shape infrastructure budgets for years to come.",
-        "Within the next 12 to 24 months, Japanese firms attempting to build domestic LLM infrastructure or upgrade enterprise data centers will likely face continued premium pricing and extended delivery timelines, forcing a heavier reliance on hybrid models or efficient, smaller-scale open-weights alternatives.",
-        "Domestic technology giants and research initiatives, such as SoftBank, NTT, and the national supercomputing projects backed by METI's GENIAC programme, must navigate these exact supply constraints while working to secure guaranteed allocation of high-end processors.",
-        "Hardware dependency remains the silent partner of every software strategy, reminding urban planners and enterprise architects alike that digital transformation is ultimately bound to the physical geography of silicon fabrication and power grids."
-      ],
-      "ja": [
-        "今回のニュースは、エヌビディアが直面する事業上のリスクやサプライチェーンの脆弱性に焦点を当て、過去の輝かしい業績や時価総額の議論から、物理的な調達の現実へと視点を引き戻すものである。",
-        "東京のビジネス街で企業向けシステムやAI導入に携わるプロフェッショナルにとって、この開示はハードウェアの不足が一過性の混乱ではなく、今後のインフラ予算を数年にわたって規定する構造的な前提条件であることを意味している。",
-        "今後12から24カ月の間、独自の日本語LLM構築や社内データセンターの拡充を目指す日本企業は、高止まりする価格と長期化する納期に向き合うことになり、結果として効率的な小規模モデルやオープンウェイトの活用を迫られることになる。",
-        "ソフトバンクやNTT、そして経済産業省のGENIACプログラムなどが進める国内の計算基盤整備においても、このハードウェアの調達制約をいかに乗り越えるかが、今後のデジタル主権を左右する実務的な課題となっている。",
-        "ソフトウェアの進化がいかに華やかであっても、その土台にあるのはシリコンの物理的な製造拠点と巨大な電力網であり、デジタルの未来は依然として現実世界の泥臭い物流とインフラの制約から逃れることはできない。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Nvidia outlines supply bottlenecks and customer concentration risks",
-        "ja": "エヌビディアが明かす調達の壁とリスク"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based infrastructure strategist evaluating enterprise AI budgets against hardware allocation risks and pricing volatility over the next fiscal year.",
-        "ja": "ハードウェアの調達リスクと価格変動を考慮しながら次年度のAIインフラ予算を策定する、東京のシステム戦略担当者向け。"
-      },
-      "vsCompetitor": {
-        "en": "Competes with custom silicon initiatives by hyperscalers and alternative hardware providers like AMD, constrained by identical supply chain limits.",
-        "ja": "巨大クラウド事業者の独自半導体やAMDなどの競合チップに匹敵するが、いずれも共通のサプライチェーンの制約に直面している。"
-      },
-      "tokyoTake": {
-        "en": "Hardware scarcity is now a permanent structural constraint; Japanese enterprises must plan architectures around efficient smaller models rather than assuming unlimited GPU access.",
-        "ja": "GPUの無制限な調達を前提とする時代は過ぎ去り、日本の企業はより効率的な小型モデルを軸にしたシステム設計への転換を迫られている。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3197455",
     "status": "published"
   }
 ]
