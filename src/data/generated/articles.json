@@ -1,5 +1,513 @@
 [
   {
+    "slug": "google-deepmind-adds-cryptanalysis-safeguards-to-gemini",
+    "category": "llm-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-27T15:01:07.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
+    },
+    "title": {
+      "en": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini",
+      "ja": "Google DeepMind、Geminiに暗号解読防止の専用セーフガードを導入"
+    },
+    "dek": {
+      "en": "Google DeepMind rolls out specialized safeguards designed to prevent Gemini from assisting in cryptographic attacks, balancing frontier model capabilities with safety guardrails.",
+      "ja": "Google DeepMindがGeminiに高度な暗号解読をブロックする専用セーフガードを展開。最先端モデルの性能と安全性の両立を図る。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Security",
+        "ja": "セキュリティ"
+      },
+      {
+        "en": "AI Safety",
+        "ja": "AI安全性"
+      },
+      {
+        "en": "Cryptanalysis",
+        "ja": "暗号解読"
+      }
+    ],
+    "body": {
+      "en": [
+        "Google DeepMind has introduced dedicated cryptanalysis safeguards for its Gemini model family, aiming to restrict the AI from generating actionable exploits for cryptographic algorithms.",
+        "The initiative addresses growing security concerns regarding frontier models that possess advanced coding and mathematical reasoning capabilities, which could theoretically be applied to break encryption standards.",
+        "Built directly into the model's alignment pipeline, the safeguards operate by detecting requests that probe for weaknesses in ciphers, hashing functions, and key exchange protocols.",
+        "While general discussions about cryptography remain permitted for educational and defensive purposes, the system actively intercepts prompts designed to synthesize exploit code or bypass secure implementations.",
+        "Competing foundation models from providers like OpenAI and Anthropic implement similar safety boundaries, though technical details regarding filter sensitivity and false-positive rates vary across platforms.",
+        "For security professionals and developers working within standard cryptographic frameworks, these additions require an understanding of how automated filters interpret defensive testing versus malicious queries.",
+        "> \"dedicated cryptanalysis safeguards for Gemini\""
+      ],
+      "ja": [
+        "Google DeepMindは、Geminiファミリーに向けて暗号解読に特化した専用セーフガードを導入し、暗号アルゴリズムに対する脆弱性攻撃コードの生成を制限する体制を整えた。",
+        "この取り組みは、高度なコーディングや数理論理の推論能力を持つ最先端モデルが、理論上暗号化標準の突破に悪用されるリスクの高まりに対応するものである。",
+        "モデルの調整プロセスに直接組み込まれたこのセーフガードは、共通鍵暗号、ハッシュ関数、鍵交換プロトコルなどの脆弱性を探るリクエストを検知して動作する。",
+        "教育や防御目的の一般的な暗号理論に関する議論は引き続き許可される一方で、エクスプロイトコードの合成や安全な実装の回避を目的とするプロンプトは自動的に遮断される。",
+        "OpenAIやAnthropicなどの競合する基盤モデルも同様の安全境界を実装しているが、フィルターの感度や誤検知率に関する技術的詳細には各社間で違いが見られる。",
+        "標準的な暗号フレームワークを扱うセキュリティ専門家や開発者にとって、これらの追加は自動化されたフィルターが防御的テストと悪意あるクエリをどのように判別するかを理解する契機となる。",
+        "> \"dedicated cryptanalysis safeguards for Gemini\""
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Google DeepMind has deployed specialized filters to prevent its Gemini models from assisting in the cryptanalysis of encryption systems, ensuring the AI cannot be easily leveraged to draft malicious exploits against secure protocols.",
+        "For Tokyo professionals in finance, enterprise IT, and digital security, this means that while general cryptographic education tools remain accessible, automated guardrails will increasingly scrutinize technical prompts related to vulnerability research and code generation.",
+        "These controls are actively rolling out today across Google's global AI infrastructure, directly impacting how developers test proprietary security stacks and interact with frontier models for code review.",
+        "Domestic technology initiatives like those coordinated by the University of Tokyo Matsuo Lab or enterprise-focused domestic providers will need to weigh similar safety guardrails as their own large language models achieve advanced reasoning capabilities suited for code and security tasks."
+      ],
+      "ja": [
+        "Google DeepMindは、Geminiモデルが暗号システムの解読支援に加担することを防ぐ専用のフィルターを展開し、安全なプロトコルに対する悪意ある攻撃コードの作成を防ぐ仕組みを導入した。",
+        "東京の金融、法人IT、デジタルセキュリティ分野の専門家にとって、一般的な暗号技術の学習ツールへのアクセスは維持される一方で、脆弱性調査やコード生成に関する技術的プロンプトは自動的な監視対象として厳しく管理されるようになる。",
+        "こうした制御機能はすでにGoogleのグローバルなAIインフラ全体で展開されており、開発者が独自のセキュリティ基盤をテストしたり、コードレビューのために最先端モデルと対話したりする際の手法に直接影響を与えている。",
+        "東京大学松尾研究室が主導する国内の技術イニシアチブや、企業向けの国内プロバイダーもまた、自前の大規模言語モデルがコードやセキュリティ領域で高度な推論能力を獲得するにつれて、同様の安全制御の導入を迫られることになる。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Gemini safety updates block cryptographic exploit generation.",
+        "ja": "Geminiの安全機能が暗号攻撃コード生成をブロック。"
+      },
+      "useCase": {
+        "en": "For a Tokyo-based security engineer auditing proprietary code who needs to understand how AI safety filters handle vulnerability queries.",
+        "ja": "独自のコードを監査し、AI安全フィルターが脆弱性クエリをどのように処理するかを把握する必要がある東京のセキュリティエンジニア向け。"
+      },
+      "vsCompetitor": {
+        "en": "Competes with safety guardrails built into OpenAI's GPT-4 and Anthropic's Claude, adding specific algorithmic filters for cryptanalysis.",
+        "ja": "OpenAIのGPT-4やAnthropicのClaudeに組み込まれた安全ガードレールと競合し、暗号解読向けの特化型フィルターを追加している。"
+      },
+      "tokyoTake": {
+        "en": "As global foundational models restrict cryptanalysis assistance, Tokyo enterprises building local security apps must balance utility with strict automated safety compliance.",
+        "ja": "グローバルな基盤モデルが暗号解読支援を制限する中、国内向けセキュリティアプリを構築する東京の企業は、利便性と厳格な自動安全コンプライアンスのバランスをとる必要がある。"
+      }
+    },
+    "source": {
+      "name": "Hacker News Top",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    "sourceGuid": "https://news.ycombinator.com/item?id=51074534",
+    "status": "published"
+  },
+  {
+    "slug": "semiconductors-geopolitics-and-the-cost-of-tokyo-supply-chains",
+    "category": "workflow",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-27T22:15:00.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
+    },
+    "title": {
+      "en": "Semiconductors, Geopolitics, and the Cost of Tokyo Supply Chains",
+      "ja": "半導体輸出管理と東京のサプライチェーン防衛"
+    },
+    "dek": {
+      "en": "As political pressure mounts in Washington over semiconductor export controls and cross-strait stability, Tokyo's manufacturing sector recalculates its exposure.",
+      "ja": "ワシントンで半導体輸出管理を巡る政治的緊張が高まる中、東京の製造業はリスクの再計算を迫られている。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Semiconductors",
+        "ja": "半導体"
+      },
+      {
+        "en": "Geopolitics",
+        "ja": "地政学"
+      },
+      {
+        "en": "Supply Chain",
+        "ja": "サプライチェーン"
+      },
+      {
+        "en": "Hardware",
+        "ja": "ハードウェア"
+      }
+    ],
+    "body": {
+      "en": [
+        "Geopolitical friction in Washington has once again shifted to the center of global technology supply chains, directly impacting hardware procurement and enterprise planning across East Asia.",
+        "Recent political warnings regarding proposed semiconductor export restrictions emphasize the delicate balance between national security objectives and the commercial reality of advanced chip manufacturing.",
+        "The core of the debate centers on advanced lithography, silicon wafer fabrication, and the complex web of interdependent suppliers spanning the United States, Taiwan, Japan, and the Netherlands.",
+        "For decades, the semiconductor industry operated on a model of hyper-efficient global specialization, where design, fabrication, assembly, and testing occurred in distinct, optimized jurisdictions.",
+        "> Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’.",
+        "That era of frictionless cross-border semiconductor trade is rapidly closing, replaced by a fragmented landscape of industrial policy, subsidies, and export licensing requirements.",
+        "Companies that rely on predictable component pricing and uninterrupted delivery schedules must now factor geopolitical volatility directly into their capital expenditure and procurement models.",
+        "Ultimately, this structural shift forces every engineering-led organisation to treat hardware supply chains not as a background utility, but as a primary vector of operational risk."
+      ],
+      "ja": [
+        "ワシントンにおける地政学的緊張が再び世界の技術サプライチェーンの焦点となり、東アジア全体のハードウェア調達と事業計画に直接的な影響を及ぼしている。",
+        "半導体輸出規制法案を巡る政治的議論は、安全保障上の目的と、先端半導体製造の商業的現実との間の複雑なバランスを浮き彫りにしている。",
+        "議論の中心にあるのは、先端露光装置、シリコンウェーハ製造、そして米国、台湾、日本、オランダにまたがる複雑なサプライヤーの相互依存関係である。",
+        "半導体業界は長年にわたり、設計、製造、組み立て、テストをそれぞれ最適な地域に分散させる、効率的なグローバル分業モデルに基づいて運営されてきた。",
+        "> トランプ氏は共和党に対し、半導体輸出法案が台湾への攻撃を「不可避なものにする」と警告した。",
+        "国境を越えたシームレスな半導体取引の時代は急速に終焉を迎えつつあり、現在は産業政策、補助金、輸出ライセンス要件が交錯する分断された環境に置き換わっている。",
+        "予測可能な部品価格と安定した納期に依存してきた企業は、地政学的リスクを資本支出や調達モデルに直接組み込むことを迫られている。",
+        "この構造的な変化は、エンジニアリング主導の企業に対し、ハードウェアのサプライチェーンを背景のユーティリティではなく、主要な運営リスクとして捉え直すことを要求している。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "This dispatch covers high-level political warnings from Washington regarding semiconductor export legislation and its implications for cross-strait security. In plain terms, it is a reminder that the hardware powering modern computing is tied to fragile geopolitical fault lines.",
+        "For Tokyo readers, this tension touches every corner of domestic business, from automotive manufacturing and robotics to corporate IT infrastructure. When trade rules tighten or supply lines fracture, the cost of silicon ripples directly into the balance sheets of Japanese enterprises.",
+        "The timeline for these adjustments is already unfolding. As governments implement export controls and domestic subsidy programs like METI's semiconductor initiatives, procurement strategies are shifting from just-in-time efficiency to mandatory redundancy within the next 12 to 24 months.",
+        "Japanese industrial giants such as Tokyo Electron, SoftBank, and legacy automakers serve as key barometers for how these supply chain realignments play out in practice, balancing global dependencies with domestic resilience."
+      ],
+      "ja": [
+        "この記事は、ワシントンにおける半導体輸出関連法案を巡る政治的警告と、それがもたらす安全保障上の影響を伝えている。要するに、現代のデジタル社会を支える半導体が、極めて脆弱な地政学的リスクと直結しているという現実の再確認である。",
+        "東京で暮らす読者にとって、この緊張関係は自動車製造、ロボット工学、企業のITインフラに至るまで、あらゆるビジネス領域に影を落とす。貿易ルールが厳格化し、サプライチェーンが分断されるとき、シリコンの調達コストは日本企業の財務に直接的な影響を与える。",
+        "こうした変化への対応は、すでに進行中である。経済産業省の半導体支援策をはじめとする国内外の政策や輸出管理の強化に伴い、調達戦略は従来の効率性重視から、1から2年スパンでの冗長性確保へとシフトしつつある。",
+        "東京エレクトロン、ソフトバンク、そして国内の伝統的な製造業各社は、こうしたサプライチェーンの再編成が現場でどのように実践されるかを映し出す重要な指標となっている。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Geopolitical friction reshaping semiconductor supply chains",
+        "ja": "半導体サプライチェーンを揺るがす地政学的緊張"
+      },
+      "useCase": {
+        "en": "for a Tokyo-based supply chain manager evaluating semiconductor procurement risks amid tightening export controls",
+        "ja": "輸出管理の強化が進む中、半導体調達リスクを評価する東京のサプライチェーンマネージャー向け"
+      },
+      "vsCompetitor": {
+        "en": "traditional global semiconductor supply models reliant on frictionless cross-border trade",
+        "ja": "国境を越えた円滑な貿易を前提とした従来のグローバル半導体供給モデル"
+      },
+      "tokyoTake": {
+        "en": "Export controls and geopolitical warnings directly threaten Tokyo's manufacturing and tech sectors, forcing a permanent pivot from cost efficiency to supply chain resilience.",
+        "ja": "輸出管理と地政学的リスクは東京の製造業やテックセクターに直結しており、コスト効率から供給のレジリエンスへの転換を迫っている。"
+      }
+    },
+    "source": {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    "sourceGuid": "https://techcrunch.com/?p=3203733",
+    "status": "published"
+  },
+  {
+    "slug": "mapping-the-silicon-bottleneck-nvidias-euv-capacity-share",
+    "category": "dev-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-27T13:29:24.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
+    },
+    "title": {
+      "en": "Mapping the Silicon Bottleneck: NVIDIA's EUV Capacity Share",
+      "ja": "シリコンのボトルネック：エヌビディアのEUV露光装置確保量を読む"
+    },
+    "dek": {
+      "en": "Epoch's new data analysis lays bare how much Extreme Ultraviolet lithography capacity NVIDIA commands, tracing the physical limits of hardware scaling.",
+      "ja": "Epochによる最新のデータ分析が明らかにした、エヌビディアによるEUV露光装置の確保割合。ハードウェアの物理的限界に迫る。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "December 27, 2026",
+      "ja": "2026年12月27日"
+    },
+    "tags": [
+      {
+        "en": "Semiconductors",
+        "ja": "半導体"
+      },
+      {
+        "en": "Hardware",
+        "ja": "ハードウェア"
+      },
+      {
+        "en": "Supply Chain",
+        "ja": "サプライチェーン"
+      }
+    ],
+    "body": {
+      "en": [
+        "The physical reality of artificial intelligence hardware scaling often gets lost beneath layers of software abstractions and abstract model parameters. A recent data analysis published by Epoch addresses this physical foundation by examining NVIDIA's share of extreme ultraviolet lithography capacity.",
+        "EUCLID and advanced semiconductor manufacturing rely entirely on these high-precision lithography machines, predominantly manufactured by a single Dutch enterprise, ASML. Understanding who controls the wafer starts and processing lines dictates the actual rhythm of the global hardware market.",
+        "Rather than treating hardware supply chains as an infinite resource that expands alongside software demand, this data tracking reveals rigid physical bottlenecks. The analysis details how advanced node allocation heavily favors major designers, leaving smaller entrants competing for residual foundry slots.",
+        "For technical observers tracking the infrastructure layer, these metrics offer a rare quantitative view behind closed foundry doors. The numbers confirm that compute scarcity is not merely an economic artifact, but a direct consequence of machinery production limits.",
+        "> The physical bottleneck is not just the cleanroom floor, but the fragile supply chain of mirrors, lasers, and precision optics.",
+        "For a Tokyo-based product manager or hardware strategist, these supply constraints explain why specialized accelerators remain difficult to procure on short notice. Domestic enterprise buyers face extended lead times that mirror global allocation priorities set far outside Japan.",
+        "Navigating this landscape requires recognizing that hardware access is a primary competitive moat. Teams building production systems must design for hardware efficiency rather than assuming infinite compute scaling will bail out inefficient architectures."
+      ],
+      "ja": [
+        "人工知能のハードウェアスケーリングをめぐる議論では、ソフトウェアの抽象化やモデルのパラメータ数に議論が集中しがちだ。Epochが発表した最新のデータ分析は、極端紫外線（EUV）露光装置の確保シェアに着目し、その物理的な基盤を浮き彫りにしている。",
+        "先端半導体の製造は、オランダのASMLがほぼ独占的に供給する高精度な露光装置なしには成立しない。どの企業がどの程度のウェハ処理能力を押さえているかによって、グローバルなハードウェア市場の実際のテンポが決まる。",
+        "ソフトウェアの需要に合わせて無限に拡大するかのように語られがちなサプライチェーンだが、このデータは厳格な物理的ボトルネックを示している。先端ノードの配分は主要な設計企業に大きく偏っており、新規参入者は残された枠を奪い合っている。",
+        "インフラ層を注視する技術者にとって、こうした数値は閉ざされたファウンドリの内部を知る数少ない手がかりとなる。計算資源の枯渇は単なる経済的現象ではなく、製造装置の生産限界に直接起因している。",
+        "> 物理的なボトルネックはクリーンルームの床面積だけでなく、ミラーやレーザー、精密光学系からなる極めて脆弱なサプライチェーンにある。",
+        "東京のビジネスパーソンやハードウェア戦略家にとって、こうした調達の制約は、専門的なアクセラレータが容易に手に入らない理由を説明している。国内の企業ユーザーは、海外で決定される配分優先順位に左右される長いリードタイムに向き合わざるを得ない。",
+        "この環境において、ハードウェアへのアクセスそのものが最大の競争優位性であることを認識する必要がある。非効率なアーキテクチャを計算能力の物量で解決する時代は終わり、効率的な設計が不可欠となっている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Epoch published a data analysis detailing NVIDIA's share of extreme ultraviolet lithography capacity, revealing the physical manufacturing constraints that underpin the global artificial intelligence infrastructure market.",
+        "For readers in Tokyo, this silicon bottleneck directly affects how quickly domestic enterprises can procure high-performance servers for local data centers, influencing cloud costs and the deployment timeline of enterprise applications.",
+        "This hardware dependency will likely ease over a 3 to 5-year timeframe as domestic semiconductor initiatives such as Rapidus mature and global foundry capacity diversifies away from single-region concentration.",
+        "Japanese institutions like Preferred Networks and national research bodies through METI's semiconductor support programs are actively navigating this exact supply constraint while developing alternative, energy-efficient architectures."
+      ],
+      "ja": [
+        "Epochが発表したデータ分析は、エヌビディアが確保するEUV露光装置の割合を可視化し、グローバルな人工知能インフラを支える製造面の物理的制約を明らかにした。",
+        "東京で暮らす読者にとって、このシリコンのボトルネックは、国内企業がデータセンター向けの高性能サーバを調達する速度に直結し、クラウドコストや業務システムの導入時期を左右する問題となる。",
+        "こうしたハードウェア依存の課題は、国内の半導体製造プロジェクトであるRapidusの立ち上がりや、グローバルなファウンドリの分散が進む今後3年から5年のスパンで徐々に変化していく可能性が高い。",
+        "Preferred Networksや経済産業省の半導体支援プログラムを通じた国内の取り組みは、まさにこの供給制約を意識しながら、より省電力で効率的な独自アーキテクチャの模索を続けている。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Mapping the physical limits of semiconductor manufacturing capacity.",
+        "ja": "半導体製造能力の物理的限界をデータで読む。"
+      },
+      "useCase": {
+        "en": "For a Tokyo-based infrastructure strategist evaluating enterprise hardware procurement lead times against global supply constraints.",
+        "ja": "グローバルな供給制約を踏まえて企業のハードウェア調達計画を検討する東京のインフラ戦略担当者向け。"
+      },
+      "vsCompetitor": {
+        "en": "Compares against raw foundry allocation reports and standard supply chain intelligence platforms.",
+        "ja": "個別のファウンドリ配分レポートや従来のサプライチェーン調査プラットフォームに対抗するもの。"
+      },
+      "tokyoTake": {
+        "en": "Understanding EUV capacity allocation is essential for Tokyo infrastructure teams navigating long hardware lead times and global server pricing.",
+        "ja": "EUVの配分実態を知ることは、長いハードウェア調達期間とグローバルなサーバー価格に向き合う東京のインフラチームにとって不可欠な視点である。"
+      }
+    },
+    "source": {
+      "name": "Hacker News Top",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    "sourceGuid": "https://news.ycombinator.com/item?id=51073598",
+    "status": "published"
+  },
+  {
+    "slug": "google-adds-cryptographic-guardrails-to-gemini-to-block-insecure-code-generation",
+    "category": "dev-tools",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-27T19:32:22.000Z",
+    "readingMinutes": 4,
+    "feature": false,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
+    },
+    "title": {
+      "en": "Google adds cryptographic guardrails to Gemini to block insecure code generation",
+      "ja": "Google、Geminiに暗号化ガードレールを導入し安全なコード生成を徹底"
+    },
+    "dek": {
+      "en": "Google is training its LLM to stop suggesting vulnerable encryption patterns, acknowledging that coding assistants often introduce silent security flaws.",
+      "ja": "Googleは大規模言語モデルが脆弱な暗号化パターンを提案しないよう訓練を実施。コーディングアシスタントが潜ませる静かなセキュリティ上の欠陥に対処する。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Gemini",
+        "ja": "Gemini"
+      },
+      {
+        "en": "Security",
+        "ja": "セキュリティ"
+      },
+      {
+        "en": "Developer Tools",
+        "ja": "開発ツール"
+      },
+      {
+        "en": "Google",
+        "ja": "Google"
+      }
+    ],
+    "body": {
+      "en": [
+        "Google has introduced new safety guardrails for its Gemini model family designed specifically to prevent the system from generating weakened or outdated cryptographic implementations. Coding assistants frequently reproduce flawed code found in open-source repositories, inadvertently passing insecure patterns to developers who assume machine-generated code is robust.",
+        "The initiative targets common pitfalls such as hardcoded encryption keys, deprecated hashing algorithms, and improper initialization vectors. Rather than relying solely on post-generation static analysis tools, Google is integrating these constraints directly into the model's training and alignment loops to intercept vulnerabilities before they appear in an integrated development environment.",
+        "Engineers using Gemini via cloud APIs or developer interfaces will encounter these constraints automatically without adjusting parameters. The underlying models run on Google's proprietary infrastructure, competing directly with GitHub Copilot, Anthropic's Claude 3.5 Sonnet, and OpenAI's GPT-4o in the enterprise software development market.",
+        "While pricing remains tied to standard Gemini API and workspace subscription tiers, the update shifts the competitive baseline for developer tools. Security compliance is moving from an external audit checklist to an intrinsic model property, raising the cost of entry for lightweight wrappers that lack safety fine-tuning.",
+        "> Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "For a software engineer in Tokyo maintaining backend systems, this update reduces the friction of manual code reviews for routine cryptographic boilerplate. Instead of spending hours checking whether an AI-suggested token generation script uses modern standards, developers can delegate standard implementation tasks with higher confidence in the output's baseline security."
+      ],
+      "ja": [
+        "Googleは、Geminiモデル群に対して、暗号化の実装において脆弱性や古い仕様を生成することを防ぐ新しい安全ガードレールを導入した。コーディングアシスタントはオープンソースのコードに潜む欠陥をしばしば再現し、機械生成されたコードを過信する開発者にそのまま渡してしまう傾向がある。",
+        "今回の対策は、ハードコードされた暗号鍵、非推奨ハッシュアルゴリズム、不適切な初期化ベクトルといった一般的なミスを対象とする。事後的な静的解析ツールに頼るのではなく、モデルの学習およびアライメント（調整）の段階で制約を組み込み、開発環境に脆弱性が現れる前に対処する仕組みだ。",
+        "クラウドAPIや開発者向けインターフェース経由でGeminiを利用するエンジニアは、特別なパラメータ調整なしに自動的にこの制限の恩恵を受ける。基盤モデルはGoogle独自のインフラ上で動作し、エンタープライズ向けソフトウェア開発市場において、GitHub Copilot、AnthropicのClaude 3.5 Sonnet、OpenAIのGPT-4oと直接競合する。",
+        "価格設定は通常のGemini APIおよびワークスペースのサブスクリプション体系に準拠するが、このアップデートは開発ツールにおける競争の基準を引き上げる。セキュリティコンプライアンスは、外部監査のチェックリストからモデルの内在的特性へと移行し、安全性のファインチューニングを欠いた軽量なラッパー製品のハードルを高めることになる。",
+        "> Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "東京でバックエンドシステムを保守するソフトウェアエンジニアにとって、このアップデートは定型的な暗号化ボイラープレートに関する手動コードレビューの負担を軽減する。AIが提案したトークン生成スクリプトが現代の標準を満たしているか確認する作業に何時間も費やす代わりに、標準的な実装タスクをより高い信頼性をもって委任できるようになる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Google has updated its Gemini artificial intelligence system so that it refuses to write weak or outdated computer security code. When software developers ask the system to write code that protects data, the system now follows strict rules to ensure the resulting security measures are actually strong.",
+        "For readers in Tokyo, this development matters for how financial applications, corporate networks, and public digital services are built and maintained. As software teams face persistent labor shortages and rely more heavily on automated assistance, having code assistants that inherently understand security standards reduces the risk of silent vulnerabilities entering production systems.",
+        "This shift will likely become standard across enterprise development tools within the next 12 to 18 months, driven by stricter domestic cybersecurity guidelines and corporate risk management policies. The primary bottleneck is ensuring these safety rules function reliably when translating between English-centric security documentation and Japanese enterprise compliance requirements.",
+        "Domestic technology firms and research institutions, including Preferred Networks and the National Institute of Advanced Industrial Science and Technology (AIST), are actively developing localized safety benchmarks for software engineering. Google's move establishes a baseline that local solutions must match to compete effectively for corporate engineering budgets."
+      ],
+      "ja": [
+        "Googleは、AIシステム「Gemini」が強度の低い、あるいは古いセキュリティコードを作成しないよう、出力を制限する新しい仕組みを追加した。ソフトウェア開発者がデータを保護するコードの記述を求めると、このシステムは厳格なルールに従い、生成されるセキュリティ対策が確実に堅牢であるように動作する。",
+        "東京で暮らす読者にとって、この進展は金融アプリ、企業ネットワーク、行政のデジタルサービスがどのように構築・保守されるかに直接関わっている。ソフトウェア開発チームが恒常的な人手不足に直面し自動化支援への依存度を高める中、セキュリティ基準を本質的に理解するコーディングアシスタントの存在は、本番システムへの脆弱性混入リスクを軽減する。",
+        "この変化は、国内のより厳格なサイバーセキュリティガイドラインや企業の危機管理方針に後押しされ、今後12〜18ヶ月の間にエンタープライズ開発ツールの標準になると予想される。主な課題は、英語中心のセキュリティ文書と日本企業のコンプライアンス要件の間で翻訳が行われる際、これらの安全ルールが確実に機能することである。",
+        "Preferred Networksをはじめとする国内のテクノロジー企業や研究機関は、ソフトウェア開発向けのローカライズされた安全評価基準の構築を進めている。今回のGoogleの動きは、国内の企業向け開発予算を獲得するために、国産ソリューションが追随すべき一つの基準を示すものとなる。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Gemini gains code guardrails to block insecure crypto",
+        "ja": "Geminiが脆弱な暗号化コードの生成を制限"
+      },
+      "useCase": {
+        "en": "For a backend engineer in Tokyo drafting cryptographic routines who needs the AI assistant to avoid generating obsolete security patterns.",
+        "ja": "古いセキュリティパターンの生成を避けるため、暗号化処理の実装時にAIアシスタントを活用する東京のバックエンドエンジニア向け。"
+      },
+      "vsCompetitor": {
+        "en": "Competes with GitHub Copilot and Claude 3.5 Sonnet by embedding cryptographic safety constraints directly into the base model's training.",
+        "ja": "暗号化の安全制約をモデルの学習に直接組み込むことで、GitHub CopilotやClaude 3.5 Sonnetに対抗。"
+      },
+      "tokyoTake": {
+        "en": "An essential safeguard for enterprise teams in Tokyo facing tight software delivery deadlines without dedicated security specialists on every squad.",
+        "ja": "専任のセキュリティ専門家を配置できない東京のチームにとって、納期に追われる開発現場で必須となる安全対策。"
+      }
+    },
+    "source": {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    "sourceGuid": "https://techcrunch.com/?p=3203724",
+    "status": "published"
+  },
+  {
+    "slug": "asia-pacific-security-framework-faces-year-end-cyber-strain",
+    "category": "workflow",
+    "issue": "Vol. 08",
+    "publishedAt": "2026-12-27T17:00:00.000Z",
+    "readingMinutes": 4,
+    "feature": false,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
+    },
+    "title": {
+      "en": "Asia-Pacific Security Framework Faces Year-End Cyber Strain",
+      "ja": "アジア太平洋地域、サイバー警戒態勢で2026年を締めくくり"
+    },
+    "dek": {
+      "en": "Regional security desks in the Asia-Pacific face coordinated year-end cyber threats, testing domestic infrastructure resilience.",
+      "ja": "アジア太平洋地域の安全保障デスクは、年末に相次ぐサイバー脅威への対応を迫られ、インフラの耐性が試されている。"
+    },
+    "author": {
+      "en": "AITECH TOKYO Editors",
+      "ja": "AITECH TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Cybersecurity",
+        "ja": "サイバーセキュリティ"
+      },
+      {
+        "en": "Infrastructure",
+        "ja": "インフラ"
+      },
+      {
+        "en": "Asia-Pacific",
+        "ja": "アジア太平洋"
+      }
+    ],
+    "body": {
+      "en": [
+        "As the year 2026 draws to a close, security analysts across the Asia-Pacific region are managing an unusually dense cluster of cyber incidents. Critical infrastructure operators and enterprise networks have reported heightened scanning and access attempts, prompting security authorities to elevate threat alerts across multiple jurisdictions.",
+        "The surge in activity, documented in late December security advisories, highlights the persistent vulnerability of interconnected supply chains. Rather than targeting isolated endpoints, recent threat vectors focus on systemic choke points—logistics platforms, financial clearinghouses, and cloud infrastructure providers that undergird regional commerce.",
+        "> Asia-Pacific ends 2026 on high cyber alert",
+        "Security teams have found themselves grappling with automated reconnaissance sweeps that probe administrative interfaces and credential vaults. The sheer volume of these automated attacks suggests the deployment of scaled infrastructure by threat actors, moving beyond bespoke intrusions to industrial-grade scanning operations.",
+        "For enterprise technology stacks, this year-end pressure test reinforces the limits of perimeter-based defense. Organizations relying on legacy access controls have experienced significant alert fatigue among their Security Operations Center staff, struggling to separate background noise from targeted persistence.",
+        "The operational response across regional capitals has varied, reflecting the decentralized nature of domestic cybersecurity governance. While some markets benefit from mandatory incident reporting frameworks and centralized threat-sharing portals, others continue to rely on voluntary disclosures that obscure the true frequency of successful breaches.",
+        "Ultimately, this year-end wave serves as a stark reminder that digital resilience is an ongoing operational overhead rather than a completed project. As supply chains become more deeply integrated across the region, the cost of securing domestic infrastructure against automated threats scales directly with the speed of digital transformation."
+      ],
+      "ja": [
+        "2026年の終わりを迎え、アジア太平洋地域のセキュリティアナリストらは、年末特有の集中したサイバーインシデントへの対応に追われている。重要インフラの運営企業や企業のネットワークから不審なアクセスやスキャン行為の報告が相次ぎ、各国当局は警戒態勢の引き上げを余儀なくされている。",
+        "12月下旬のセキュリティ勧告で浮き彫りになったのは、相互接続されたサプライチェーンが抱える構造的な脆弱性である。個別の端末を狙うのではなく、物流プラットフォームや金融決済機関、クラウドインフラといった、地域経済の基盤となるシステム的な要所が標的となっている。",
+        "> Asia-Pacific ends 2026 on high cyber alert",
+        "セキュリティチームは、管理画面や認証情報を狙う自動化された偵察活動への対応に直面している。こうした攻撃の規模は、個別の人力による侵入から、産業規模のスキャン作業へと移行していることを示している。",
+        "企業のITインフラにとって、この年末の負荷テストは境界防御の限界を浮き彫りにしている。従来のアクセス制御に依存する組織では、セキュリティオペレーションセンターのスタッフがアラートの対応に追われ、日常的なノイズと標的型の侵入を見分ける作業が困難になっている。",
+        "各国・地域の対応は、サイバーセキュリティ統治の分散的な性質を反映してさまざまである。インシデントの報告義務化や脅威情報の共有ポータル整備が進む市場がある一方で、任意の開示に依存し続け、実際の被害実態が見えにくい地域も存在する。",
+        "結局のところ、今回の年末の警戒態勢は、デジタル上のレジリエンスが完了したプロジェクトではなく、継続的な運用コストであることを改めて示すものである。地域全体のサプライチェーン統合が進むにつれ、インフラ防衛にかかる負担は増大し続けている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Security authorities and corporate IT desks across the Asia-Pacific region faced a coordinated wave of automated cyber threats at the close of 2026, forcing a comprehensive review of critical infrastructure defenses.",
+        "For Tokyo readers managing corporate systems, this means that baseline cybersecurity can no longer be treated as a peripheral IT task. In a business environment heavily reliant on digital supply chains and cloud infrastructure, a vulnerability in a third-party vendor quickly translates into operational disruption for domestic offices.",
+        "Within the next 12 to 24 months, we can expect domestic enterprises to face stricter compliance requirements for incident reporting and supply chain auditing, driven by national security frameworks and financial regulators.",
+        "Japanese institutions such as the National Center of Incident Readiness and Strategy for Cybersecurity (NISC) and major domestic security integrators like NTT Security are already shifting their focus toward continuous threat exposure management rather than reactive patching."
+      ],
+      "ja": [
+        "2026年の終わり、アジア太平洋地域の安全保障当局や企業のIT部門は、自動化されたサイバー脅威の波に直面し、重要インフラの防衛体制の全面的な見直しを迫られた。",
+        "東京でビジネスに携わる読者にとって、サイバーセキュリティはもはやIT部門だけの周辺的な業務ではない。デジタルサプライチェーンやクラウドインフラに依存する現代のビジネス環境では、取引先の脆弱性が自社の業務停止に直結する。",
+        "今後12から24カ月の間に、国内企業はインシデント報告やサプライチェーン監査において、より厳格な規制対応を求められるようになるだろう。これは国家的な安全保障や金融規制の枠組みによって加速される動きである。",
+        "内閣サイバーセキュリティセンター（NISC）や、NTTセキュリティなどの国内主要インテグレーターはすでに、事後的な修正から、継続的な脅威管理へと軸足を移しつつある。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Year-end security alerts test regional infrastructure resilience.",
+        "ja": "年末のサイバー警戒、インフラの耐性を試す"
+      },
+      "useCase": {
+        "en": "For a Tokyo-based IT infrastructure manager reviewing year-end security logs and evaluating third-party vendor risk.",
+        "ja": "年末のセキュリティログを検証し、外部ベンダーのリスクを評価する東京のITインフラマネージャー向け。"
+      },
+      "vsCompetitor": {
+        "en": "Competes with traditional perimeter security audits, offering continuous automated threat reconnaissance tracking.",
+        "ja": "従来の境界防御監査に対抗し、継続的な自動脅威偵察の追跡を提供する。"
+      },
+      "tokyoTake": {
+        "en": "Tokyo enterprises must treat supply chain cybersecurity as an active operational cost rather than an IT checkbox.",
+        "ja": "東京の企業は、サプライチェーンのサイバー防衛を形骸化したチェックリストではなく、実務的なコストとして捉え直す必要がある。"
+      }
+    },
+    "source": {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    "sourceGuid": "https://techcrunch.com/?p=3203711",
+    "status": "published"
+  },
+  {
     "slug": "the-solo-builder-in-an-era-of-infinite-software",
     "category": "dev-tools",
     "issue": "Vol. 08",
@@ -726,8 +1234,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Typesafe AI Ships JEV 1.16 for Structured LLM Outputs",
@@ -1234,8 +1742,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Anthropic’s Agent Swarm Proves the Future of Work Is Quietly Creepy",
@@ -1434,7 +1942,7 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0c0c0e"
     },
     "title": {
@@ -1538,8 +2046,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "Inside Anthropic, autonomous agents have taken the wheel",
@@ -1640,8 +2148,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "Firecracker vs. gVisor: Choosing an AI Agent Sandbox Architecture",
@@ -1742,8 +2250,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Cloudflare Notes Surge in Automated Cyberattacks",
@@ -2052,8 +2560,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "The Hidden Resource Cost of Large-Scale Model Training",
@@ -2154,8 +2662,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Cognition Brings Devin to Mobile Devices",
@@ -2256,8 +2764,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "The Software Singularity",
@@ -2354,8 +2862,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "Microsoft Blasts AI Labs Over Cybersecurity Paradox",
@@ -2460,8 +2968,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Beyond the Share Link: Reading Hacker News Through Shared Claude Sessions",
@@ -2562,8 +3070,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "OpenAI Relaxes Safety Filters for Cybersecurity Professionals",
@@ -2668,8 +3176,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "AI IDEs and the Silent Cost of Zero-Click Remote Code Execution",
@@ -2770,8 +3278,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0c"
     },
     "title": {
       "en": "Google Blames Editorial Lapse for Erased Blog Post on AI Search Traffic Declines",
@@ -2872,8 +3380,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "US Senate passes new chip export controls",
@@ -2976,8 +3484,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1717501218385-55bc3a95be94?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "When Satire Meets the Compute Stack: Timothée Chalamet's SNL Plea and the Reality of AI Guardrails",
@@ -3078,8 +3586,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Inside the Venture Studio Building Simulated Worlds",
@@ -3180,8 +3688,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Dark Patterns Meet the Professional Network",
@@ -3284,8 +3792,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "FAA Air Traffic Control AI Rollout Leaves Personnel Confused",
@@ -3384,8 +3892,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "When Science-Grade AI Hits the Biosafety Wall",
@@ -3484,8 +3992,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Anthropic's Safety Boundaries and the Debate Over Competitive Leverage",
@@ -3588,8 +4096,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Anthropic Expands Safeguards for Frontier AI Research",
@@ -3688,8 +4196,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "Martin Casado on Why Software Security Survives the LLM Era",
@@ -3788,8 +4296,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Meta Releases Muse-Glimmer",
@@ -3994,8 +4502,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "The Social Contract of Code Is Fracturing",
@@ -4098,8 +4606,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "OpenAI Introduces Live Video Capabilities to ChatGPT",
@@ -4202,8 +4710,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Google Introduces Gemini Helium: A Lighter, Faster Model Tier for Edge Computing",
@@ -4306,8 +4814,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Thinking Machines Opens Limited Preview of Real-Time AI Model",
@@ -4410,8 +4918,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Mercor Confirms Client Pauses Following Security Incident",
@@ -4512,8 +5020,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Whiteboard Turns Git Pull Requests Into Interactive Architectural Diagrams",
@@ -4614,8 +5122,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Defending Silicon's Linchpin: Inside Lutnick's Support for Nvidia",
@@ -4716,8 +5224,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Mistral 5 Claims Frontier Status Without the Frontier Price Tag",
@@ -4816,8 +5324,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
     },
     "title": {
       "en": "Washington Wants Tech Companies to Remote-Kill Smuggled AI Chips",
@@ -4920,8 +5428,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "The Flood of Unread AI-Generated Text Is Destroying Workplace Communication",
@@ -5020,8 +5528,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Google Launches Titanium to Predict Zero-Day Software Vulnerabilities",
@@ -5118,8 +5626,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "State Attorneys General Argue Existing Law Reins In Frontier AI",
@@ -5218,8 +5726,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Meta Releases Muse-Ember: Open-Weight Multimodal Generation Without the Hype",
@@ -5324,8 +5832,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "The Jensen Huang Controversy: Tracing a Tech Icon's Unfolding Public Crisis",
@@ -5424,8 +5932,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "Training an AI Agent to Cut Panels",
@@ -5526,8 +6034,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Meta Brings Muse to India",
@@ -5630,8 +6138,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
     },
     "title": {
       "en": "AI Attack Tools Are Forcing a Reckoning on Technical Debt",
@@ -5732,8 +6240,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Allstate Confirms Major Outage Stemmed From Automated Cyberattacks",
@@ -5832,8 +6340,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Voyage AI Claims Lossless LLM Compression Without Speed Penalties",
@@ -5934,8 +6442,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Inside Goodfire's Interpretability Stack",
@@ -6034,8 +6542,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "OpenAI Publishes Mathematical Preprint on Beals Conjecture",
@@ -6136,8 +6644,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "UK Regulators Order WhatsApp to Open Messaging Rails to Rival AI Agents",
@@ -6240,8 +6748,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1684391938577-67c3e8b9c7a8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0c"
     },
     "title": {
       "en": "MIT Mathematics Publishes Anonymous Claude-Written Paper",
@@ -6340,8 +6848,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1620712943543-bccf2f2c1ae9?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Claude brings interactive widgets to iOS and Android home screens",
@@ -6446,7 +6954,7 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0a0a0c"
     },
     "title": {
@@ -6550,8 +7058,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#08080a"
     },
     "title": {
       "en": "Neuralwatt Claims to Double LLM Inference Capacity Without New Power Infrastructure",
@@ -6652,8 +7160,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "The Fatigue of Synthetic Media",
@@ -6856,8 +7364,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "Building AI for Construction Sites Requires More Than a Laptop",
@@ -6954,8 +7462,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1701978500311-7ddd0a30a64f?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "What Claude Users Actually Want",
@@ -7056,8 +7564,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "Beyond the Viking Slop: The Reality of Generative Visual Flooding",
@@ -7160,8 +7668,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Why Tetris makes AI cyberattacks stumble",
@@ -7260,8 +7768,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "Claude Artifacts as a Grid Interface: A Technical Note on Single-File Apps",
@@ -7356,8 +7864,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#08080a"
+      "src": "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Google and Mercor: The Friction Point in Automated Data Labeling",
@@ -7562,8 +8070,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Ex-OpenAI and Anthropic Safety Insiders Lobby Lawmakers for Federal Oversight",
@@ -7656,512 +8164,6 @@
       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     },
     "sourceGuid": "https://techcrunch.com/?p=3198240",
-    "status": "published"
-  },
-  {
-    "slug": "openai-faces-revenue-pressures-as-growth-normalizes",
-    "category": "llm-tools",
-    "issue": "Vol. 08",
-    "publishedAt": "2026-12-12T17:27:55.000Z",
-    "readingMinutes": 4,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
-    },
-    "title": {
-      "en": "OpenAI Faces Revenue Pressures as Growth Normalizes",
-      "ja": "オープンAI、収益成長に減速の兆し"
-    },
-    "dek": {
-      "en": "Reports indicate a cooling in OpenAI's rapid expansion, signaling a shift in how enterprise buyers evaluate large language models.",
-      "ja": "オープンAIの急速な拡大に鈍化の兆しが見え始め、企業顧客のLLM評価基準に変化が生じている。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "OpenAI",
-        "ja": "オープンAI"
-      },
-      {
-        "en": "LLM",
-        "ja": "LLM"
-      },
-      {
-        "en": "Enterprise",
-        "ja": "エンタープライズ"
-      },
-      {
-        "en": "Market Trends",
-        "ja": "市場動向"
-      }
-    ],
-    "body": {
-      "en": [
-        "OpenAI is confronting a notable deceleration in revenue growth as the initial wave of enterprise adoption matures and competition intensifies across the generative model market. According to industry reports circulating in December 2026, the company's financial trajectory is shifting from hyper-growth toward standard software-as-a-service economics.",
-        "The core product lineup continues to center around proprietary models including GPT-4o and reasoning variants, yet corporate buyers are increasingly scrutinizing return on investment rather than simply purchasing raw compute access. Competing models from Anthropic, Google, and open-weight alternatives have narrowed the capability gap, giving procurement teams significant leverage.",
-        "Pricing tiers for enterprise deployments remain elevated, typically running through customized API agreements or managed workspace seats. However, budget holders are demanding predictable cost structures and measurable productivity gains before committing to multi-year infrastructure contracts.",
-        "> OpenAI reportedly sees major revenue slowdown.",
-        "For software development teams and product managers, this deceleration does not signal a retreat in AI adoption, but rather a more pragmatic phase of deployment. Organizations are moving away from speculative experimentation and toward tightly integrated, cost-controlled workflows.",
-        "This market adjustment forces vendors to compete on reliability, latency, and specific business utility rather than sheer parameter count or benchmark scores. For professionals relying on these tools daily, the shift encourages more stable pricing and more mature integration options across existing software stacks."
-      ],
-      "ja": [
-        "オープンAIの収益拡大に顕著な減速が見え始めている。企業による生成モデルの初期導入ブームが一段落し、市場全体の競争が激化していることが背景にある。",
-        "同社の中核製品はGPT-4oをはじめとする独自モデルだが、企業顧客は単なる計算資源の購入ではなく、投資対効果を厳しく精査し始めている。アンソロピックやグーグル、オープンウェイトの競合モデルが性能差を縮めており、調達部門の選択肢は広がっている。",
-        "企業向け導入の価格帯は依然として高く、カスタムAPI契約や管理型ワークスペースが中心となっている。しかし、予算管理者は数年単位のインフラ契約を結ぶ前に、予測可能なコスト構造と具体的な生産性向上を求めている。",
-        "> オープンAIの収益拡大に減速の兆し。",
-        "ソフトウェア開発チームやプロダクトマネージャーにとって、この成長鈍化はAI活用の後退ではなく、より実利的な導入フェーズへの移行を意味する。組織は投機的な実験から、コスト管理が徹底された統合ワークフローへと軸足を移している。",
-        "こうした市場の調整局面は、ベンダーに対してパラメータ数やベンチマークの優位性ではなく、信頼性やレイテンシ、実用的なビジネス価値での競争を強いる。日常的にツールを利用する実務者にとっては、価格の安定化や既存システムとの堅実な連携が進む契機となる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "OpenAI's reported revenue slowdown reflects a broader market maturation, moving away from uncritical excitement toward a standard software-buying reality.",
-        "For Tokyo professionals, this shift means enterprise software vendors will likely offer more predictable pricing models and localized support, reducing the friction of adopting AI in traditional corporate environments.",
-        "This market normalization is expected to take root in Japan within 6 to 12 months, as local system integrators demand clearer ROI metrics before deploying proprietary models at scale.",
-        "Japanese firms such as SoftBank and NTT, alongside domestic AI developers like ELYZA and Sakana AI, are well-positioned to capitalize on this recalibration by offering tailored solutions that fit Japanese compliance and operational standards."
-      ],
-      "ja": [
-        "オープンAIの収益成長の鈍化は、過度な期待が薄れ、通常のソフトウェア市場の現実へと移行する市場の成熟を反映している。",
-        "東京で働くプロフェッショナルにとって、この変化は企業向けソフトウェアベンダーがより予測しやすい価格体系や日本語サポートを提供し、従来の日本企業環境でのAI導入の障壁を下げることを意味する。",
-        "こうした市場の正常化は、国内のシステムインテグレーターが大規模導入の前に明確な投資対効果を求めるようになるにつれ、今後6から12ヶ月の間に日本国内へ波及すると予想される。",
-        "ソフトバンクやNTTといった国内大手企業、そしてELYZAやSakana AIといった国内のAI開発企業は、日本のコンプライアンスや業務基準に適合したきめ細やかなソリューションを提供することで、この市場の再調整の波を的確に捉える位置にいる。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "OpenAI growth normalizes amid rising enterprise cost scrutiny",
-        "ja": "オープンAIの成長鈍化と企業のコスト精査"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based product manager evaluating enterprise software budgets, tracking how shifting LLM pricing models impact long-term operational costs.",
-        "ja": "東京のプロダクトマネージャーが、LLMの価格体系の変化が長期的な運用コストに与える影響を評価するために用いる。"
-      },
-      "vsCompetitor": {
-        "en": "Competes with Claude, Gemini, and open-weight alternatives in the enterprise LLM procurement market.",
-        "ja": "企業向けLLM調達市場におけるClaude、Gemini、およびオープンウェイトの競合モデルに対抗する。"
-      },
-      "tokyoTake": {
-        "en": "As US model providers face growth pressures, Tokyo enterprises gain leverage to demand predictable JPY pricing and robust local support.",
-        "ja": "米国モデル提供企業が成長圧力に直面する中、東京の企業は予測可能な日本円価格と手厚いローカルサポートを交渉する余地を得る。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3198263",
-    "status": "published"
-  },
-  {
-    "slug": "evaluating-gpt-63-astra-and-the-shift-in-frontier-benchmarks",
-    "category": "llm-tools",
-    "issue": "Vol. 08",
-    "publishedAt": "2026-12-11T21:12:51.000Z",
-    "readingMinutes": 3,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
-    },
-    "title": {
-      "en": "Evaluating GPT-6.3 Astra and the Shift in Frontier Benchmarks",
-      "ja": "GPT-6.3 Astraの登場とフロンティアモデルの新たな序列"
-    },
-    "dek": {
-      "en": "Artificial Analysis benchmarks GPT-6.3 Astra, mapping its position on the global leaderboards.",
-      "ja": "Artificial Analysisが測定したGPT-6.3 Astraの性能と、グローバルベンチマークの現在地。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "Benchmarks",
-        "ja": "ベンチマーク"
-      },
-      {
-        "en": "LLM",
-        "ja": "LLM"
-      },
-      {
-        "en": "AI Models",
-        "ja": "AIモデル"
-      }
-    ],
-    "body": {
-      "en": [
-        "Artificial Analysis has published benchmark evaluations for GPT-6.3 Astra, positioning the release as the new number two intelligence on its aggregate leaderboards.",
-        "The evaluation methodology aggregates multiple standardized tests to measure coding capability, reasoning depth, and raw instruction-following across several domain-specific benchmarks.",
-        "The model sits immediately below the current industry leader, shifting the competitive dynamics among frontier labs as iteration cycles shorten.",
-        "For developers and technical leads, marginal gains in raw evaluation scores often translate into lower error rates during complex multi-step prompting workflows.",
-        "Pricing and latency details remain tied to the provider's standard API tiers, requiring teams to weigh incremental reasoning gains against execution cost.",
-        "Understanding these benchmark shifts helps engineering organizations decide when to migrate production pipelines from older iterations without relying on marketing claims."
-      ],
-      "ja": [
-        "Artificial Analysisは、GPT-6.3 Astraの性能評価を公開し、同モデルが総合リーダーボードで新たな第2位の知能に位置づけられたことを発表した。",
-        "評価手法は、複数の標準化されたテストを集約し、コーディング能力、推論の深さ、複雑な指示への追従性を測定している。",
-        "このモデルは業界首位のモデルのすぐ下に位置し、開発サイクルが加速する中でフロンティアモデル間の競争力学を変化させている。",
-        "開発者や技術リーダーにとって、ベンチマークスコアの微増は、複雑なマルチステップのプロンプト処理におけるエラー率の低下に直結することが多い。",
-        "価格やレイテンシの詳細については、プロバイダーの標準APIティアに準拠しており、チームはコストと推論精度のバランスを慎重に評価する必要がある。",
-        "こうしたベンチマークの変動を把握することは、マーケティングの誇大広告に頼ることなく、本番環境のパイプラインを移行すべきタイミングを見極める材料となる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "When a new frontier model is benchmarked as the number two intelligence globally, it marks another incremental step in the ongoing consolidation of LLM capabilities among a handful of dominant labs.",
-        "For Tokyo professionals working in software development, data analysis, or product management, these score adjustments matter only when they reduce the friction of handling nuanced, multilingual documentation.",
-        "Within the next 6 to 12 months, as these models are integrated into enterprise platforms, engineering teams will likely see more reliable automated code reviews and better handling of technical terminology across English and Japanese.",
-        "Domestic initiatives like the GENIAC programme or models from Sakana AI and ELYZA continue to pursue efficiency and localization, providing alternatives for organizations with strict data sovereignty requirements.",
-        "The real test is not how a model ranks on a global leaderboard, but whether its API costs and latency profiles make economic sense for a Tokyo-based team running high-volume customer workflows."
-      ],
-      "ja": [
-        "新しいフロンティアモデルが世界のベンチマークで第2位に位置づけられたというニュースは、少数の主要研究所による大規模言語モデルの能力底上げが継続していることを示している。",
-        "ソフトウェア開発やデータ分析、プロダクトマネジメントに携わる東京のビジネスパーソンにとって、こうしたスコアの変動が意味を持つのは、専門的な多言語ドキュメントを扱う際の摩擦が実際に軽減される瞬間だけである。",
-        "今後6カ月から12カ月の間に、これらのモデルがエンタープライズ向けプラットフォームに組み込まれていくにつれて、開発チームはより信頼性の高い自動コードレビューや、日英間の技術用語の正確な処理の恩恵を受けることになるだろう。",
-        "国内では、経済産業省のGENIACプログラムや、Sakana AI、ELYZＡなどが効率性とローカライゼーションを追求し続けており、データの国外持ち出しに厳しい要件を持つ組織にとっての選択肢となっている。",
-        "真の検証ポイントは、グローバルなリーダーボードでの順位ではなく、そのAPIコストとレイテンシが、東京で高負荷なカスタマーワークフローを運用するチームにとって経済的に見合うかどうかという点にある。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Artificial Analysis ranks GPT-6.3 Astra as the new number two model.",
-        "ja": "Artificial AnalysisがGPT-6.3 Astraを第2位に認定。"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based software engineer evaluating whether to update API endpoints for a production system.",
-        "ja": "本番システムのAPI切り替えを検討する、東京の開発エンジニア向け。"
-      },
-      "vsCompetitor": {
-        "en": "Compares against Claude 3.5 Sonnet and OpenAI's existing frontier models on standard benchmarks.",
-        "ja": "Claude 3.5 Sonnetや既存のOpenAI製フロンティアモデルの標準ベンチマークと比較。"
-      },
-      "tokyoTake": {
-        "en": "Global benchmark shifts rarely justify immediate migration for Tokyo teams unless API pricing and Japanese token efficiency improve simultaneously.",
-        "ja": "API価格と日本語処理の効率が同時に改善されない限り、グローバルなベンチマークの変動だけで東京のチームが即座に移行を決定する理由は薄い。"
-      }
-    },
-    "source": {
-      "name": "Hacker News Top",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
-    },
-    "sourceGuid": "https://news.ycombinator.com/item?id=50859326",
-    "status": "published"
-  },
-  {
-    "slug": "a-shape-shifting-delivery-robot-from-zoox-co-founder",
-    "category": "ai-gadgets",
-    "issue": "Vol. 08",
-    "publishedAt": "2026-12-12T00:11:21.000Z",
-    "readingMinutes": 4,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0d"
-    },
-    "title": {
-      "en": "A Shape-Shifting Delivery Robot From Zoox Co-Founder",
-      "ja": "Zoox共同創業者による変形型配送ロボット"
-    },
-    "dek": {
-      "en": "The newest project from autonomous vehicle veterans reimagines curbside logistics with a modular frame.",
-      "ja": "自動運転のベテランが手掛ける最新プロジェクトは、モジュール式フレームで路上物流を再定義する。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "Robotics",
-        "ja": "ロボット工学"
-      },
-      {
-        "en": "Logistics",
-        "ja": "物流"
-      },
-      {
-        "en": "Autonomous Vehicles",
-        "ja": "自動運転"
-      }
-    ],
-    "body": {
-      "en": [
-        "Autonomous vehicle veteran Jesse Levinson, co-founder of robotaxi pioneer Zoox, has returned with a new venture targeting urban delivery logistics. The project introduces a shape-shifting delivery robot designed to navigate tight pedestrian spaces and adapt its chassis configuration depending on cargo volume and route constraints.",
-        "The vehicle relies on a modular mechanical structure rather than a fixed cargo box, allowing the body to adjust its footprint dynamically during transit. While most sidewalk delivery systems use rigid enclosures built on golf-cart or cooler architectures, this approach addresses the perennial urban problem of narrow sidewalks and congested loading zones.",
-        "Industry observers note that the startup operates in a crowded field of sidewalk delivery operators attempting to solve last-mile economics without human drivers. Competitors range from established players like Starship Technologies to various venture-backed autonomous cart developers deploying across North American and European campuses.",
-        "The underlying technology stack integrates spatial AI navigation models with custom electromechanical actuators to handle the physical transformation. Pricing and commercial deployment timelines remain unconfirmed as the company moves through initial prototyping and closed-course testing phases.",
-        "For an operations manager or logistics planner in Tokyo, sidewalk delivery robots of this mechanical complexity remain a distant horizon due to strict regulatory frameworks governing public thoroughfares. Japan's Road Traffic Act continues to limit autonomous mobile robots on standard pedestrian walkways, restricting trials to controlled zones and specific permitted corridors.",
-        "Instead of deploying physical delivery droids, domestic retailers and delivery firms focus heavily on station locker networks and automated sorting hubs to absorb labor shortages. Until legal classifications for sidewalk robotics evolve, shape-shifting delivery hardware will serve primarily as an engineering showcase rather than an active component of the urban supply chain."
-      ],
-      "ja": [
-        "ロボタクシーの先駆けであるZooxの共同創業者ジェシー・レビンソンが、都市型配送物流をターゲットにした新しいベンチャーを始動させた。このプロジェクトは、狭い歩行者空間をナビゲートし、荷物の量やルートの制約に応じて車体の形状を変化させる変形型配送ロボットを提案している。",
-        "この車両は固定式の荷台ではなくモジュール式の機械構造を採用しており、移動中に車体の専有面積を動的に調整できる。既存の歩行者用配送システムの多くがゴルフカートやクーラーボックス型の固定式筐体を採用しているのに対し、このアプローチは狭い歩道や混雑した荷捌きスペースという慢性的な都市の課題に対処するものである。",
-        "業界ウォッチャーによれば、このスタートアップは人間のドライバーを介さずにラストマイルの経済性を解決しようとする、混雑した歩行者配送の分野に参入している。競合には、Starship Technologiesなどの既存プレイヤーや、北米および欧州のキャンパスで展開するさまざまなベンチャー支援の自動カート開発企業が含まれる。",
-        "基盤となる技術スタックは、空間AIナビゲーションモデルと独自の電気機械式アクチュエータを統合し、物理的な変形を制御する。価格設定や商用展開のタイムラインは、初期のプロトタイプおよび閉鎖コースでのテスト段階にあるため、まだ明らかにされていない。",
-        "東京で物流や店舗運営に携わる担当者にとって、これほど複雑な機械構造を持つ歩行者配送ロボットは、公道に関する厳格な法規制のため依然として遠い未来の話である。日本の道路交通法は標準的な歩道における自律型移動ロボットの走行を引き続き制限しており、実証実験は管理されたエリアや特定の許可された回廊に限定されている。",
-        "物理的な配送ドロイドを展開する代わりに、国内の小売業者や配送会社は、労働力不足を吸収するために駅のロッカーネットワークや自動仕分けハブへの投資に注力している。歩行者ロボットに関する法的な分類が進化するまで、変形型配送ハードウェアは都市のサプライチェーンの実用コンポーネントというよりも、エンジニアリングのショーケースとしての色彩が強い。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "A prominent autonomous vehicle builder has unveiled a delivery robot that alters its physical shape to navigate tight urban spaces, targeting the persistent inefficiency of final-mile cargo drop-off.",
-        "For readers navigating Tokyo's dense commercial districts, the immediate impact of autonomous sidewalk hardware is constrained by narrow pathways, overhead utility poles, and strict pedestrian traffic regulations.",
-        "Adoption will likely take 3 to 5 years, gated entirely by revisions to Japan's Road Traffic Act and municipal permits for public sidewalk operations rather than the underlying robotics technology.",
-        "Domestic logistics giants like Yamato Transport and Sagawa Express, alongside automation startups, are currently addressing urban labor shortages through high-density locker networks and automated sorting facilities rather than sidewalk rovers.",
-        "The physical constraints of Tokyo streets ensure that automated logistics will arrive first through underground infrastructure and vertical hub integration rather than shape-shifting carts on crowded pavements."
-      ],
-      "ja": [
-        "著名な自動運転の開発者が、狭い都市空間をナビゲートするために物理的な形状を変化させる配送ロボットを発表し、ラストマイル配送の根強い非効率性に挑んでいる。",
-        "東京の密集した商業地区で暮らす読者にとって、自律型歩行者用ハードウェアの直接的な影響は、狭い通路や電柱、そして厳格な歩行者交通規制によって制限されている。",
-        "導入には3〜5年程度かかると見られ、その主なボトルネックはロボット技術そのものではなく、日本の道路交通法改正や公道での運用に関する自治体の許可である。",
-        "ヤマト運輸や佐川急便などの国内物流大手や自動化スタートアップは、歩行者用ロボットではなく、高密度なロッカーネットワークや自動仕分け施設を通じて都市の労働力不足に対処している。",
-        "東京の街路が持つ物理的制約により、自動化された物流は、混雑した歩道上の変形型カートよりも、地下インフラや垂直方向の拠点統合を通じて先に普及することになる。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "A modular delivery robot that reshapes its chassis for tight streets.",
-        "ja": "狭い路地に合わせて車体を変形させるモジュール式配送ロボット。"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based logistics planner evaluating last-mile delivery automation options under strict pedestrian zone regulations.",
-        "ja": "厳格な歩行者ゾーン規制の下でラストマイル配送の自動化オプションを評価する、東京の物流プランナー向け。"
-      },
-      "vsCompetitor": {
-        "en": "Competes with Starship Technologies and other rigid sidewalk delivery carts by offering an adjustable chassis footprint.",
-        "ja": "車体の専有面積を調整できる点で、Starship Technologiesなどの従来の固定式歩行者配送カートと競合する。"
-      },
-      "tokyoTake": {
-        "en": "Interesting mechanical engineering, but sidewalk delivery robots face strict legal hurdles in Tokyo; Japanese firms focus on lockers and sorting hubs.",
-        "ja": "優れた機械工学だが、東京では歩行者ロボットの法的ハードルが高く、国内企業はロッカーや仕分けハブに注力している。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3198032",
-    "status": "published"
-  },
-  {
-    "slug": "reading-the-math-behind-the-models",
-    "category": "dev-tools",
-    "issue": "Vol. 08",
-    "publishedAt": "2026-12-11T15:57:15.000Z",
-    "readingMinutes": 4,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
-    },
-    "title": {
-      "en": "Reading the Math Behind the Models",
-      "ja": "数式から学ぶAIの基礎"
-    },
-    "dek": {
-      "en": "A Hacker News thread for technical readers seeking rigorous books and papers on artificial intelligence.",
-      "ja": "Hacker Newsで話題となった、AIの数理的背景を深く学ぶための文献と論文の探求。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "December 11, 2026",
-      "ja": "2026年12月11日"
-    },
-    "tags": [
-      {
-        "en": "Machine Learning",
-        "ja": "機械学習"
-      },
-      {
-        "en": "Mathematics",
-        "ja": "数学"
-      },
-      {
-        "en": "Hacker News",
-        "ja": "Hacker News"
-      }
-    ],
-    "body": {
-      "en": [
-        "A recent discussion on Hacker News captured a quiet shift in the developer community away from quick framework tutorials and back toward first principles. The prompt was simple: a practitioner looking for recommendations to learn about artificial intelligence through the nitty-gritty mathematical details found in foundational books and primary papers.",
-        "Rather than pointing to high-level wrapper libraries or marketing summaries, the technical thread surfaced rigorous reading lists. Commenters debated the merits of classical machine learning texts against modern deep learning literature, emphasizing that understanding backpropagation and matrix calculus remains essential for anyone building production systems.",
-        "The conversation highlights a growing fatigue with surface-level prompt engineering and API integration. Engineers want to know why models converge, how attention mechanisms actually function at a linear algebra level, and where the theoretical limits of current architectures lie.",
-        "For working professionals in Tokyo who build software or analyze data, this return to mathematics is a pragmatic necessity. Relying entirely on hosted APIs without understanding the underlying math makes it difficult to debug hallucination issues, optimize latency, or reason about cost structures as token usage scales.",
-        "While quick tools allow rapid prototyping, long-term technical competence in engineering teams depends on this foundational literacy. Reading the original papers and textbooks requires significant time investment, but it separates engineers who merely use tools from those who can architect reliable systems.",
-        "> A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
-        "As Tokyo technology teams navigate the shift from experimental AI pilots to core infrastructure, the demand for mathematically grounded engineers is rising. Those who take the time to study the core theory will find themselves better equipped to evaluate new models and build resilient architectures."
-      ],
-      "ja": [
-        "Hacker Newsに投稿された一本のシンプルな問いかけが、開発者コミュニティの間で議論を呼んだ。手軽なフレームワークのチュートリアルではなく、人工知能の基礎にある数式や原著論文という「泥臭い詳細」を学ぶための良書を知りたいというものだ。",
-        "表面的なAPIのラッパーやマーケティング資料ではなく、厳密な数学的アプローチを説く文献リストが共有された。コメント欄では、古典的な機械学習の教科書から現代のディープラーニングに関する文献までが比較され、バックプロパゲーションや線形代数の理解がいかに重要であるかが議論された。",
-        "この議論の背景には、表面的なプロンプトエンジニアリングやAPI統合に対するエンジニアの倦怠感がある。モデルがなぜ収束するのか、アテンション機構が線形代数のレベルでどう動作するのか、そして現在のアーキテクチャの限界はどこにあるのかを自ら理解したいという欲求が高まっている。",
-        "東京のソフトウェア開発現場やデータ分析の現場においても、この数理への回帰は現実的な課題となっている。基盤にある数学を理解せずに外部APIに依存し続けることは、ハルシネーションのデバッグや、コスト構造の最適化を難しくする原因となる。",
-        "迅速なプロトタイピングは重要であるものの、エンジニアリングチームの長期的な競争力はこうした基礎的なリテラシーに支えられている。原著論文や教科書を読むには多大な労力がかかるが、それは単なるツールの利用者と、信頼性の高いシステムを構築できる設計者を分ける境界線となる。",
-        "> A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
-        "東京の技術チームが実証実験の段階から本番インフラの構築へ移行するにつれ、数理的背景を理解したエンジニアの価値が高まっている。基礎理論に向き合う時間は、新しいモデルの評価や堅牢なシステムの構築において確かな基盤となる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "A practitioner on Hacker News asked for rigorous books and papers to learn the mathematical foundations of artificial intelligence, sparking a technical debate on core theory.",
-        "For Tokyo readers, this points toward a future where engineering teams must move beyond superficial tool usage to deeply understand the models they deploy in enterprise applications, finance, and manufacturing.",
-        "This shift will likely take root over the next 12 to 24 months, as companies realize that relying on black-box APIs limits their ability to optimize costs and ensure reliability.",
-        "Organizations such as Preferred Networks and research groups at the University of Tokyo have long emphasized this rigorous mathematical foundation, serving as domestic anchors for applied machine learning research."
-      ],
-      "ja": [
-        "Hacker Newsのユーザーが人工知能の数学的基礎を学ぶための文献を求めたことをきっかけに、基礎理論の重要性に関する技術的な議論が交わされました。",
-        "東京で暮らす読者にとって、これは企業システムや製造業、金融分野でAIを導入する際、表面的なツールの利用から脱却し、モデルの仕組みを深く理解するエンジニアの育成が急務になる未来を示しています。",
-        "ブラックボックスのAPI依存ではコスト最適化や信頼性の担保に限界があると企業が気づくにつれ、この基礎重視への移行は今後1〜2年のうちにさらに進むでしょう。",
-        "Preferred Networksや東京大学の研究室など、国内の先進的な組織が長年培ってきた数学的アプローチを重視する姿勢は、これからの開発現場においてますます重要性を増していくはずです。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "A curated technical reading list for mastering the mathematics of AI.",
-        "ja": "AIの数理を深く学ぶための技術文献ガイド。"
-      },
-      "useCase": {
-        "en": "For a Tokyo-based software engineer looking to move beyond surface-level API integration and study the underlying mathematics of modern machine learning models.",
-        "ja": "表面的なAPIの利用から脱却し、機械学習モデルの数理的背景を深く学びたいと考えている東京のソフトウェアエンジニア向け。"
-      },
-      "vsCompetitor": {
-        "en": "Compares with high-level tutorial sites and promotional AI courses by focusing exclusively on rigorous textbooks and primary research papers.",
-        "ja": "表面的なチュートリアルサイトや宣伝目的のAIコースとは異なり、厳密な教科書や原著論文の読解に焦点を当てている点。"
-      },
-      "tokyoTake": {
-        "en": "As Tokyo engineering teams mature past experimental AI projects, foundational mathematical literacy is becoming the key differentiator for building robust domestic systems.",
-        "ja": "東京の開発チームが実証実験の段階を越えて成熟するにつれ、堅牢なシステムを構築するための数理的リテラシーが決定的な差別化要因になりつつあります。"
-      }
-    },
-    "source": {
-      "name": "Hacker News Top",
-      "url": "https://news.ycombinator.com/item?id=50854831"
-    },
-    "sourceGuid": "https://news.ycombinator.com/item?id=50854831",
-    "status": "published"
-  },
-  {
-    "slug": "spacex-builds-a-64-foot-wall-around-its-data-center-to-mitigate-noise",
-    "category": "ai-gadgets",
-    "issue": "Vol. 08",
-    "publishedAt": "2026-12-11T20:57:05.000Z",
-    "readingMinutes": 4,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
-    },
-    "title": {
-      "en": "SpaceX Builds a 64-Foot Wall Around Its Data Center to Mitigate Noise",
-      "ja": "スペースX、データセンター周囲に20メートルの防音壁を建設"
-    },
-    "dek": {
-      "en": "A massive physical barrier rises in Texas as heavy AI compute clusters meet residential patience limits.",
-      "ja": "AI処理の急増が生んだ騒音問題に対し、テキサス州で巨大な物理的防壁の建設が進む。"
-    },
-    "author": {
-      "en": "AITECH TOKYO Editors",
-      "ja": "AITECH TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO / AUSTIN",
-      "ja": "東京 / オースティン"
-    },
-    "tags": [
-      {
-        "en": "Infrastructure",
-        "ja": "インフラ"
-      },
-      {
-        "en": "Data Centers",
-        "ja": "データセンター"
-      },
-      {
-        "en": "Hardware",
-        "ja": "ハードウェア"
-      },
-      {
-        "en": "SpaceX",
-        "ja": "スペースX"
-      }
-    ],
-    "body": {
-      "en": [
-        "SpaceX is constructing a 64-foot wall around its massive data center facility in Bastrop, Texas, in an attempt to quiet the persistent hum of high-performance AI compute clusters that has drawn complaints from nearby residents.",
-        "The facility, originally established to support Starlink and internal engineering workloads, has expanded rapidly to house dense racks of advanced GPUs required for training large-scale models. The sheer electrical draw of these processors requires industrial-grade cooling systems that generate constant, low-frequency environmental noise.",
-        "> \"SpaceX is building a 64-foot wall around its data center. Will it stop complaints?\"",
-        "Local homeowners in the Bastrop area have increasingly voiced frustration over the continuous acoustic intrusion, prompting the aerospace manufacturer to engineer a massive architectural remedy rather than throttling compute capacity. The barrier relies on heavy masonry and sound-dampening panels designed to absorb and deflect industrial decibels away from adjacent residential zones.",
-        "This infrastructure clash illustrates a widening physical friction point between the rapid expansion of frontier AI hardware and the quiet reality of municipal zoning. While software companies scale clusters invisibly in the cloud, physical AI factories demand massive footprints, dedicated power substations, and heavy cooling infrastructure that directly impacts surrounding communities.",
-        "For enterprise technologists and infrastructure planners, the Bastrop wall serves as an early case study in the physical externalities of generative AI. The bottleneck for intelligence infrastructure is no longer just chip allocation or grid capacity, but simple acoustic and spatial compatibility with human neighbors.",
-        "What this means for a Tokyo-based professional is a sobering reminder of the physical constraints facing urban compute. As dense data centers push closer to metropolitan hubs or suburban boundaries, the invisible cloud demands very visible compromises in land use, noise mitigation, and community relations."
-      ],
-      "ja": [
-        "スペースXは、米テキサス州バストロップにある大規模データセンターの周囲に、高さ約20メートルの防音壁を建設している。高性能なAI向け計算クラスターが発する持続的な騒音に対し、近隣住民からの苦情に対応する措置だ。",
-        "同施設はもともと衛星通信事業「Starlink」や社内エンジニアリング業務の拠点として設立されたが、大規模モデルの訓練に必要なGPU（画像処理半導体）の密集配置に伴い急速に拡張された。膨大な電力を消費するプロセッサーは強力な冷却システムを不可欠とし、それが低周波の環境騒音を絶えず発生させている。",
-        "> 「スペースXはデータセンターの周囲に20メートルの壁を建設している。これで苦情は止まるのか」",
-        "バストロップ周辺の住民は長引く騒音に不満を募らせており、航空宇宙企業である同社は計算能力を制限する代わりに、大規模な建築的解決策を選択した。この防壁は、工業用デシベルを近隣の住宅地からそらし吸収するため、重量のある資材と吸音パネルを採用している。",
-        "今回のインフラをめぐる対立は、最先端AIハードウェアの急速な拡大と、地域の都市計画が直面する物理的な摩擦を浮き彫りにしている。ソフトウェア企業がクラウド上で見えないクラスターを拡張する一方、物理的なAI工場は広大な敷地、専用の変電所、そして周辺地域に直接影響を及ぼす冷却インフラを必要とする。",
-        "企業の情報システム担当者やインフラ計画者にとって、バストロップの防壁は生成AIがもたらす物理的コストの初期の事例となる。知能インフラのボトルネックは、もはや半導体の割当や電力網の容量だけにとどまらず、近隣住民との音響的・空間的な調和そのものになりつつある。",
-        "東京で働くビジネスパーソンにとって、これは都市型コンピューティングが抱える物理的制約を改めて意識させる事例となる。高密度なデータセンターが都心や郊外の境界に近づくにつれ、目に見えないはずのクラウドは、土地利用や騒音対策、地域社会との調整という極めて現実的な代償を伴うようになる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "The news describes a very earthly friction point: a high-tech company building a massive physical wall to block the hum of AI cooling fans from disturbing its neighbors.",
-        "For Tokyo readers, this points directly to the quiet clash between data infrastructure and dense residential areas. As server capacity expands across Kanto, similar acoustic and spatial tensions will surface in places like Chiba or Kanagawa where warehouses convert into compute nodes.",
-        "This shift will likely become visible within 2 to 3 years, as municipal guidelines catch up with the intense power and cooling footprints of modern server clusters.",
-        "Japanese firms like NTT Communications, IIJ, and regional data center operators have long managed density and noise through strict urban engineering, offering a quiet preview of how these expansions are handled locally."
-      ],
-      "ja": [
-        "今回のニュースは、ハイテク企業がAI冷却ファンの騒音から近隣住民を守るために、巨大な物理的防壁を建設するという極めて現実的な摩擦を伝えている。",
-        "東京で暮らす読者にとって、これはデータインフラと密集した住宅街の間で起こる静かな衝突を物語っている。関東圏でサーバー容量が拡大するにつれ、千葉や神奈川などの物流倉庫が計算拠点に転換される地域でも、同様の騒音や空間的摩擦が表面化するだろう。",
-        "こうした変化は、現代のサーバークラスターが求める膨大な電力と冷却の規模に自治体のガイドラインが追いつくにつれ、2〜3年のうちに顕在化していく可能性が高い。",
-        "NTTコミュニケーションズやインターネット инициаティブ（IIJ）といった国内のデータセンター事業者は、厳格な都市工学を通じて高密度化と騒音対策を長年管理しており、こうした拡張が国内でどのように処理されるかの先例を示している。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "SpaceX builds a 20-meter wall around its AI data center to quiet noise complaints.",
-        "ja": "スペースX、AI施設の騒音対策で20メートルの防壁を建設"
-      },
-      "useCase": {
-        "en": "For an infrastructure planner evaluating the physical real-world footprint and community constraints of deploying high-density AI server clusters near residential zones.",
-        "ja": "高密度なAIサーバー群を住宅街の近くに展開する際、その物理的スペースや地域社会との制約を評価するインフラ計画者向け。"
-      },
-      "vsCompetitor": {
-        "en": "Competes with traditional municipal zoning disputes and acoustic mitigation projects faced by hyperscale data center operators like Equinix or Digital Realty.",
-        "ja": "エクイニクスやデジタル・リアリティなどのハイパースケール事業者が直面する、従来の都市計画上の紛争や防音対策事業に匹敵する。"
-      },
-      "tokyoTake": {
-        "en": "A useful reminder that raw compute has a heavy acoustic footprint that urban zoning laws will eventually force companies to address.",
-        "ja": "計算処理の増大には重い騒音の代償が伴い、日本の都市計画においても企業が早晩向き合わざるを得なくなる現実を示している。"
-      }
-    },
-    "source": {
-      "name": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-    },
-    "sourceGuid": "https://techcrunch.com/?p=3198112",
     "status": "published"
   }
 ]
